@@ -6,14 +6,19 @@ repository, the way Alpine keeps all of its packages in `aports`.
 
 ## Layout
 
-| Directory | What goes there |
-|---|---|
-| `main/` | The base system: toolchain runtimes, core libraries and tools. |
-| `community/` | Everything else, including the KDE Plasma stack. |
-| `testing/` | New recipes and freshly imported ones, until they are reviewed and moved to `main/` or `community/`. |
+Everything is in **one suite, `rolling`**: every recipe is a directory
+`rolling/<name>/` holding `recipe.toml` and an optional `patches/`, and
+`registry.toml` lists each one (`[[recipe]] path = "rolling/<name>"`).
 
-Each package is one directory: `<group>/<name>/recipe.toml`, plus an
-optional `patches/` directory.
+The tooling does not depend on this exact shape. The Ur fork's
+`registry-layout` crate finds a recipe by its `registry.toml` path first,
+then under `recipes_dir`, then by searching the tree for
+`<name>/recipe.toml`, so recipes can be grouped into subdirectories
+(`rolling/kde/kwin/`) without changing any tool.
+
+New recipes are reviewed through merge requests on this repository.
+Packages built from them reach users through the package channels:
+`rolling-testing` first, then `rolling` after a short staging period.
 
 ## Recipe format
 
@@ -55,7 +60,7 @@ Every file's license grant and copyright notice is recorded in
 
 ## Credits
 
-The recipe format, the autobuilder and the first recipes in `testing/`
+The recipe format, the autobuilder and the first recipes in `rolling/`
 come from **The Ur Project** by **Auke Kok**, licensed GPL-3.0-or-later.
 Imported recipes keep their original git history and authorship.
 SmechPorts is an independent recipe tree and is not affiliated with The Ur

@@ -1,0 +1,7 @@
+path	spdx	or_later	grant	copyright
+README.md	GPL-3.0-or-later	yes	LICENSE	Smech Labs
+LICENSE	GPL-3.0-or-later	yes	license text (FSF)	Free Software Foundation, Inc.
+main/README.md	GPL-3.0-or-later	yes	LICENSE	Smech Labs
+community/README.md	GPL-3.0-or-later	yes	LICENSE	Smech Labs
+testing/README.md	GPL-3.0-or-later	yes	LICENSE	Smech Labs
+LICENSES.tsv	GPL-3.0-or-later	yes	LICENSE	Smech Labs

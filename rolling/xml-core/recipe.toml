@@ -1,0 +1,20 @@
+[recipe]
+name = "xml-core"
+version = "0.21"
+release = 1
+description = "XML infrastructure and XML catalog file support"
+license_hint = "NOASSERTION"
+summary = """
+XML infrastructure and XML catalog file support
+
+"""
+
+[[source]]
+name = "xml-core"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

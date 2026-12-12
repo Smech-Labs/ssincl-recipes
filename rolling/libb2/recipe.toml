@@ -1,0 +1,21 @@
+[recipe]
+name = "libb2"
+version = "0.98.1"
+release = 1
+description = "BLAKE2 family of hash functions"
+homepage = "https://blake2.net/"
+license_hint = "NOASSERTION"
+summary = """
+BLAKE2 family of hash functions
+
+"""
+
+[[source]]
+name = "libb2"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

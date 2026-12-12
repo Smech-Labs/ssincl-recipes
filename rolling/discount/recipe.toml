@@ -1,0 +1,21 @@
+[recipe]
+name = "discount"
+version = "2.2.7"
+release = 1
+description = "implementation of the Markdown markup language in C"
+homepage = "http://www.pell.portland.or.us/~orc/Code/discount/"
+license_hint = "NOASSERTION"
+summary = """
+implementation of the Markdown markup language in C
+
+"""
+
+[[source]]
+name = "discount"
+url = "http://www.pell.portland.or.us/~orc/Code/discount/discount-2.2.7.tar.bz2"
+sha256 = "b1262be5d7b04f3c4e2cee3a0937369b12786af18f65f599f334eefbc0ee9508"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

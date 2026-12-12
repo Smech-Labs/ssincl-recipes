@@ -1,0 +1,25 @@
+[recipe]
+name = "powerdevil"
+version = "rolling"
+release = 1
+description = "KDE power management service for Plasma"
+homepage = "https://invent.kde.org/plasma/powerdevil"
+license_hint = "NOASSERTION"
+summary = """
+KDE power management service for Plasma
+
+"""
+
+[[source]]
+name = "powerdevil"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/powerdevil-{1}.tar.xz"
+
+[build_deps]
+needed = ["ddcutil", "extra-cmake-modules", "kauth", "kcmutils", "kconfig", "kcrash", "kdbusaddons", "kdoctools", "kglobalaccel", "ki18n", "kidletime", "kio", "kirigami", "kirigami-addons", "kitemmodels", "knotifications", "krunner", "kwindowsystem", "kxmlgui", "layer-shell-qt", "libcap2", "libkscreen", "libplasma", "libx11", "libxcb", "libxrandr", "plasma-activities", "plasma-workspace", "qcoro", "qt6-base", "solid", "systemd", "wayland"]
+host_only = ["cmake", "gettext", "plasma-wayland-protocols"]

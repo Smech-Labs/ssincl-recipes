@@ -1,0 +1,21 @@
+[recipe]
+name = "libmd"
+version = "1.3.0"
+release = 1
+description = "message digest functions from BSD systems - shared library"
+homepage = "https://www.hadrons.org/software/libmd/"
+license_hint = "NOASSERTION"
+summary = """
+message digest functions from BSD systems - shared library
+
+"""
+
+[[source]]
+name = "libmd"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

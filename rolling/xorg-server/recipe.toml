@@ -1,0 +1,21 @@
+[recipe]
+name = "xorg-server"
+version = "21.1.26"
+release = 1
+description = "Virtual Framebuffer 'fake' X server"
+homepage = "https://www.x.org/"
+license_hint = "NOASSERTION"
+summary = """
+Virtual Framebuffer 'fake' X server
+
+"""
+
+[[source]]
+name = "xorg-server"
+url = "https://www.x.org/releases/individual/xserver/xorg-server-21.1.26.tar.xz"
+sha256 = "c8609f9cdafde14de7ec7cb406dac9507add1d536df8d3c3e3d3d9c1cd864066"
+unpack_to = "."
+
+[build_deps]
+needed = ["audit", "dbus", "libbsd", "libdrm", "libepoxy", "libglvnd", "libpciaccess", "libselinux", "libunwind", "libx11", "libxau", "libxaw", "libxcb", "libxcvt", "libxdmcp", "libxext", "libxfixes", "libxfont", "libxi", "libxinerama", "libxkbfile", "libxmu", "libxpm", "libxrender", "libxres", "libxshmfence", "libxt", "libxtst", "libxv", "mesa", "nettle", "pixman", "systemd", "x11-utils", "x11-xkb-utils", "xauth", "xcb-util", "xcb-util-image", "xcb-util-keysyms", "xcb-util-renderutil", "xcb-util-wm", "xfonts-utils", "xkeyboard-config"]
+host_only = ["bison", "flex", "xorgproto", "xtrans", "xutils-dev"]

@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-welcome"
+version = "rolling"
+release = 1
+description = "KDE Plasma welcome center"
+homepage = "https://invent.kde.org/plasma/plasma-welcome"
+license_hint = "NOASSERTION"
+summary = """
+KDE Plasma welcome center
+
+"""
+
+[[source]]
+name = "plasma-welcome"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-welcome-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcmutils", "kconfig", "kconfigwidgets", "kcoreaddons", "kcrash", "kdbusaddons", "kglobalaccel", "ki18n", "kio", "kirigami", "kirigami-addons", "kjobwidgets", "knewstuff", "knotifications", "kservice", "ksvg", "kuserfeedback", "kwindowsystem", "libplasma", "milou", "plasma-nm", "plasma5support", "qt6-base", "qt6-declarative", "qt6-svg"]
+host_only = ["cmake"]

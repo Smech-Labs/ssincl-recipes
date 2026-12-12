@@ -1,0 +1,20 @@
+[recipe]
+name = "netbase"
+version = "6.6"
+release = 1
+description = "Basic TCP/IP networking system"
+license_hint = "NOASSERTION"
+summary = """
+Basic TCP/IP networking system
+
+"""
+
+[[source]]
+name = "netbase"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

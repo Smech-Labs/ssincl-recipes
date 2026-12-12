@@ -1,0 +1,21 @@
+[recipe]
+name = "xserver-xorg-video-ati"
+version = "22.0.0"
+release = 1
+description = "X.Org X server -- AMD/ATI display driver wrapper"
+homepage = "https://wiki.freedesktop.org/xorg/RadeonFeature/"
+license_hint = "NOASSERTION"
+summary = """
+X.Org X server -- AMD/ATI display driver wrapper
+
+"""
+
+[[source]]
+name = "xserver-xorg-video-ati"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libdrm", "libglvnd", "mesa", "systemd", "xorg-server"]
+host_only = ["xorgproto", "xutils-dev"]

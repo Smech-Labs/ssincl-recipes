@@ -1,0 +1,21 @@
+[recipe]
+name = "libgpg-error"
+version = "1.62"
+release = 1
+description = "GnuPG development runtime library (executable tools)"
+homepage = "https://www.gnupg.org/related_software/libgpg-error/"
+license_hint = "NOASSERTION"
+summary = """
+GnuPG development runtime library (executable tools)
+
+"""
+
+[[source]]
+name = "libgpg-error"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["texinfo"]
+host_only = ["automake", "gettext"]

@@ -1,0 +1,25 @@
+[recipe]
+name = "ksshaskpass"
+version = "rolling"
+release = 1
+description = "interactively prompt users for a passphrase for ssh-add"
+homepage = "https://invent.kde.org/plasma/ksshaskpass"
+license_hint = "NOASSERTION"
+summary = """
+interactively prompt users for a passphrase for ssh-add
+
+"""
+
+[[source]]
+name = "ksshaskpass"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/ksshaskpass-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcoreaddons", "kdoctools", "ki18n", "kwallet", "kwidgetsaddons", "libxkbcommon", "qt6-base", "qtkeychain"]
+host_only = ["cmake", "gettext"]

@@ -1,0 +1,25 @@
+[recipe]
+name = "kde-gtk-config"
+version = "rolling"
+release = 1
+description = "KDE configuration module for GTK+ 2.x and GTK+ 3.x styles selection"
+homepage = "https://invent.kde.org/plasma/kde-gtk-config"
+license_hint = "NOASSERTION"
+summary = """
+KDE configuration module for GTK+ 2.x and GTK+ 3.x styles selection
+
+"""
+
+[[source]]
+name = "kde-gtk-config"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kde-gtk-config-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "glib2.0", "gsettings-desktop-schemas", "gtk+3.0", "kcolorscheme", "kconfig", "kcoreaddons", "kdbusaddons", "kdecoration", "kguiaddons", "kwindowsystem", "libx11", "qt6-base", "qt6-svg"]
+host_only = ["cmake", "gettext", "sassc"]

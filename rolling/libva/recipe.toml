@@ -1,0 +1,21 @@
+[recipe]
+name = "libva"
+version = "2.24.1"
+release = 1
+description = "Video Acceleration (VA) API for Linux -- runtime"
+homepage = "https://github.com/intel/libva"
+license_hint = "NOASSERTION"
+summary = """
+Video Acceleration (VA) API for Linux -- runtime
+
+"""
+
+[[source]]
+name = "libva"
+url = "https://github.com/intel/libva/archive/refs/tags/2.24.1.tar.gz"
+sha256 = "0b4a3649ee8d683b9cce2ef094df4fb039d276c0cef7e49337c43d3b297b9f42"
+unpack_to = "."
+
+[build_deps]
+needed = ["libdrm", "libglvnd", "libx11", "libxcb", "libxext", "libxfixes", "perl", "wayland"]
+host_only = ["meson", "ninja-build"]

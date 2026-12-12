@@ -1,0 +1,26 @@
+[recipe]
+name = "kaccounts-providers"
+version = "rolling"
+release = 1
+description = "KDE providers for accounts sign-on"
+homepage = "https://invent.kde.org/network/kaccounts-providers"
+license_hint = "NOASSERTION"
+summary = """
+KDE providers for accounts sign-on
+
+"""
+
+[[source]]
+name = "kaccounts-providers"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kaccounts-providers-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kaccounts-providers-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kaccounts-integration", "ki18n", "kio", "kirigami", "kpackage", "qcoro", "qt6-base", "qt6-declarative", "qt6-webengine", "signond"]
+host_only = ["cmake", "gettext", "intltool"]

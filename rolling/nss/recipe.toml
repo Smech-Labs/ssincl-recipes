@@ -1,0 +1,21 @@
+[recipe]
+name = "nss"
+version = "3.134"
+release = 1
+description = "Network Security Service libraries"
+homepage = "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS"
+license_hint = "NOASSERTION"
+summary = """
+Network Security Service libraries
+
+"""
+
+[[source]]
+name = "nss"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["nspr", "sqlite3", "zlib"]
+host_only = []

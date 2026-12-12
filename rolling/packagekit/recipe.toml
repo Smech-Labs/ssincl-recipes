@@ -1,0 +1,21 @@
+[recipe]
+name = "packagekit"
+version = "1.4.1"
+release = 1
+description = "Provides a package management service"
+homepage = "https://packagekit.freedesktop.org/"
+license_hint = "NOASSERTION"
+summary = """
+Provides a package management service
+
+"""
+
+[[source]]
+name = "packagekit"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["appstream", "apt", "docbook-xsl", "glib2.0", "gst-plugins-base1.0", "gtk+3.0", "jansson", "libarchive", "plymouth", "policykit-1", "sqlite3", "systemd"]
+host_only = ["bash-completion", "gobject-introspection", "gtk-doc", "meson", "vala"]

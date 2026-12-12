@@ -1,0 +1,21 @@
+[recipe]
+name = "libcrypto++"
+version = "8.9.0"
+release = 1
+description = "General purpose cryptographic library - C++ development"
+homepage = "https://www.cryptopp.com"
+license_hint = "NOASSERTION"
+summary = """
+General purpose cryptographic library - C++ development
+
+"""
+
+[[source]]
+name = "libcrypto++"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libtool"]
+host_only = ["autoconf", "automake"]

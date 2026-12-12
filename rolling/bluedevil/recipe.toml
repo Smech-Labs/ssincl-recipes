@@ -1,0 +1,25 @@
+[recipe]
+name = "bluedevil"
+version = "rolling"
+release = 1
+description = "KDE Bluetooth stack"
+homepage = "https://invent.kde.org/plasma/bluedevil"
+license_hint = "NOASSERTION"
+summary = """
+KDE Bluetooth stack
+
+"""
+
+[[source]]
+name = "bluedevil"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/bluedevil-{1}.tar.xz"
+
+[build_deps]
+needed = ["bluez-qt", "extra-cmake-modules", "kcmutils", "kcoreaddons", "kdbusaddons", "kdoctools", "ki18n", "kio", "kjobwidgets", "knotifications", "kservice", "ksvg", "kwidgetsaddons", "kwindowsystem", "libplasma", "qt6-base", "qt6-declarative", "shared-mime-info"]
+host_only = ["cmake", "gettext"]

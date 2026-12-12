@@ -1,0 +1,21 @@
+[recipe]
+name = "libtomcrypt"
+version = "1.18.2"
+release = 1
+description = "public domain open source cryptographic toolkit"
+homepage = "https://www.libtom.net/LibTomCrypt/"
+license_hint = "NOASSERTION"
+summary = """
+public domain open source cryptographic toolkit
+
+"""
+
+[[source]]
+name = "libtomcrypt"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["ghostscript", "gmp", "libtommath", "libtool"]
+host_only = ["texlive-base", "texlive-extra"]

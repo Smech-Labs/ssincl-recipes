@@ -1,0 +1,25 @@
+[recipe]
+name = "kactivitymanagerd"
+version = "rolling"
+release = 1
+description = "System service to manage user's activities"
+homepage = "https://invent.kde.org/plasma/kactivitymanagerd"
+license_hint = "NOASSERTION"
+summary = """
+System service to manage user's activities
+
+"""
+
+[[source]]
+name = "kactivitymanagerd"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kactivitymanagerd-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "kglobalaccel", "ki18n", "kio", "kwindowsystem", "kxmlgui", "qt6-base"]
+host_only = ["boost-defaults", "cmake", "gettext"]

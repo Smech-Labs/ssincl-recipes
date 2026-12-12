@@ -1,0 +1,21 @@
+[recipe]
+name = "python-certifi"
+version = "2026.11.20"
+release = 1
+description = "root certificates for validating SSL certs and verifying TLS hosts (python3)"
+homepage = "https://github.com/certifi/python-certifi"
+license_hint = "MPL-2.0"
+summary = """
+root certificates for validating SSL certs and verifying TLS hosts (python3)
+
+"""
+
+[[source]]
+name = "python-certifi"
+url = "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz"
+sha256 = "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["setuptools"]

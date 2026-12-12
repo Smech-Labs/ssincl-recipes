@@ -1,0 +1,21 @@
+[recipe]
+name = "kio-fuse"
+version = "5.1.1"
+release = 1
+description = "FUSE Interface for KIO"
+homepage = "https://invent.kde.org/system/kio-fuse"
+license_hint = "GPL-3.0-or-later"
+summary = """
+FUSE Interface for KIO
+
+"""
+
+[[source]]
+name = "kio-fuse"
+url = "https://download.kde.org/stable/kio-fuse/kio-fuse-5.1.1.tar.xz"
+sha256 = "adf6aa7ce055c0987e716a93ac01f3c0a97c1280421443cd6b21e0e71d763d14"
+unpack_to = "."
+
+[build_deps]
+needed = ["extra-cmake-modules", "fuse3", "kcoreaddons", "kio", "qt6-base"]
+host_only = ["cmake", "pkg-kde-tools"]

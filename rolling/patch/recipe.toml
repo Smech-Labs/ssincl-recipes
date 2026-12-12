@@ -1,0 +1,21 @@
+[recipe]
+name = "patch"
+version = "2.8.1"
+release = 1
+description = "Apply a diff file to an original"
+homepage = "https://savannah.gnu.org/projects/patch/"
+license_hint = "NOASSERTION"
+summary = """
+Apply a diff file to an original
+
+"""
+
+[[source]]
+name = "patch"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["ed"]

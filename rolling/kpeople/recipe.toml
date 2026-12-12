@@ -1,0 +1,26 @@
+[recipe]
+name = "kpeople"
+version = "rolling"
+release = 1
+description = "framework providing unified access to contacts aggregated by person"
+homepage = "https://invent.kde.org/frameworks/kpeople"
+license_hint = "NOASSERTION"
+summary = """
+framework providing unified access to contacts aggregated by person
+
+"""
+
+[[source]]
+name = "kpeople"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kpeople-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kpeople-{2}.tar.xz"
+
+[build_deps]
+needed = ["dbus", "extra-cmake-modules", "kcontacts", "kcoreaddons", "ki18n", "kitemviews", "kwidgetsaddons", "libxkbcommon", "qt6-base", "qt6-declarative", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen"]

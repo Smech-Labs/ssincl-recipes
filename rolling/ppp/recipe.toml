@@ -1,0 +1,21 @@
+[recipe]
+name = "ppp"
+version = "2.5.5"
+release = 1
+description = "Point-to-Point Protocol (PPP) - daemon"
+homepage = "https://ppp.samba.org/"
+license_hint = "NOASSERTION"
+summary = """
+Point-to-Point Protocol (PPP) - daemon
+
+"""
+
+[[source]]
+name = "ppp"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libpcap", "libxcrypt", "openssl", "pam", "systemd"]
+host_only = []

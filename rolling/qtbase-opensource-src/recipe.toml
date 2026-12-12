@@ -1,0 +1,21 @@
+[recipe]
+name = "qtbase-opensource-src"
+version = "5.15.19"
+release = 1
+description = "Qt 5 qmake Makefile generator tool"
+homepage = "https://www.qt.io/developers/"
+license_hint = "NOASSERTION"
+summary = """
+Qt 5 qmake Makefile generator tool
+
+"""
+
+[[source]]
+name = "qtbase-opensource-src"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["alsa-lib", "at-spi2-core", "cups", "dbus", "double-conversion", "fontconfig", "freetype", "glib2.0", "gtk+3.0", "harfbuzz", "icu", "krb5", "libdrm", "libglu", "libglvnd", "libinput", "libjpeg-turbo", "libpng1.6", "libproxy", "libx11", "libxcb", "libxext", "libxi", "libxkbcommon", "libxrender", "md4c", "mesa", "mtdev", "openssl", "pcre2", "publicsuffix", "pulseaudio", "sqlite3", "systemd", "vulkan-loader", "xcb-util", "xcb-util-image", "xcb-util-keysyms", "xcb-util-renderutil", "xcb-util-wm", "zlib", "zstd"]
+host_only = ["firebird4.0", "freetds", "mariadb", "pkg-kde-tools", "postgresql-19", "unixodbc"]

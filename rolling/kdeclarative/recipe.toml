@@ -1,0 +1,26 @@
+[recipe]
+name = "kdeclarative"
+version = "rolling"
+release = 1
+description = "provides integration of QML and KDE frameworks -- calendarevents"
+homepage = "https://invent.kde.org/frameworks/kdeclarative"
+license_hint = "NOASSERTION"
+summary = """
+provides integration of QML and KDE frameworks -- calendarevents
+
+"""
+
+[[source]]
+name = "kdeclarative"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kdeclarative-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kdeclarative-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kglobalaccel", "kguiaddons", "ki18n", "kwidgetsaddons", "libxkbcommon", "qt6-base", "qt6-declarative", "qt6-shadertools", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen"]

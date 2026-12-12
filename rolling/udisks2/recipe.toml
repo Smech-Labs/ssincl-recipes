@@ -1,0 +1,21 @@
+[recipe]
+name = "udisks2"
+version = "2.12.0"
+release = 1
+description = "D-Bus service to access and manipulate storage devices"
+homepage = "https://www.freedesktop.org/wiki/Software/udisks"
+license_hint = "NOASSERTION"
+summary = """
+D-Bus service to access and manipulate storage devices
+
+"""
+
+[[source]]
+name = "udisks2"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["acl", "docbook-xml", "docbook-xsl", "glib2.0", "libatasmart", "libblockdev", "libgudev", "libxslt", "policykit-1", "systemd", "util-linux"]
+host_only = ["gettext", "gir1.2-gio-2.0-dev", "gobject-introspection", "gtk-doc"]

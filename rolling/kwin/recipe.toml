@@ -1,0 +1,25 @@
+[recipe]
+name = "kwin"
+version = "rolling"
+release = 1
+description = "KDE window manager - devel files"
+homepage = "https://projects.kde.org/projects/kde/workspace/kwin"
+license_hint = "NOASSERTION"
+summary = """
+KDE window manager - devel files
+
+"""
+
+[[source]]
+name = "kwin"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kwin-{1}.tar.xz"
+
+[build_deps]
+needed = ["breeze", "extra-cmake-modules", "fontconfig", "freetype", "kauth", "kcmutils", "kcolorscheme", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "kdeclarative", "kdecoration", "kdoctools", "kglobalaccel", "kglobalacceld", "kguiaddons", "ki18n", "kidletime", "kirigami", "knewstuff", "knighttime", "knotifications", "kpackage", "krunner", "kscreenlocker", "kservice", "ksvg", "kwayland", "kwidgetsaddons", "kwindowsystem", "kxmlgui", "lcms2", "libcanberra", "libcap2", "libdisplay-info", "libdrm", "libei", "libepoxy", "libglvnd", "libinput", "libplasma", "libqaccessibilityclient", "libx11", "libxcb", "libxcursor", "libxcvt", "libxi", "libxkbcommon", "mesa", "pipewire", "plasma-activities", "qt6-5compat", "qt6-base", "qt6-declarative", "qt6-sensors", "qt6-svg", "qt6-tools", "qt6-wayland", "systemd", "wayland", "xcb-util", "xcb-util-cursor", "xcb-util-image", "xcb-util-keysyms", "xcb-util-wm", "xwayland"]
+host_only = ["cmake", "gettext", "plasma-wayland-protocols", "wayland-protocols"]

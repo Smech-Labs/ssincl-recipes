@@ -1,0 +1,21 @@
+[recipe]
+name = "mesa"
+version = "26.3.2"
+release = 1
+description = "generic buffer management API -- runtime"
+homepage = "https://mesa3d.org/"
+license_hint = "NOASSERTION"
+summary = """
+generic buffer management API -- runtime
+
+"""
+
+[[source]]
+name = "mesa"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["elfutils", "expat", "libdisplay-info", "libdrm", "libglvnd", "libpng1.6", "libva", "libx11", "libxcb", "libxext", "libxrandr", "libxshmfence", "libxxf86vm", "llvm-toolchain-22", "lm-sensors", "python3-defaults", "vulkan-loader", "wayland", "zlib", "zstd"]
+host_only = ["bison", "directx-headers", "flatbuffers", "flex", "glslang", "librust-rustc-hash-2-dev", "linux", "mako", "meson", "pycparser", "pyyaml", "rust-bindgen-cli", "rust-cbindgen", "rust-paste", "rust-syn", "rustc", "setuptools", "spirv-llvm-translator-22", "spirv-tools", "valgrind", "venus-protocol", "wayland-protocols", "xorgproto", "xtensor"]

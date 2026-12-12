@@ -1,0 +1,20 @@
+[recipe]
+name = "libxdmcp"
+version = "1.1.5"
+release = 1
+description = "X11 Display Manager Control Protocol library"
+license_hint = "NOASSERTION"
+summary = """
+X11 Display Manager Control Protocol library
+
+"""
+
+[[source]]
+name = "libxdmcp"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libbsd"]
+host_only = ["lynx", "xmlto", "xorg-sgml-doctools", "xorgproto", "xutils-dev"]

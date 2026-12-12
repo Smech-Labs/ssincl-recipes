@@ -1,0 +1,21 @@
+[recipe]
+name = "hfst-ospell"
+version = "0.5.4"
+release = 1
+description = "Spell checker library and tool based on HFST"
+homepage = "https://github.com/hfst/hfst-ospell"
+license_hint = "Apache-2.0"
+summary = """
+Spell checker library and tool based on HFST
+
+"""
+
+[[source]]
+name = "hfst-ospell"
+url = "https://github.com/hfst/hfst-ospell/archive/refs/tags/v0.5.4.tar.gz"
+sha256 = "839b386709e2873b09ffb966bd152a847862b1f3b87e59af10b8b2a612151fb0"
+unpack_to = "."
+
+[build_deps]
+needed = ["icu", "libarchive"]
+host_only = ["autoconf", "zip"]

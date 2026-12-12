@@ -1,0 +1,27 @@
+[recipe]
+name = "qt6-wayland"
+version = "rolling"
+release = 1
+description = "Qt 6 Wayland platform plugin"
+homepage = "https://www.qt.io/developers/"
+license_hint = "NOASSERTION"
+summary = """
+Qt 6 Wayland platform plugin
+
+"""
+
+[[source]]
+name = "qt6-wayland"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.qt.io/official_releases/qt/", suffix = "/", starts_with = "6." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/", suffix = "/", starts_with = "{1}." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/", prefix = "qtwayland-everywhere-src-", suffix = ".tar.xz" },
+]
+url = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/qtwayland-everywhere-src-{3}.tar.xz"
+
+[build_deps]
+needed = ["fontconfig", "libdrm", "libglvnd", "libxcomposite", "libxkbcommon", "mesa", "openssl", "qt6-base", "qt6-declarative", "qt6-svg", "vulkan-loader", "wayland", "xauth", "xorg-server", "zlib"]
+host_only = ["cmake", "ninja-build", "pkg-kde-tools"]

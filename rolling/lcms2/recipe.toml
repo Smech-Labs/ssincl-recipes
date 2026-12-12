@@ -1,0 +1,21 @@
+[recipe]
+name = "lcms2"
+version = "2.19.1"
+release = 1
+description = "Little CMS 2 color management library"
+homepage = "http://www.littlecms.com/"
+license_hint = "NOASSERTION"
+summary = """
+Little CMS 2 color management library
+
+"""
+
+[[source]]
+name = "lcms2"
+url = "http://www.littlecms.com/download/lcms2-2.19.1.tar.xz"
+sha256 = "97b1d0e9352ff0e85eeff7a3ec6e98b61cf8071418892c9e2967f43257a19ba9"
+unpack_to = "."
+
+[build_deps]
+needed = ["libjpeg-turbo", "tiff", "zlib"]
+host_only = ["meson"]

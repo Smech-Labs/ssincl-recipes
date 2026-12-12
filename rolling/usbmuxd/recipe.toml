@@ -1,0 +1,21 @@
+[recipe]
+name = "usbmuxd"
+version = "1.1.1"
+release = 1
+description = "USB multiplexor daemon for iPhone and iPod Touch devices"
+homepage = "https://github.com/libimobiledevice/usbmuxd"
+license_hint = "NOASSERTION"
+summary = """
+USB multiplexor daemon for iPhone and iPod Touch devices
+
+"""
+
+[[source]]
+name = "usbmuxd"
+url = "https://github.com/libimobiledevice/usbmuxd/archive/refs/tags/1.1.1.tar.gz"
+sha256 = "e7ce30143e69d77fc5aa6fb0cb5f0cfcdbeff47eb1ac7fd90ac259a90de9fadd"
+unpack_to = "."
+
+[build_deps]
+needed = ["libimobiledevice", "libplist", "libusb-1.0", "systemd"]
+host_only = []

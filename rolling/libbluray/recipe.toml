@@ -1,0 +1,21 @@
+[recipe]
+name = "libbluray"
+version = "1.5.0"
+release = 1
+description = "Blu-ray disc playback support library (shared library)"
+homepage = "https://www.videolan.org/developers/libbluray.html"
+license_hint = "NOASSERTION"
+summary = """
+Blu-ray disc playback support library (shared library)
+
+"""
+
+[[source]]
+name = "libbluray"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["fontconfig", "freetype", "libudfread", "libxml2"]
+host_only = ["java-common", "meson", "ninja-build"]

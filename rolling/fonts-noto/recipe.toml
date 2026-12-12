@@ -1,0 +1,21 @@
+[recipe]
+name = "fonts-noto"
+version = "20201225"
+release = 1
+description = "metapackage to pull in all Noto fonts"
+homepage = "https://www.google.com/get/noto/"
+license_hint = "NOASSERTION"
+summary = """
+metapackage to pull in all Noto fonts
+
+"""
+
+[[source]]
+name = "fonts-noto"
+url = "https://www.google.com/get/noto/fonts-noto-20201225.tar.xz"
+sha256 = "745ad40ef30838ea4d62bc302aa977280b719e917a9bc985276247770e631ce8"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["lcdf-typetools", "woff2"]

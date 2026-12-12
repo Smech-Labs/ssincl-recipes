@@ -1,0 +1,21 @@
+[recipe]
+name = "libtool"
+version = "2.6.2"
+release = 1
+description = "Generic library support script"
+homepage = "https://www.gnu.org/software/libtool/"
+license_hint = "GPL-2.0-only"
+summary = """
+Generic library support script
+
+"""
+
+[[source]]
+name = "libtool"
+url = "https://ftp.gnu.org/gnu/libtool/libtool-2.6.2.tar.xz"
+sha256 = "2ef1067c16c97db930fd740cc9bc3d3ba9a583804ae5ac42cc3e8719e49e191e"
+unpack_to = "."
+
+[build_deps]
+needed = ["gcc-defaults", "texinfo", "zlib"]
+host_only = ["autoconf", "automake", "file", "gnulib", "help2man"]

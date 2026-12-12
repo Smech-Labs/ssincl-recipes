@@ -1,0 +1,21 @@
+[recipe]
+name = "json-glib"
+version = "1.10.8"
+release = 1
+description = "GLib JSON manipulation library (introspection data)"
+homepage = "https://wiki.gnome.org/Projects/JsonGlib"
+license_hint = "CC0-1.0 AND LGPL-2.1-or-later AND MIT"
+summary = """
+GLib JSON manipulation library (introspection data)
+
+"""
+
+[[source]]
+name = "json-glib"
+url = "https://download.gnome.org/sources/json-glib/1.10/json-glib-1.10.8.tar.xz"
+sha256 = "55c5c141a564245b8f8fbe7698663c87a45a7333c2a2c56f06f811ab73b212dd"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "libxslt"]
+host_only = ["gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "meson", "python-docutils"]

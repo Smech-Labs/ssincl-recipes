@@ -1,0 +1,21 @@
+[recipe]
+name = "rsync"
+version = "3.5.2"
+release = 1
+description = "fast, versatile, remote (and local) file-copying tool"
+homepage = "https://rsync.samba.org/"
+license_hint = "NOASSERTION"
+summary = """
+fast, versatile, remote (and local) file-copying tool
+
+"""
+
+[[source]]
+name = "rsync"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["acl", "attr", "libidn2", "lz4", "openssl", "popt", "python3-defaults", "xxhash", "zlib", "zstd"]
+host_only = ["python-cmarkgfm"]

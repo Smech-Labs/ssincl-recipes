@@ -1,0 +1,21 @@
+[recipe]
+name = "libcloudproviders"
+version = "0.4.2"
+release = 1
+description = "cloud provider library"
+homepage = "https://gnome.pages.gitlab.gnome.org/libcloudproviders/"
+license_hint = "LGPL-3-only"
+summary = """
+cloud provider library
+
+"""
+
+[[source]]
+name = "libcloudproviders"
+url = "https://download.gnome.org/sources/libcloudproviders/0.4/libcloudproviders-0.4.2.tar.xz"
+sha256 = "935e3768a7e549a40ffc8a26c0de719c6c36ad9c055a13ecefe3ea9a9bc9feab"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0"]
+host_only = ["gir1.2-gio-2.0-dev", "gobject-introspection", "meson", "vala"]

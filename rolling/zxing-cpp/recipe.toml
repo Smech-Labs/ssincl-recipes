@@ -1,0 +1,21 @@
+[recipe]
+name = "zxing-cpp"
+version = "3.2.2"
+release = 1
+description = "C++ port of ZXing library (library files)"
+homepage = "https://github.com/zxing-cpp/zxing-cpp"
+license_hint = "Apache-2.0"
+summary = """
+C++ port of ZXing library (library files)
+
+"""
+
+[[source]]
+name = "zxing-cpp"
+url = "https://github.com/zxing-cpp/zxing-cpp/archive/refs/tags/v3.2.2.tar.gz"
+sha256 = "0eedf11b78ec465538c5b168b27fcfcdf702cf6b554e054c8127ceeb7f97f503"
+unpack_to = "."
+
+[build_deps]
+needed = ["libwebp", "opencv", "python3-defaults", "qt6-base", "qt6-declarative", "qt6-multimedia"]
+host_only = ["cmake", "libstb", "nanobind", "numpy", "pillow", "scikit-build-core"]

@@ -1,0 +1,25 @@
+[recipe]
+name = "milou"
+version = "rolling"
+release = 1
+description = "Dedicated search plasmoid"
+homepage = "https://invent.kde.org/plasma/milou"
+license_hint = "NOASSERTION"
+summary = """
+Dedicated search plasmoid
+
+"""
+
+[[source]]
+name = "milou"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/milou-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "ki18n", "krunner", "ksvg", "libplasma", "libxkbcommon", "qt6-base", "qt6-declarative"]
+host_only = ["cmake", "gettext"]

@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-systemmonitor"
+version = "rolling"
+release = 1
+description = "System monitor for the Plasma desktop"
+homepage = "https://apps.kde.org/en/plasma-systemmonitor"
+license_hint = "NOASSERTION"
+summary = """
+System monitor for the Plasma desktop
+
+"""
+
+[[source]]
+name = "plasma-systemmonitor"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-systemmonitor-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcrash", "kdbusaddons", "kglobalaccel", "ki18n", "kio", "kirigami", "kirigami-addons", "kitemmodels", "knewstuff", "kpackage", "kservice", "kwindowsystem", "libksysguard", "qt6-base", "qt6-declarative", "xauth", "xorg-server"]
+host_only = ["cmake"]

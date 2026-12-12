@@ -1,0 +1,21 @@
+[recipe]
+name = "opus"
+version = "1.6.1"
+release = 1
+description = "Opus codec runtime library"
+homepage = "http://www.opus-codec.org"
+license_hint = "NOASSERTION"
+summary = """
+Opus codec runtime library
+
+"""
+
+[[source]]
+name = "opus"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

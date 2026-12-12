@@ -1,0 +1,21 @@
+[recipe]
+name = "libksba"
+version = "1.9.2"
+release = 1
+description = "X.509 and CMS support library"
+homepage = "https://www.gnupg.org/related_software/libksba/"
+license_hint = "NOASSERTION"
+summary = """
+X.509 and CMS support library
+
+"""
+
+[[source]]
+name = "libksba"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libgpg-error", "texinfo"]
+host_only = []

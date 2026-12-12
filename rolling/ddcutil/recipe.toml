@@ -1,0 +1,21 @@
+[recipe]
+name = "ddcutil"
+version = "3.0.2"
+release = 1
+description = "Control monitor settings - Standalone command line application"
+homepage = "https://www.ddcutil.com"
+license_hint = "NOASSERTION"
+summary = """
+Control monitor settings - Standalone command line application
+
+"""
+
+[[source]]
+name = "ddcutil"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["acl", "dbus", "glib2.0", "jansson", "libdrm", "libusb-1.0", "libxrandr", "systemd"]
+host_only = ["i2c-tools"]

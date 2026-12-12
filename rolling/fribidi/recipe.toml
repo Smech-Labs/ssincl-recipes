@@ -1,0 +1,21 @@
+[recipe]
+name = "fribidi"
+version = "1.0.16"
+release = 1
+description = "Free Implementation of the Unicode BiDi algorithm"
+homepage = "http://www.fribidi.org/"
+license_hint = "NOASSERTION"
+summary = """
+Free Implementation of the Unicode BiDi algorithm
+
+"""
+
+[[source]]
+name = "fribidi"
+url = "http://www.fribidi.org/fribidi-1.0.16.tar.xz"
+sha256 = "dc4c200ae76fffe14bf92312562fc1812fd51a997baa9648317d5e5048154ff8"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["help2man"]

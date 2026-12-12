@@ -1,0 +1,21 @@
+[recipe]
+name = "python-bcrypt"
+version = "5.0.0"
+release = 1
+description = "password hashing library for Python 3"
+homepage = "https://github.com/pyca/bcrypt"
+license_hint = "Apache-2.0"
+summary = """
+password hashing library for Python 3
+
+"""
+
+[[source]]
+name = "python-bcrypt"
+url = "https://files.pythonhosted.org/packages/d4/36/3329e2518d70ad8e2e5817d5a4cac6bba05a47767ec416c7d020a965f408/bcrypt-5.0.0.tar.gz"
+sha256 = "f748f7c2d6fd375cc93d3fba7ef4a9e3a092421b8dbf34d8d4dc06be9492dfdd"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["librust-base64-0.22+default-dev", "librust-bcrypt+default-dev", "librust-bcrypt-pbkdf+default-dev", "librust-getrandom-0.4+default-dev", "librust-pyo3+abi3-dev", "librust-pyo3+default-dev", "librust-pyo3+extension-module-dev", "librust-subtle-2+default-dev", "pytest", "python-setuptools-rust", "rustc"]

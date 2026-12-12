@@ -1,0 +1,21 @@
+[recipe]
+name = "libxslt"
+version = "1.1.45"
+release = 1
+description = "XSLT 1.0 command line processor"
+homepage = "https://gitlab.gnome.org/GNOME/libxslt/-/wikis/home"
+license_hint = "NOASSERTION"
+summary = """
+XSLT 1.0 command line processor
+
+"""
+
+[[source]]
+name = "libxslt"
+url = "https://download.gnome.org/sources/libxslt/1.1/libxslt-1.1.45.tar.xz"
+sha256 = "9acfe68419c4d06a45c550321b3212762d92f41465062ca4ea19e632ee5d216e"
+unpack_to = "."
+
+[build_deps]
+needed = ["docbook-xsl", "libgcrypt20", "libxml2", "perl"]
+host_only = ["rename"]

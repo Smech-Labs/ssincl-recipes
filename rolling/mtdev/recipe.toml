@@ -1,0 +1,21 @@
+[recipe]
+name = "mtdev"
+version = "1.1.7"
+release = 1
+description = "Multitouch Protocol Translation Library - test tools"
+homepage = "https://bitmath.se/org/code/mtdev/"
+license_hint = "NOASSERTION"
+summary = """
+Multitouch Protocol Translation Library - test tools
+
+"""
+
+[[source]]
+name = "mtdev"
+url = "https://bitmath.se/org/code/mtdev/mtdev-1.1.7.tar.gz"
+sha256 = "a55bd02a9af4dd266c0042ec608744fff3a017577614c057da09f1f4566ea32c"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

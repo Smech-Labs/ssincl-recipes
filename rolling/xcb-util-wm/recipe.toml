@@ -1,0 +1,21 @@
+[recipe]
+name = "xcb-util-wm"
+version = "0.4.2"
+release = 1
+description = "utility libraries for X C Binding -- ewmh"
+homepage = "https://xcb.freedesktop.org"
+license_hint = "MIT"
+summary = """
+utility libraries for X C Binding -- ewmh
+
+"""
+
+[[source]]
+name = "xcb-util-wm"
+url = "https://www.x.org/releases/individual/lib/xcb-util-wm-0.4.2.tar.xz"
+sha256 = "62c34e21d06264687faea7edbf63632c9f04d55e72114aa4a57bb95e4f888a0b"
+unpack_to = "."
+
+[build_deps]
+needed = ["libxcb"]
+host_only = ["xutils-dev"]

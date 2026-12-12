@@ -1,0 +1,21 @@
+[recipe]
+name = "p11-kit"
+version = "0.26.6"
+release = 1
+description = "p11-glue utilities"
+homepage = "https://p11-glue.github.io/p11-glue/p11-kit.html"
+license_hint = "NOASSERTION"
+summary = """
+p11-glue utilities
+
+"""
+
+[[source]]
+name = "p11-kit"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libbsd", "libffi", "libtasn1-6", "python3-defaults"]
+host_only = ["gtk-doc"]

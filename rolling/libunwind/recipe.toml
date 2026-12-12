@@ -1,0 +1,21 @@
+[recipe]
+name = "libunwind"
+version = "1.8.1"
+release = 1
+description = "library to determine the call-chain of a program - runtime"
+homepage = "https://github.com/libunwind/libunwind"
+license_hint = "MIT"
+summary = """
+library to determine the call-chain of a program - runtime
+
+"""
+
+[[source]]
+name = "libunwind"
+url = "https://github.com/libunwind/libunwind/archive/refs/tags/v1.8.1.tar.gz"
+sha256 = "38833b7b1582db7d76485a62a213706c9252b3dab7380069fea5824e823d8e41"
+unpack_to = "."
+
+[build_deps]
+needed = ["xz"]
+host_only = ["texlive-extra"]

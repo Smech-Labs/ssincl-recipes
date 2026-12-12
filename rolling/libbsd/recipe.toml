@@ -1,0 +1,21 @@
+[recipe]
+name = "libbsd"
+version = "0.12.2"
+release = 1
+description = "utility functions from BSD systems - shared library"
+homepage = "https://libbsd.freedesktop.org/"
+license_hint = "BSD-3-Clause"
+summary = """
+utility functions from BSD systems - shared library
+
+"""
+
+[[source]]
+name = "libbsd"
+url = "https://libbsd.freedesktop.org/releases/libbsd-0.12.2.tar.xz"
+sha256 = "b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014"
+unpack_to = "."
+
+[build_deps]
+needed = ["libmd"]
+host_only = []

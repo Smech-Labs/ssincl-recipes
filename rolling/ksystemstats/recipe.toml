@@ -1,0 +1,25 @@
+[recipe]
+name = "ksystemstats"
+version = "rolling"
+release = 1
+description = "plugin based system monitoring daemon"
+homepage = "https://www.kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+plugin based system monitoring daemon
+
+"""
+
+[[source]]
+name = "ksystemstats"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/ksystemstats-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcoreaddons", "kcrash", "ki18n", "kio", "libcap2", "libdrm", "libksysguard", "libnl3", "lm-sensors", "networkmanager-qt", "qt6-base", "solid", "systemd"]
+host_only = ["cmake", "gettext"]

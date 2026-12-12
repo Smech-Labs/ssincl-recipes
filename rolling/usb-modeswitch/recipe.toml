@@ -1,0 +1,21 @@
+[recipe]
+name = "usb-modeswitch"
+version = "2.6.2"
+release = 1
+description = "mode switching tool for controlling \"flip flop\" USB devices"
+homepage = "https://www.draisberghof.de/usb_modeswitch/"
+license_hint = "GPL-2.0-or-later"
+summary = """
+mode switching tool for controlling "flip flop" USB devices
+
+"""
+
+[[source]]
+name = "usb-modeswitch"
+url = "https://www.draisberghof.de/usb_modeswitch/usb-modeswitch-2.6.2.tar.bz2"
+sha256 = "f7abd337784a9d1bd39cb8a587518aff6f2a43d916145eafd80b1b8b7146db66"
+unpack_to = "."
+
+[build_deps]
+needed = ["jimtcl", "libusb-1.0"]
+host_only = []

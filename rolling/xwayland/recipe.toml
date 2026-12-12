@@ -1,0 +1,21 @@
+[recipe]
+name = "xwayland"
+version = "24.1.15"
+release = 1
+description = "X server for running X clients under Wayland"
+homepage = "https://www.x.org/"
+license_hint = "NOASSERTION"
+summary = """
+X server for running X clients under Wayland
+
+"""
+
+[[source]]
+name = "xwayland"
+url = "https://www.x.org/releases/individual/xserver/xwayland-24.1.15.tar.xz"
+sha256 = "7311b4bcda22cfc19cb99680eb1c35cfc1ea885981310639f0429fe2948c122e"
+unpack_to = "."
+
+[build_deps]
+needed = ["libdecor-0", "libdrm", "libei", "libepoxy", "libtirpc", "libxcvt", "libxfont", "libxkbfile", "libxshmfence", "libxv", "mesa", "pixman", "wayland", "xfonts-utils"]
+host_only = ["egl-wayland", "libgcrypt-dev", "meson", "wayland-protocols", "xorgproto", "xtrans"]

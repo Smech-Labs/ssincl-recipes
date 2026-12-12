@@ -1,0 +1,21 @@
+[recipe]
+name = "openssl"
+version = "3.6.5"
+release = 1
+description = "Secure Sockets Layer toolkit - cryptographic utility"
+homepage = "https://openssl-library.org"
+license_hint = "NOASSERTION"
+summary = """
+Secure Sockets Layer toolkit - cryptographic utility
+
+"""
+
+[[source]]
+name = "openssl"
+url = "https://openssl-library.org/openssl-3.6.5.tar.xz"
+sha256 = "34f3cdd50f52b77516abd9e558378f79bab9f7a3faefb3bd2bfed58c6cc2af74"
+unpack_to = "."
+
+[build_deps]
+needed = ["zlib", "zstd"]
+host_only = []

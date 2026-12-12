@@ -1,0 +1,25 @@
+[recipe]
+name = "breeze-gtk"
+version = "rolling"
+release = 1
+description = "GTK theme built to match KDE's Breeze"
+homepage = "https://invent.kde.org/plasma/breeze-gtk"
+license_hint = "NOASSERTION"
+summary = """
+GTK theme built to match KDE's Breeze
+
+"""
+
+[[source]]
+name = "breeze-gtk"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/breeze-gtk-{1}.tar.xz"
+
+[build_deps]
+needed = ["breeze", "extra-cmake-modules", "glib2.0", "gtk+3.0", "qt6-base"]
+host_only = ["cmake", "pycairo", "sassc"]

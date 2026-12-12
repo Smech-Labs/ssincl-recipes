@@ -1,0 +1,21 @@
+[recipe]
+name = "libseccomp"
+version = "2.6.2"
+release = 1
+description = "helper tools for high level interface to Linux seccomp filter"
+homepage = "https://github.com/seccomp/libseccomp"
+license_hint = "LGPL-2.1-only"
+summary = """
+helper tools for high level interface to Linux seccomp filter
+
+"""
+
+[[source]]
+name = "libseccomp"
+url = "https://github.com/seccomp/libseccomp/archive/refs/tags/v2.6.2.tar.gz"
+sha256 = "4e3dfa94dfc4c2aa21e5e707e5bfebc87063f2461b1d22f84e9d1ed507db7e4b"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["cython", "gperf", "linux", "setuptools"]

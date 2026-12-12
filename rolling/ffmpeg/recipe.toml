@@ -1,0 +1,21 @@
+[recipe]
+name = "ffmpeg"
+version = "9.1"
+release = 1
+description = "Tools for transcoding, streaming and playing of multimedia files"
+homepage = "https://ffmpeg.org/"
+license_hint = "GPL-2.0-or-later"
+summary = """
+Tools for transcoding, streaming and playing of multimedia files
+
+"""
+
+[[source]]
+name = "ffmpeg"
+url = "https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz"
+sha256 = "1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433"
+unpack_to = "."
+
+[build_deps]
+needed = ["aom", "bzip2", "chromaprint", "codec2", "curl", "dav1d", "flite", "fontconfig", "freetype", "fribidi", "game-music-emu", "gnutls28", "harfbuzz", "jpeg-xl", "lame", "libass", "libbluray", "libbs2b", "libdrm", "libdvdnav", "libdvdread", "libgsm", "libmysofa", "libopenmpt", "libplacebo", "librabbitmq", "librist", "librsvg", "libsoxr", "libssh", "libtheora", "libva", "libvdpau", "libvidstab", "libvorbis", "libvpl", "libvpx", "libwebp", "libxcb", "libxml2", "libxv", "lilv", "ocl-icd", "opencore-amr", "openjpeg2", "opus", "pulseaudio", "rubberband", "rust-rav1e", "samba", "sdl2-compat", "shine", "snappy", "speex", "srt", "svt-av1", "tesseract", "texinfo", "twolame", "vulkan-loader", "x264", "x265", "xvidcore", "xz", "zeromq3", "zimg", "zlib", "zvbi"]
+host_only = ["aribb24", "frei0r", "glslang", "jackd2", "ladspa-sdk", "libavc1394", "libcdio-paranoia", "libdc1394", "libiec61883", "lksctp-tools", "llvm-defaults", "nasm", "nv-codec-headers", "openal-soft", "spirv-headers", "vo-amrwbenc"]

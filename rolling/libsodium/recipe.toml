@@ -1,0 +1,21 @@
+[recipe]
+name = "libsodium"
+version = "1.0.22"
+release = 1
+description = "Network communication, cryptography and signaturing library"
+homepage = "https://www.libsodium.org/"
+license_hint = "NOASSERTION"
+summary = """
+Network communication, cryptography and signaturing library
+
+"""
+
+[[source]]
+name = "libsodium"
+url = "https://www.libsodium.org/libsodium-1.0.22.tar.xz"
+sha256 = "bc27f8c752f8186841eae30fc8beaaa6a5a7fa0a98bf27feeaef477b0d6b6870"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

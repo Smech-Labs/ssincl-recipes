@@ -1,0 +1,21 @@
+[recipe]
+name = "libbs2b"
+version = "3.1.0"
+release = 1
+description = "Bauer stereophonic-to-binaural DSP library"
+homepage = "https://bs2b.sourceforge.net/"
+license_hint = "NOASSERTION"
+summary = """
+Bauer stereophonic-to-binaural DSP library
+
+"""
+
+[[source]]
+name = "libbs2b"
+url = "https://bs2b.sourceforge.net/libbs2b-3.1.0.tar.xz"
+sha256 = "074a4c1e961c9fdef207993584480e123faae09abdbc129599fab75722cfed02"
+unpack_to = "."
+
+[build_deps]
+needed = ["libsndfile"]
+host_only = []

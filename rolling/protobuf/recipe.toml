@@ -1,0 +1,21 @@
+[recipe]
+name = "protobuf"
+version = "3.21.12"
+release = 1
+description = "protocol buffers compiler library (development files)"
+homepage = "https://github.com/google/protobuf/"
+license_hint = "BSD-3-Clause"
+summary = """
+protocol buffers compiler library (development files)
+
+"""
+
+[[source]]
+name = "protobuf"
+url = "https://github.com/google/protobuf/archive/refs/tags/v3.21.12.tar.gz"
+sha256 = "930c2c3b5ecc6c9c12615cf5ad93f1cd6e12d0aba862b572e076259970ac3a53"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults", "zlib"]
+host_only = ["gem2deb", "googletest", "rake-compiler", "setuptools", "six", "unzip", "xmlto"]

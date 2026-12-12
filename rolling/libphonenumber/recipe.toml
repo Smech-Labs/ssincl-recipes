@@ -1,0 +1,21 @@
+[recipe]
+name = "libphonenumber"
+version = "8.13.51"
+release = 1
+description = "geocoding phone numbers"
+homepage = "https://github.com/googlei18n/libphonenumber/"
+license_hint = "Apache-2.0"
+summary = """
+geocoding phone numbers
+
+"""
+
+[[source]]
+name = "libphonenumber"
+url = "https://github.com/googlei18n/libphonenumber/archive/refs/tags/v8.13.51.tar.gz"
+sha256 = "c96da523824546a91b4bd6753a54f2ab7f4979d87729407170b58066e245f5bc"
+unpack_to = "."
+
+[build_deps]
+needed = ["abseil", "icu", "protobuf", "re2"]
+host_only = ["build-helper-maven-plugin", "cmake", "exec-maven-plugin", "google-auto-value-java", "googletest", "java-common", "junit4", "maven-antrun-plugin", "maven-assembly-plugin", "maven-bundle-plugin", "maven-compiler-plugin", "maven-debian-helper", "maven-jar-plugin", "maven-javadoc-plugin", "maven-war-plugin", "mockito", "servlet-api"]

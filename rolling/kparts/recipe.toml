@@ -1,0 +1,26 @@
+[recipe]
+name = "kparts"
+version = "rolling"
+release = 1
+description = "Document centric plugin system"
+homepage = "https://invent.kde.org/frameworks/kparts"
+license_hint = "NOASSERTION"
+summary = """
+Document centric plugin system
+
+"""
+
+[[source]]
+name = "kparts"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kparts-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kparts-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "ki18n", "kio", "kjobwidgets", "kservice", "kwidgetsaddons", "kxmlgui", "qt6-base", "qt6-declarative", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen"]

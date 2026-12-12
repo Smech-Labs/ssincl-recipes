@@ -1,0 +1,21 @@
+[recipe]
+name = "ngtcp2"
+version = "1.24.0"
+release = 1
+description = "QUIC protocol library"
+homepage = "https://github.com/ngtcp2/ngtcp2"
+license_hint = "MIT"
+summary = """
+QUIC protocol library
+
+"""
+
+[[source]]
+name = "ngtcp2"
+url = "https://github.com/ngtcp2/ngtcp2/archive/refs/tags/v1.24.0.tar.gz"
+sha256 = "d3f23813fda53f5eb573e3b4a0fa25bfa12be8adea1828ae40396b8245302a44"
+unpack_to = "."
+
+[build_deps]
+needed = ["gnutls28", "openssl"]
+host_only = ["cunit"]

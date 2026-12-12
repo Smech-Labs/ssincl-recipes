@@ -1,0 +1,21 @@
+[recipe]
+name = "spdlog"
+version = "1.17.0"
+release = 1
+description = "Very fast, header only or compiled, C++ logging library"
+homepage = "https://github.com/gabime/spdlog"
+license_hint = "MIT"
+summary = """
+Very fast, header only or compiled, C++ logging library
+
+"""
+
+[[source]]
+name = "spdlog"
+url = "https://github.com/gabime/spdlog/archive/refs/tags/v1.17.0.tar.gz"
+sha256 = "d8862955c6d74e5846b3f580b1605d2428b11d97a410d86e2fb13e857cd3a744"
+unpack_to = "."
+
+[build_deps]
+needed = ["fmtlib", "systemd"]
+host_only = ["catch2", "cmake", "ninja-build", "pkg-kde-tools"]

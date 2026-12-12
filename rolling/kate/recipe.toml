@@ -1,0 +1,26 @@
+[recipe]
+name = "kate"
+version = "rolling"
+release = 1
+description = "powerful text editor"
+homepage = "https://kate-editor.org/"
+license_hint = "NOASSERTION"
+summary = """
+powerful text editor
+
+"""
+
+[[source]]
+name = "kate"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kate-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kate-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "kdoctools", "kguiaddons", "ki18n", "kiconthemes", "knewstuff", "ktexteditor", "ktextwidgets", "kuserfeedback", "kwallet", "kwindowsystem", "kxmlgui", "qt6-base", "qt6-declarative", "qtkeychain", "xauth", "xorg-server"]
+host_only = ["cmake", "gettext", "singleapplication"]

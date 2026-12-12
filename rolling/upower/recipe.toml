@@ -1,0 +1,21 @@
+[recipe]
+name = "upower"
+version = "1.91.5"
+release = 1
+description = "abstraction for power management"
+homepage = "https://upower.freedesktop.org/"
+license_hint = "NOASSERTION"
+summary = """
+abstraction for power management
+
+"""
+
+[[source]]
+name = "upower"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "libgudev", "libimobiledevice", "libxslt", "policykit-1", "systemd"]
+host_only = ["gettext", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "gtk-doc", "meson"]

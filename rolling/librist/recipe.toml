@@ -1,0 +1,21 @@
+[recipe]
+name = "librist"
+version = "0.2.21"
+release = 1
+description = "Reliable Internet Stream Transport -- shared library"
+homepage = "https://code.videolan.org/rist/librist"
+license_hint = "NOASSERTION"
+summary = """
+Reliable Internet Stream Transport -- shared library
+
+"""
+
+[[source]]
+name = "librist"
+url = "https://code.videolan.org/rist/librist/librist-0.2.21.tar.xz"
+sha256 = "28d070dc5862f747296189f0ca8621eabf9a2f075e24fabbdd74eb48a9beb395"
+unpack_to = "."
+
+[build_deps]
+needed = ["cjson", "gnutls28", "lz4", "python3-defaults"]
+host_only = ["cmake", "cmocka", "libmicrohttpd", "meson"]

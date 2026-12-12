@@ -1,0 +1,21 @@
+[recipe]
+name = "sord"
+version = "0.16.22"
+release = 1
+description = "library for storing RDF data in memory - utilities"
+homepage = "https://drobilla.net/software/sord.html"
+license_hint = "NOASSERTION"
+summary = """
+library for storing RDF data in memory - utilities
+
+"""
+
+[[source]]
+name = "sord"
+url = "https://drobilla.net/software/sord.html/sord-0.16.22.tar.xz"
+sha256 = "22a01bd776eb5ca6ffeaee70496ad182e6aae087f84797dcafe8c57a04203242"
+unpack_to = "."
+
+[build_deps]
+needed = ["pcre2", "python3-defaults", "serd", "zix"]
+host_only = ["meson"]

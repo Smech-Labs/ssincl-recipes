@@ -1,0 +1,21 @@
+[recipe]
+name = "bolt"
+version = "0.9.11"
+release = 1
+description = "system daemon to manage thunderbolt 3 devices"
+homepage = "https://gitlab.freedesktop.org/bolt/bolt"
+license_hint = "LGPL-2.1-only"
+summary = """
+system daemon to manage thunderbolt 3 devices
+
+"""
+
+[[source]]
+name = "bolt"
+url = "https://gitlab.freedesktop.org/bolt/bolt/-/archive/0.9.11/bolt-0.9.11.tar.gz"
+sha256 = "cde4fc6d4a188e37d088cf59a5b2d174ac4b03d57bf9d084d711ba92105c33c0"
+unpack_to = "."
+
+[build_deps]
+needed = ["docbook-xml", "glib2.0", "libxml2", "libxslt", "policykit-1", "pygobject", "systemd"]
+host_only = ["asciidoc", "dbus-python", "meson", "python-dbusmock", "umockdev", "xmlto"]

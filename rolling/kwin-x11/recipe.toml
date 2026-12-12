@@ -1,0 +1,21 @@
+[recipe]
+name = "kwin-x11"
+version = "6.7.4"
+release = 1
+description = "KDE window manager, X11 version"
+homepage = "https://invent.kde.org/plasma/kwin-x11"
+license_hint = "BSD-3-Clause AND CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND LGPL-2.0-only AND LGPL-2.0-or-later"
+summary = """
+KDE window manager, X11 version
+
+"""
+
+[[source]]
+name = "kwin-x11"
+url = "https://download.kde.org/stable/plasma/6.7.4/kwin-x11-6.7.4.tar.xz"
+sha256 = "2c471ec076532b657a101761a3505ae4521aca3d90c86d783c813f42622a1e2e"
+unpack_to = "."
+
+[build_deps]
+needed = ["breeze", "extra-cmake-modules", "fontconfig", "freetype", "kauth", "kcmutils", "kcolorscheme", "kconfig", "kconfigwidgets", "kcoreaddons", "kcrash", "kdbusaddons", "kdeclarative", "kdecoration", "kdoctools", "kglobalaccel", "kglobalacceld", "kguiaddons", "ki18n", "kidletime", "kirigami", "knewstuff", "knighttime", "knotifications", "kpackage", "krunner", "kscreenlocker", "kservice", "ksvg", "kwayland", "kwidgetsaddons", "kwindowsystem", "kxmlgui", "lcms2", "libcanberra", "libcap2", "libdisplay-info", "libdrm", "libei", "libepoxy", "libglvnd", "libplasma", "libqaccessibilityclient", "libx11", "libxcb", "libxcursor", "libxi", "libxkbcommon", "mesa", "plasma-activities", "python3-defaults", "qt6-5compat", "qt6-base", "qt6-declarative", "qt6-sensors", "qt6-svg", "qt6-tools", "qt6-wayland", "systemd", "wayland", "xcb-util", "xcb-util-cursor", "xcb-util-image", "xcb-util-keysyms", "xcb-util-wm", "xwayland"]
+host_only = ["cmake", "gettext", "plasma-wayland-protocols", "wayland-protocols"]

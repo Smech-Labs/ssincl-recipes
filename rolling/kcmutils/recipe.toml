@@ -1,0 +1,26 @@
+[recipe]
+name = "kcmutils"
+version = "rolling"
+release = 1
+description = "Extra APIs to write KConfig modules"
+homepage = "https://invent.kde.org/frameworks/kcmutils"
+license_hint = "NOASSERTION"
+summary = """
+Extra APIs to write KConfig modules
+
+"""
+
+[[source]]
+name = "kcmutils"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kcmutils-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kcmutils-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfigwidgets", "kcoreaddons", "kguiaddons", "ki18n", "kio", "kirigami", "kitemviews", "kwidgetsaddons", "kxmlgui", "qt6-base", "qt6-declarative", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "jimtcl"
+version = "0.84"
+release = 1
+description = "small-footprint implementation of Tcl named Jim"
+homepage = "http://jim.tcl.tk/"
+license_hint = "NOASSERTION"
+summary = """
+small-footprint implementation of Tcl named Jim
+
+"""
+
+[[source]]
+name = "jimtcl"
+url = "http://jim.tcl.tk/jimtcl-0.84.tar.xz"
+sha256 = "e82d82fc631f621cedadca720e6af47b2eef50989cdc852d3299aee6abf30312"
+unpack_to = "."
+
+[build_deps]
+needed = ["openssl"]
+host_only = ["asciidoc", "help2man"]

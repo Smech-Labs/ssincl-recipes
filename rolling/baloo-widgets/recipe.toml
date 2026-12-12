@@ -1,0 +1,26 @@
+[recipe]
+name = "baloo-widgets"
+version = "rolling"
+release = 1
+description = "Wigets for use with Baloo - binaries"
+homepage = "https://invent.kde.org/frameworks/baloo"
+license_hint = "NOASSERTION"
+summary = """
+Wigets for use with Baloo - binaries
+
+"""
+
+[[source]]
+name = "baloo-widgets"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "baloo-widgets-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/baloo-widgets-{2}.tar.xz"
+
+[build_deps]
+needed = ["baloo", "extra-cmake-modules", "kconfig", "kfilemetadata", "ki18n", "kio", "kservice", "qt6-base"]
+host_only = ["cmake", "gettext"]

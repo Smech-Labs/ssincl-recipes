@@ -1,0 +1,20 @@
+[recipe]
+name = "tcp-wrappers"
+version = "7.6.q"
+release = 1
+description = "Wietse Venema's TCP wrapper utilities"
+license_hint = "NOASSERTION"
+summary = """
+Wietse Venema's TCP wrapper utilities
+
+"""
+
+[[source]]
+name = "tcp-wrappers"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "network-manager"
+version = "1.58.1"
+release = 1
+description = "network management framework (daemon and userspace tools)"
+homepage = "https://networkmanager.dev/"
+license_hint = "NOASSERTION"
+summary = """
+network management framework (daemon and userspace tools)
+
+"""
+
+[[source]]
+name = "network-manager"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["audit", "bluez", "curl", "dbus", "glib2.0", "gnutls28", "iproute2", "jansson", "libbpf", "libndp", "libpsl", "libselinux", "mobile-broadband-provider-info", "modemmanager", "newt", "policykit-1", "ppp", "pygobject", "readline", "systemd", "util-linux"]
+host_only = ["dbus-python", "gcc-bpf", "gettext", "gir1.2-gio-2.0-dev", "gobject-introspection", "gtk-doc", "libteam", "linux", "meson", "pexpect", "vala"]

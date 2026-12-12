@@ -1,0 +1,21 @@
+[recipe]
+name = "cryptsetup"
+version = "2.8.9"
+release = 1
+description = "disk encryption support - startup scripts"
+homepage = "https://gitlab.com/cryptsetup/cryptsetup"
+license_hint = "GPL-2.0-only"
+summary = """
+disk encryption support - startup scripts
+
+"""
+
+[[source]]
+name = "cryptsetup"
+url = "https://gitlab.com/cryptsetup/cryptsetup/-/archive/v2.8.9/cryptsetup-v2.8.9.tar.gz"
+sha256 = "98fa506dfa8a2ac7434bc6abd5403cc1e2fc29d06307211a57b8cae77ad37889"
+unpack_to = "."
+
+[build_deps]
+needed = ["docbook-xml", "docbook-xsl", "jq", "json-c", "libselinux", "libsepol", "libssh", "libtool", "libxslt", "lvm2", "openssl", "popt", "procps", "util-linux"]
+host_only = ["asciidoctor", "autoconf", "automake", "gettext", "vim"]

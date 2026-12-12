@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-activities"
+version = "rolling"
+release = 1
+description = "core components for the KDE's Activities system - shared library"
+homepage = "https://invent.kde.org/plasma/plasma-activities"
+license_hint = "NOASSERTION"
+summary = """
+core components for the KDE's Activities system - shared library
+
+"""
+
+[[source]]
+name = "plasma-activities"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-activities-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "kwindowsystem", "libxkbcommon", "qt6-base", "qt6-declarative"]
+host_only = ["boost-defaults", "cmake", "doxygen"]

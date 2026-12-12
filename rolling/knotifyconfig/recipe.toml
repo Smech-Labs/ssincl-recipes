@@ -1,0 +1,26 @@
+[recipe]
+name = "knotifyconfig"
+version = "rolling"
+release = 1
+description = "Configuration system for KNotify"
+homepage = "https://invent.kde.org/frameworks/knotifyconfig"
+license_hint = "NOASSERTION"
+summary = """
+Configuration system for KNotify
+
+"""
+
+[[source]]
+name = "knotifyconfig"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "knotifyconfig-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/knotifyconfig-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcompletion", "kconfig", "kconfigwidgets", "ki18n", "kio", "knotifications", "kwidgetsaddons", "kxmlgui", "libcanberra", "qt6-base", "qt6-multimedia", "qt6-tools"]
+host_only = ["cmake", "doxygen"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "liburing"
+version = "2.15"
+release = 1
+description = "Linux kernel io_uring access library - shared library"
+homepage = "https://github.com/axboe/liburing"
+license_hint = "LGPL-2.1-only AND MIT"
+summary = """
+Linux kernel io_uring access library - shared library
+
+"""
+
+[[source]]
+name = "liburing"
+url = "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.15.tar.gz"
+sha256 = "8d052f2622dcb3678cbaee5ff582a87572672a6c0a56533cdda5b65cb636120a"
+unpack_to = "."
+
+[build_deps]
+needed = ["procps"]
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "libgsm"
+version = "1.0.24"
+release = 1
+description = "Shared libraries for GSM speech compressor"
+homepage = "https://www.quut.com/gsm/"
+license_hint = "NOASSERTION"
+summary = """
+Shared libraries for GSM speech compressor
+
+"""
+
+[[source]]
+name = "libgsm"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

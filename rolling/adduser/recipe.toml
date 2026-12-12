@@ -1,0 +1,20 @@
+[recipe]
+name = "adduser"
+version = "3.161"
+release = 1
+description = "add and remove users and groups"
+license_hint = "NOASSERTION"
+summary = """
+add and remove users and groups
+
+"""
+
+[[source]]
+name = "adduser"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["po4a"]

@@ -1,0 +1,26 @@
+[recipe]
+name = "kconfig"
+version = "rolling"
+release = 1
+description = "configuration settings framework for Qt"
+homepage = "https://invent.kde.org/frameworks/kconfig"
+license_hint = "NOASSERTION"
+summary = """
+configuration settings framework for Qt
+
+"""
+
+[[source]]
+name = "kconfig"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kconfig-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kconfig-{2}.tar.xz"
+
+[build_deps]
+needed = ["dbus", "extra-cmake-modules", "libxkbcommon", "qt6-base", "qt6-declarative", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen"]

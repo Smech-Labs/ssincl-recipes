@@ -1,0 +1,21 @@
+[recipe]
+name = "gcc-16"
+version = "16.2.0"
+release = 1
+description = "GNU C compiler"
+homepage = "https://gcc.gnu.org/"
+license_hint = "NOASSERTION"
+summary = """
+GNU C compiler
+
+"""
+
+[[source]]
+name = "gcc-16"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["gcc-defaults", "git", "glibc", "gmp", "isl", "libtool", "libxml2", "mpclib3", "mpfr4", "netbase", "procps", "python3-defaults", "texinfo", "xz", "zlib", "zstd"]
+host_only = ["amdgcn-tools-21", "autoconf2.69", "binutils", "bison", "chrpath", "dejagnu", "flex", "gawk", "gettext", "gperf", "lib64gcc-s1", "lib64z1-dev", "libatomic-ops", "libc6-dev-amd64", "libc6-dev-mips32", "libc6-dev-mips64", "libc6-dev-mipsn32", "libc6-dev-powerpc", "libc6-dev-ppc64", "libc6-dev-s390x", "libc6-dev-sparc", "libc6-dev-sparc64", "libc6.1-dbg", "libc6.1-dev", "libgc", "libn32gcc-s1", "libunwind8-dev", "linux", "lsb-release-minimal", "lzma", "m4", "nvptx-tools", "patchutils", "pytest", "python-check-jsonschema", "rustc", "sharutils", "systemtap", "time", "unzip"]

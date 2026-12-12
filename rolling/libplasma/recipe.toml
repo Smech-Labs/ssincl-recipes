@@ -1,0 +1,25 @@
+[recipe]
+name = "libplasma"
+version = "rolling"
+release = 1
+description = "Plasma Runtime components"
+homepage = "https://invent.kde.org/plasma/libplasma"
+license_hint = "NOASSERTION"
+summary = """
+Plasma Runtime components
+
+"""
+
+[[source]]
+name = "libplasma"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/libplasma-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "karchive", "kcmutils", "kcolorscheme", "kconfig", "kconfigwidgets", "kcoreaddons", "kdbusaddons", "kglobalaccel", "kguiaddons", "ki18n", "kiconthemes", "kio", "kirigami", "knotifications", "kpackage", "kparts", "ksvg", "kwidgetsaddons", "kwindowsystem", "libglvnd", "libsm", "libx11", "libxcb", "plasma-activities", "qt6-5compat", "qt6-base", "qt6-declarative", "qt6-svg", "qt6-tools", "qt6-wayland", "wayland"]
+host_only = ["cmake", "doxygen", "gettext", "plasma-wayland-protocols", "wayland-protocols"]

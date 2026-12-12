@@ -1,0 +1,21 @@
+[recipe]
+name = "lzo2"
+version = "2.10"
+release = 1
+description = "data compression library"
+homepage = "https://www.oberhumer.com/opensource/lzo/"
+license_hint = "NOASSERTION"
+summary = """
+data compression library
+
+"""
+
+[[source]]
+name = "lzo2"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

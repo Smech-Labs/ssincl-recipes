@@ -1,0 +1,21 @@
+[recipe]
+name = "luit"
+version = "2.0.20260907"
+release = 1
+description = "locale and ISO 2022 support for Unicode terminals"
+homepage = "https://invisible-island.net/luit/"
+license_hint = "NOASSERTION"
+summary = """
+locale and ISO 2022 support for Unicode terminals
+
+"""
+
+[[source]]
+name = "luit"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["xfonts-encodings", "zlib"]
+host_only = ["lynx"]

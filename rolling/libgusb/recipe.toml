@@ -1,0 +1,21 @@
+[recipe]
+name = "libgusb"
+version = "0.4.9"
+release = 1
+description = "GLib wrapper around libusb1"
+homepage = "https://github.com/hughsie/libgusb"
+license_hint = "LGPL-2.1-only"
+summary = """
+GLib wrapper around libusb1
+
+"""
+
+[[source]]
+name = "libgusb"
+url = "https://github.com/hughsie/libgusb/archive/refs/tags/0.4.9.tar.gz"
+sha256 = "aa1242a308183d4ca6c2e8c9e3f2e345370b94308ef2d4b6e9c10d5ff6d7763e"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "json-glib", "libusb-1.0", "usb.ids"]
+host_only = ["gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gir1.2-json-1.0-dev", "gobject-introspection", "meson", "umockdev", "vala"]

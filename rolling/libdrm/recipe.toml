@@ -1,0 +1,21 @@
+[recipe]
+name = "libdrm"
+version = "2.4.134"
+release = 1
+description = "Userspace interface to kernel DRM services -- runtime"
+homepage = "https://gitlab.freedesktop.org/mesa/libdrm/"
+license_hint = "NOASSERTION"
+summary = """
+Userspace interface to kernel DRM services -- runtime
+
+"""
+
+[[source]]
+name = "libdrm"
+url = "https://gitlab.freedesktop.org/mesa/libdrm/libdrm-2.4.134.tar.xz"
+sha256 = "ebc6e9b3299795423efce2618c651ecd6cd2134c4c618ee57ab775af87845433"
+unpack_to = "."
+
+[build_deps]
+needed = ["libpciaccess", "libx11", "systemd"]
+host_only = ["meson", "python-docutils", "setuptools"]

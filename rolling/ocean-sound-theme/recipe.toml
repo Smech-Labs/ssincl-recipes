@@ -1,0 +1,25 @@
+[recipe]
+name = "ocean-sound-theme"
+version = "rolling"
+release = 1
+description = "Ocean Sound Theme for the Plasma desktop"
+homepage = "https://invent.kde.org/plasma/ocean-sound-theme"
+license_hint = "NOASSERTION"
+summary = """
+Ocean Sound Theme for the Plasma desktop
+
+"""
+
+[[source]]
+name = "ocean-sound-theme"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/ocean-sound-theme-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "qt6-base"]
+host_only = ["cmake"]

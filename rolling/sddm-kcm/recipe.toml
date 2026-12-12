@@ -1,0 +1,25 @@
+[recipe]
+name = "sddm-kcm"
+version = "rolling"
+release = 1
+description = "KCM module for SDDM"
+homepage = "https://invent.kde.org/plasma/sddm-kcm"
+license_hint = "NOASSERTION"
+summary = """
+KCM module for SDDM
+
+"""
+
+[[source]]
+name = "sddm-kcm"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/sddm-kcm-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "karchive", "kauth", "kcmutils", "kcoreaddons", "ki18n", "kio", "knewstuff", "kservice", "qt6-base", "qt6-declarative"]
+host_only = ["cmake", "gettext"]

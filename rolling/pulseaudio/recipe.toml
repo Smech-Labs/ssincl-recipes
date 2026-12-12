@@ -1,0 +1,21 @@
+[recipe]
+name = "pulseaudio"
+version = "17.0"
+release = 1
+description = "PulseAudio sound server"
+homepage = "https://www.pulseaudio.org"
+license_hint = "NOASSERTION"
+summary = """
+PulseAudio sound server
+
+"""
+
+[[source]]
+name = "pulseaudio"
+url = "https://www.pulseaudio.org/pulseaudio-17.0.tar.xz"
+sha256 = "6df70ab9fb2c1c936294821d92591192cd79e593b7f22e4ad7f20ace261d1eb6"
+unpack_to = "."
+
+[build_deps]
+needed = ["alsa-lib", "avahi", "bluez", "fftw3", "glib2.0", "gst-plugins-base1.0", "gstreamer1.0", "gtk+3.0", "libasyncns", "libcap2", "libice", "libsndfile", "libsoxr", "libtool", "libx11", "libxcb", "libxml2", "libxtst", "openssl", "orc", "samba", "sbc", "speexdsp", "systemd", "tcp-wrappers", "webrtc-audio-processing"]
+host_only = ["check", "desktop-file-utils", "intltool", "jackd2", "lirc", "meson", "ninja-build"]

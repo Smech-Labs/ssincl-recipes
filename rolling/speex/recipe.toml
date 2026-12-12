@@ -1,0 +1,21 @@
+[recipe]
+name = "speex"
+version = "1.2.1"
+release = 1
+description = "Command-line tools for Speex codec"
+homepage = "https://www.speex.org/"
+license_hint = "NOASSERTION"
+summary = """
+Command-line tools for Speex codec
+
+"""
+
+[[source]]
+name = "speex"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libogg"]
+host_only = []

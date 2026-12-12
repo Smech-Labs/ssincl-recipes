@@ -1,0 +1,26 @@
+[recipe]
+name = "kguiaddons"
+version = "rolling"
+release = 1
+description = "utilities for graphical user interfaces"
+homepage = "https://invent.kde.org/frameworks/kguiaddons"
+license_hint = "NOASSERTION"
+summary = """
+utilities for graphical user interfaces
+
+"""
+
+[[source]]
+name = "kguiaddons"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kguiaddons-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kguiaddons-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "libx11", "libxcb", "libxkbcommon", "qt6-base", "qt6-declarative", "qt6-tools", "qt6-wayland", "wayland"]
+host_only = ["cmake", "doxygen", "plasma-wayland-protocols", "wayland-protocols"]

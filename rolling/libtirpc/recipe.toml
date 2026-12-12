@@ -1,0 +1,21 @@
+[recipe]
+name = "libtirpc"
+version = "1.3.7"
+release = 1
+description = "transport-independent RPC library - development files"
+homepage = "http://sourceforge.net/projects/libtirpc"
+license_hint = "NOASSERTION"
+summary = """
+transport-independent RPC library - development files
+
+"""
+
+[[source]]
+name = "libtirpc"
+url = "http://sourceforge.net/projects/libtirpc/download/libtirpc-1.3.7.tar.xz"
+sha256 = "ac21221808ccaf71aba319a04a4949c99eb099cccd7be4b69e76fb770a7e05c2"
+unpack_to = "."
+
+[build_deps]
+needed = ["krb5", "libtool"]
+host_only = []

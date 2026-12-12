@@ -1,0 +1,25 @@
+[recipe]
+name = "knighttime"
+version = "rolling"
+release = 1
+description = "helpers for scheduling the dark-light cycle for the Plasma desktop"
+homepage = "https://invent.kde.org/plasma/knighttime"
+license_hint = "NOASSERTION"
+summary = """
+helpers for scheduling the dark-light cycle for the Plasma desktop
+
+"""
+
+[[source]]
+name = "knighttime"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/knighttime-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "kdbusaddons", "kholidays", "ki18n", "qt6-base", "qt6-positioning"]
+host_only = ["cmake"]

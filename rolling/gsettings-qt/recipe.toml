@@ -1,0 +1,21 @@
+[recipe]
+name = "gsettings-qt"
+version = "1.1.1"
+release = 1
+description = "library to access GSettings from Qt5 (shared libraries)"
+homepage = "https://gitlab.com/ubports/development/core/gsettings-qt"
+license_hint = "LGPL-3-only"
+summary = """
+library to access GSettings from Qt5 (shared libraries)
+
+"""
+
+[[source]]
+name = "gsettings-qt"
+url = "https://gitlab.com/ubports/development/core/gsettings-qt/-/archive/v1.1.1/gsettings-qt-v1.1.1.tar.gz"
+sha256 = "636cff4336b8729f805bd1cb6904a4c140b69d8a8063949c61f39f8431fe9d00"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "qt6-base", "qt6-declarative", "qtbase-opensource-src", "qtdeclarative-opensource-src", "xauth", "xorg-server"]
+host_only = ["cmake", "cmake-extras"]

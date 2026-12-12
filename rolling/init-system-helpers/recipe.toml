@@ -1,0 +1,20 @@
+[recipe]
+name = "init-system-helpers"
+version = "1.69+nmu3"
+release = 1
+description = "helper tools for all init systems"
+license_hint = "NOASSERTION"
+summary = """
+helper tools for all init systems
+
+"""
+
+[[source]]
+name = "init-system-helpers"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["perl"]
+host_only = ["fakechroot", "libtest-deep-perl", "python-docutils"]

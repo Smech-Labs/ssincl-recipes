@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-nm"
+version = "rolling"
+release = 1
+description = "Plasma network connections management"
+homepage = "https://invent.kde.org/plasma/plasma-nm"
+license_hint = "NOASSERTION"
+summary = """
+Plasma network connections management
+
+"""
+
+[[source]]
+name = "plasma-nm"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-nm-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcmutils", "kcolorscheme", "kcompletion", "kcoreaddons", "kdbusaddons", "ki18n", "kio", "kirigami", "kirigami-addons", "kjobwidgets", "knotifications", "kquickcharts", "kservice", "ksvg", "kwallet", "kwidgetsaddons", "kwindowsystem", "libplasma", "mobile-broadband-provider-info", "modemmanager", "modemmanager-qt", "network-manager", "networkmanager-qt", "openconnect", "openssl", "prison", "qca2", "qcoro", "qt6-base", "qt6-declarative", "qt6-webengine", "qtkeychain", "solid", "xauth", "xorg-server"]
+host_only = ["cmake", "gettext"]

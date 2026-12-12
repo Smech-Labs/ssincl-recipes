@@ -1,0 +1,26 @@
+[recipe]
+name = "dolphin"
+version = "rolling"
+release = 1
+description = "file manager - development files"
+homepage = "https://apps.kde.org/dolphin/"
+license_hint = "NOASSERTION"
+summary = """
+file manager - development files
+
+"""
+
+[[source]]
+name = "dolphin"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "dolphin-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/dolphin-{2}.tar.xz"
+
+[build_deps]
+needed = ["baloo", "baloo-widgets", "extra-cmake-modules", "kbookmarks", "kcmutils", "kcodecs", "kcolorscheme", "kcompletion", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "kdoctools", "kfilemetadata", "kguiaddons", "ki18n", "kiconthemes", "kio", "knewstuff", "knotifications", "kparts", "ktextwidgets", "kuserfeedback", "kwidgetsaddons", "kwindowsystem", "packagekit-qt", "qt6-base", "qt6-multimedia", "solid"]
+host_only = ["cmake", "gettext"]

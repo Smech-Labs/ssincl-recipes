@@ -1,0 +1,21 @@
+[recipe]
+name = "libblockdev"
+version = "3.6.0"
+release = 1
+description = "Library for manipulating block devices"
+homepage = "https://github.com/storaged-project/libblockdev"
+license_hint = "LGPL-2.1-only"
+summary = """
+Library for manipulating block devices
+
+"""
+
+[[source]]
+name = "libblockdev"
+url = "https://github.com/storaged-project/libblockdev/archive/refs/tags/3.6.0.tar.gz"
+sha256 = "8a5535877dd31a8b24c2abaaeb9b374b3ee59bb649c13ce5e18bee121d7c31a1"
+unpack_to = "."
+
+[build_deps]
+needed = ["cryptsetup", "e2fsprogs", "glib2.0", "json-glib", "keyutils", "kmod", "libatasmart", "libbytesize", "libnvme", "libtool", "lvm2", "nss", "parted", "python3-defaults", "systemd", "util-linux", "volume-key"]
+host_only = ["autoconf-archive", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "gtk-doc", "libyaml", "ndctl", "pylint"]

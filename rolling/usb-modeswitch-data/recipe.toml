@@ -1,0 +1,21 @@
+[recipe]
+name = "usb-modeswitch-data"
+version = "20251207"
+release = 1
+description = "mode switching data for usb-modeswitch"
+homepage = "https://www.draisberghof.de/usb_modeswitch/"
+license_hint = "GPL-2.0-only"
+summary = """
+mode switching data for usb-modeswitch
+
+"""
+
+[[source]]
+name = "usb-modeswitch-data"
+url = "https://www.draisberghof.de/usb_modeswitch/usb-modeswitch-data-20251207.tar.bz2"
+sha256 = "0bb12d64aee5e467c31af61a53fb828ff7aa59c54a82ca85eeede4c5690bfa66"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["tcltk-defaults"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "python-cryptography"
+version = "49.0.0"
+release = 1
+description = "Python library exposing cryptographic recipes and primitives"
+homepage = "https://cryptography.io/"
+license_hint = "NOASSERTION"
+summary = """
+Python library exposing cryptographic recipes and primitives
+
+"""
+
+[[source]]
+name = "python-cryptography"
+url = "https://files.pythonhosted.org/packages/1f/99/d1c90d6041656cc6ee229dc99cd67fd0cd5aec3c5f7d72fffc27cc750054/cryptography-49.0.0.tar.gz"
+sha256 = "f89660a348f4f78a92366240a61404e337586ef7f5909a2fef59ca88ef505493"
+unpack_to = "."
+
+[build_deps]
+needed = ["openssl", "python-bcrypt", "python-certifi", "python-cffi", "python3-defaults"]
+host_only = ["librust-asn1-0.24-dev", "librust-base64-0.22-dev", "librust-cc-1.2-dev", "librust-pem-3.0-dev", "librust-pyo3+default-dev", "pytest", "python-cryptography-vectors", "python-maturin", "python-pretend", "python-pytest-benchmark", "rust-cfg-if", "rust-foreign-types-0.3", "rust-foreign-types-shared-0.1", "rust-once-cell", "rust-openssl", "rust-openssl-sys", "rust-pyo3", "rust-pyo3-build-config", "rust-self-cell", "rustc", "setuptools"]

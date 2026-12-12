@@ -1,0 +1,26 @@
+[recipe]
+name = "dolphin-plugins"
+version = "rolling"
+release = 1
+description = "plugins for Dolphin"
+homepage = "https://apps.kde.org/en/dolphin_plugins"
+license_hint = "NOASSERTION"
+summary = """
+plugins for Dolphin
+
+"""
+
+[[source]]
+name = "dolphin-plugins"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "dolphin-plugins-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/dolphin-plugins-{2}.tar.xz"
+
+[build_deps]
+needed = ["dolphin", "extra-cmake-modules", "kconfig", "kcoreaddons", "ki18n", "kio", "ktexteditor", "ktextwidgets", "kxmlgui", "qt6-base", "solid"]
+host_only = ["cmake", "gettext"]

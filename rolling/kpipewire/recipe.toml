@@ -1,0 +1,25 @@
+[recipe]
+name = "kpipewire"
+version = "rolling"
+release = 1
+description = "KDE's Pipewire libraries - libkpipewire6 library"
+homepage = "https://invent.kde.org/plasma/kpipewire"
+license_hint = "NOASSERTION"
+summary = """
+KDE's Pipewire libraries - libkpipewire6 library
+
+"""
+
+[[source]]
+name = "kpipewire"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kpipewire-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "ffmpeg", "kcoreaddons", "ki18n", "libdrm", "libepoxy", "libglvnd", "libva", "libxkbcommon", "mesa", "pipewire", "procps", "qt6-base", "qt6-declarative", "qt6-wayland", "wayland"]
+host_only = ["cmake", "gettext", "plasma-wayland-protocols"]

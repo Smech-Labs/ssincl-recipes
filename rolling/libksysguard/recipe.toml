@@ -1,0 +1,25 @@
+[recipe]
+name = "libksysguard"
+version = "rolling"
+release = 1
+description = "library for system monitoring - utilities"
+homepage = "https://invent.kde.org/plasma/libksysguard"
+license_hint = "NOASSERTION"
+summary = """
+library for system monitoring - utilities
+
+"""
+
+[[source]]
+name = "libksysguard"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/libksysguard-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kauth", "kconfig", "kcoreaddons", "ki18n", "kitemmodels", "knewstuff", "kpackage", "kquickcharts", "kservice", "libcap2", "libdrm", "libnl3", "libpcap", "libx11", "libxkbcommon", "libxres", "lm-sensors", "qt6-5compat", "qt6-base", "qt6-declarative", "solid", "xauth", "xorg-server", "zlib"]
+host_only = ["cmake", "gettext"]

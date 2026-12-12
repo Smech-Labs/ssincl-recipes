@@ -1,0 +1,21 @@
+[recipe]
+name = "libtext-iconv-perl"
+version = "1.7"
+release = 1
+description = "module to convert between character sets in Perl"
+homepage = "https://metacpan.org/release/Text-Iconv"
+license_hint = "NOASSERTION"
+summary = """
+module to convert between character sets in Perl
+
+"""
+
+[[source]]
+name = "libtext-iconv-perl"
+url = "https://metacpan.org/release/Text-Iconv/libtext-iconv-perl-1.7.tar.xz"
+sha256 = "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea"
+unpack_to = "."
+
+[build_deps]
+needed = ["perl"]
+host_only = ["perl-xs-dev"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "giflib"
+version = "6.1.3"
+release = 1
+description = "library for GIF images (library)"
+homepage = "https://giflib.sourceforge.net/"
+license_hint = "NOASSERTION"
+summary = """
+library for GIF images (library)
+
+"""
+
+[[source]]
+name = "giflib"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["xmlto"]

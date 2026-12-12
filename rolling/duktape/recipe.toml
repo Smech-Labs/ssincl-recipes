@@ -1,0 +1,21 @@
+[recipe]
+name = "duktape"
+version = "2.7.0"
+release = 1
+description = "embeddable Javascript engine"
+homepage = "https://duktape.org"
+license_hint = "MIT"
+summary = """
+embeddable Javascript engine
+
+"""
+
+[[source]]
+name = "duktape"
+url = "https://duktape.org/duktape-2.7.0.tar.xz"
+sha256 = "90f8d2fa8b5567c6899830ddef2c03f3c27960b11aca222fa17aa7ac613c2890"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

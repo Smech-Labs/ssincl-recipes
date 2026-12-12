@@ -1,0 +1,21 @@
+[recipe]
+name = "squashfuse"
+version = "0.5.2"
+release = 1
+description = "FUSE filesystem to mount squashfs archives"
+homepage = "https://github.com/vasi/squashfuse"
+license_hint = "BSD-2-Clause"
+summary = """
+FUSE filesystem to mount squashfs archives
+
+"""
+
+[[source]]
+name = "squashfuse"
+url = "https://github.com/vasi/squashfuse/archive/refs/tags/0.5.2.tar.gz"
+sha256 = "db0238c5981dabbd80ee09ae15387f390091668ca060a7bc38047912491443d3"
+unpack_to = "."
+
+[build_deps]
+needed = ["fuse3", "lz4", "lzo2", "xz", "zlib", "zstd"]
+host_only = []

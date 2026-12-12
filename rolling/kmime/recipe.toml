@@ -1,0 +1,25 @@
+[recipe]
+name = "kmime"
+version = "rolling"
+release = 1
+description = "kmime, part of KDE Frameworks 6.33."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+kmime is released as part of Frameworks 6.33. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "kmime"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kmime-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kmime-{2}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

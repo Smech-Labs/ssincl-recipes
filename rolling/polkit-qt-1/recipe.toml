@@ -1,0 +1,21 @@
+[recipe]
+name = "polkit-qt-1"
+version = "0.201.1"
+release = 1
+description = "PolicyKit-qt5-1 library"
+homepage = "https://invent.kde.org/libraries/polkit-qt-1"
+license_hint = "BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.0-or-later"
+summary = """
+PolicyKit-qt5-1 library
+
+"""
+
+[[source]]
+name = "polkit-qt-1"
+url = "https://download.kde.org/stable/polkit-qt-1/polkit-qt-1-0.201.1.tar.xz"
+sha256 = "95d8e2cae530c546d9437459deb8a1bea38d572f0f9772cc2860dc143637f256"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "libxkbcommon", "policykit-1", "qt6-base", "qtbase-opensource-src"]
+host_only = ["cmake", "pkg-kde-tools"]

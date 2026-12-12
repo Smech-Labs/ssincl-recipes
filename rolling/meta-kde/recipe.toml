@@ -1,0 +1,21 @@
+[recipe]
+name = "meta-kde"
+version = "174"
+release = 1
+description = "educational applications from the official KDE release"
+homepage = "https://www.kde.org"
+license_hint = "NOASSERTION"
+summary = """
+educational applications from the official KDE release
+
+"""
+
+[[source]]
+name = "meta-kde"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

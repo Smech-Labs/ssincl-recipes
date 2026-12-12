@@ -1,0 +1,21 @@
+[recipe]
+name = "libbytesize"
+version = "2.12"
+release = 1
+description = "library for common operations with sizes in bytes"
+homepage = "https://github.com/storaged-project/libbytesize"
+license_hint = "LGPL-2.1-only"
+summary = """
+library for common operations with sizes in bytes
+
+"""
+
+[[source]]
+name = "libbytesize"
+url = "https://github.com/storaged-project/libbytesize/archive/refs/tags/2.12.tar.gz"
+sha256 = "e8b39afc6580f5777c9b1c8488e21fcbb60a3effdac7399eef0236185639bc41"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "glibc", "gmp", "mpfr4", "pcre2", "python3-defaults"]
+host_only = ["gettext", "gtk-doc"]

@@ -1,0 +1,26 @@
+[recipe]
+name = "kio-extras"
+version = "rolling"
+release = 1
+description = "Extra functionality for kioslaves"
+homepage = "https://invent.kde.org/network/kio-extras"
+license_hint = "NOASSERTION"
+summary = """
+Extra functionality for kioslaves
+
+"""
+
+[[source]]
+name = "kio-extras"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kio-extras-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kio-extras-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "karchive", "kcmutils", "kcodecs", "kconfig", "kcoreaddons", "kdbusaddons", "kdnssd", "kdoctools", "kdsoap-ws-discovery-client", "ki18n", "kio", "knotifications", "libappimage", "libimobiledevice", "libkexiv2", "libmtp", "libplist", "libproxy", "libssh", "libtirpc", "libxcursor", "openexr", "plasma-activities", "plasma-activities-stats", "qcoro", "qt6-base", "qt6-svg", "samba", "shared-mime-info", "solid", "syntax-highlighting", "taglib"]
+host_only = ["cmake", "gettext", "gperf"]

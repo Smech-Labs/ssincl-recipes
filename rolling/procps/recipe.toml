@@ -1,0 +1,21 @@
+[recipe]
+name = "procps"
+version = "4.0.8"
+release = 1
+description = "/proc file system utilities"
+homepage = "https://gitlab.com/procps-ng/procps"
+license_hint = "GPL-2.0-only"
+summary = """
+/proc file system utilities
+
+"""
+
+[[source]]
+name = "procps"
+url = "https://gitlab.com/procps-ng/procps/-/archive/v4.0.8/procps-v4.0.8.tar.gz"
+sha256 = "b6deed79d141033e745409e4dca20bb520952272e0bd758d8315e9245f7443e4"
+unpack_to = "."
+
+[build_deps]
+needed = ["ncurses", "numactl", "systemd"]
+host_only = ["dejagnu"]

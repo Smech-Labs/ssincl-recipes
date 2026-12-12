@@ -1,0 +1,20 @@
+[recipe]
+name = "media-types"
+version = "14.0.0"
+release = 1
+description = "List of standard media types and their usual file extension"
+license_hint = "NOASSERTION"
+summary = """
+List of standard media types and their usual file extension
+
+"""
+
+[[source]]
+name = "media-types"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

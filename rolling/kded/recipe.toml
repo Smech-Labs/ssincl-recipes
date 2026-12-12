@@ -1,0 +1,26 @@
+[recipe]
+name = "kded"
+version = "rolling"
+release = 1
+description = "Extensible daemon for providing session services"
+homepage = "https://invent.kde.org/frameworks/kded"
+license_hint = "NOASSERTION"
+summary = """
+Extensible daemon for providing session services
+
+"""
+
+[[source]]
+name = "kded"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kded-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kded-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "kdoctools", "kservice", "libxkbcommon", "qt6-base"]
+host_only = ["cmake"]

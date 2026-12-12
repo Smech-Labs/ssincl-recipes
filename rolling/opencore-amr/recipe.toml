@@ -1,0 +1,21 @@
+[recipe]
+name = "opencore-amr"
+version = "0.1.6"
+release = 1
+description = "Adaptive Multi Rate speech codec - shared library"
+homepage = "https://sourceforge.net/projects/opencore-amr/"
+license_hint = "NOASSERTION"
+summary = """
+Adaptive Multi Rate speech codec - shared library
+
+"""
+
+[[source]]
+name = "opencore-amr"
+url = "https://sourceforge.net/projects/opencore-amr/download/opencore-amr-0.1.6.tar.xz"
+sha256 = "ec0a2899f58669c05a3cd54be086c7a90c800bf162f007753b2cd914e97026fd"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

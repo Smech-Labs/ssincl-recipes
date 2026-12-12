@@ -1,0 +1,21 @@
+[recipe]
+name = "dav1d"
+version = "1.5.5"
+release = 1
+description = "fast and small AV1 video stream decoder"
+homepage = "https://www.videolan.org/projects/dav1d.html"
+license_hint = "NOASSERTION"
+summary = """
+fast and small AV1 video stream decoder
+
+"""
+
+[[source]]
+name = "dav1d"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["meson", "nasm", "ninja-build"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "xcb-util"
+version = "0.4.1"
+release = 1
+description = "utility libraries for X C Binding -- atom, aux and event"
+homepage = "http://xcb.freedesktop.org"
+license_hint = "MIT"
+summary = """
+utility libraries for X C Binding -- atom, aux and event
+
+"""
+
+[[source]]
+name = "xcb-util"
+url = "https://www.x.org/releases/individual/lib/xcb-util-0.4.1.tar.xz"
+sha256 = "5abe3bbbd8e54f0fa3ec945291b7e8fa8cfd3cccc43718f8758430f94126e512"
+unpack_to = "."
+
+[build_deps]
+needed = ["libxcb"]
+host_only = ["gperf", "xutils-dev"]

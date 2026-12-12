@@ -1,0 +1,21 @@
+[recipe]
+name = "socat"
+version = "1.8.1.3"
+release = 1
+description = "multipurpose relay for bidirectional data transfer"
+homepage = "http://www.dest-unreach.org/socat/"
+license_hint = "GPL-2.0-only"
+summary = """
+multipurpose relay for bidirectional data transfer
+
+"""
+
+[[source]]
+name = "socat"
+url = "http://www.dest-unreach.org/socat/download/socat-1.8.1.3.tar.gz"
+sha256 = "06602ffd591e98c75b3dc1d66f0f19136cc666b0b2d95caad987d6ab2cb28097"
+unpack_to = "."
+
+[build_deps]
+needed = ["iproute2", "netbase", "openssl", "procps", "tcp-wrappers"]
+host_only = ["net-tools"]

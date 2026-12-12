@@ -1,0 +1,21 @@
+[recipe]
+name = "bubblewrap"
+version = "0.13.1"
+release = 1
+description = "utility for unprivileged chroot and namespace manipulation"
+homepage = "https://github.com/containers/bubblewrap"
+license_hint = "LGPL-2.1-only"
+summary = """
+utility for unprivileged chroot and namespace manipulation
+
+"""
+
+[[source]]
+name = "bubblewrap"
+url = "https://github.com/containers/bubblewrap/archive/refs/tags/v0.13.1.tar.gz"
+sha256 = "b5cdc362b4bbe8906318ec68418de1fb050a8c6701534a81c0e94088ad74c22e"
+unpack_to = "."
+
+[build_deps]
+needed = ["docbook-xml", "docbook-xsl", "iproute2", "libcap2", "libselinux", "libxslt", "perl", "python3-defaults"]
+host_only = ["bash-completion", "dpkg-build-api", "libipc-run-perl", "meson"]

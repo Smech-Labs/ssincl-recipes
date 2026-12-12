@@ -1,0 +1,21 @@
+[recipe]
+name = "dconf"
+version = "51.0"
+release = 1
+description = "simple configuration storage system - utilities"
+homepage = "https://wiki.gnome.org/Projects/dconf"
+license_hint = "LGPL-2.1-only"
+summary = """
+simple configuration storage system - utilities
+
+"""
+
+[[source]]
+name = "dconf"
+url = "https://download.gnome.org/sources/dconf/51/dconf-51.0.tar.xz"
+sha256 = "e65c1b7867f836faad9f9ee04acf5c5a6cae2bbc784833fe093207e0cb590248"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "docbook-xsl", "glib2.0", "libxslt", "procps"]
+host_only = ["bash-completion", "meson", "vala"]

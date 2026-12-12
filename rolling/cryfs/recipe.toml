@@ -1,0 +1,21 @@
+[recipe]
+name = "cryfs"
+version = "1.0.3"
+release = 1
+description = "encrypt your files and store them in the cloud"
+homepage = "https://www.cryfs.org/"
+license_hint = "NOASSERTION"
+summary = """
+encrypt your files and store them in the cloud
+
+"""
+
+[[source]]
+name = "cryfs"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["curl", "fuse3", "libcrypto++", "openssl", "python3-defaults", "spdlog"]
+host_only = ["boost-defaults", "cmake", "googletest", "python-versioneer", "range-v3"]

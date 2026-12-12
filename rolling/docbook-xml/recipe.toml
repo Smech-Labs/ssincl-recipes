@@ -1,0 +1,21 @@
+[recipe]
+name = "docbook-xml"
+version = "4.5"
+release = 1
+description = "standard XML documentation system for software and systems"
+homepage = "https://docbook.org/schemas/4x.html"
+license_hint = "NOASSERTION"
+summary = """
+standard XML documentation system for software and systems
+
+"""
+
+[[source]]
+name = "docbook-xml"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["xml-core"]
+host_only = []

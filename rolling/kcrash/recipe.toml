@@ -1,0 +1,26 @@
+[recipe]
+name = "kcrash"
+version = "rolling"
+release = 1
+description = "Support for application crash analysis and bug report from apps"
+homepage = "https://invent.kde.org/frameworks/kcrash"
+license_hint = "NOASSERTION"
+summary = """
+Support for application crash analysis and bug report from apps
+
+"""
+
+[[source]]
+name = "kcrash"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kcrash-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kcrash-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcoreaddons", "libx11", "libxkbcommon", "qt6-base", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen"]

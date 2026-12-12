@@ -1,0 +1,21 @@
+[recipe]
+name = "qttranslations-opensource-src"
+version = "5.15.19"
+release = 1
+description = "translations for Qt 5"
+homepage = "http://qt-project.org/"
+license_hint = "NOASSERTION"
+summary = """
+translations for Qt 5
+
+"""
+
+[[source]]
+name = "qttranslations-opensource-src"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["qtbase-opensource-src"]
+host_only = ["qttools-opensource-src"]

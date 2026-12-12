@@ -1,0 +1,25 @@
+[recipe]
+name = "marble"
+version = "rolling"
+release = 1
+description = "marble, part of KDE Gear 26.12.0."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+marble is released as part of Gear 26.12.0. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "marble"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "marble-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/marble-{2}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

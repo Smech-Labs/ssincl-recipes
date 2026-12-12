@@ -1,0 +1,21 @@
+[recipe]
+name = "libpaper"
+version = "2.3.0"
+release = 1
+description = "Paper sizes catalogue"
+homepage = "https://github.com/rrthomas/libpaper"
+license_hint = "LGPL-2.1-only AND MIT"
+summary = """
+Paper sizes catalogue
+
+"""
+
+[[source]]
+name = "libpaper"
+url = "https://github.com/rrthomas/libpaper/archive/refs/tags/v2.3.0.tar.gz"
+sha256 = "f2d810eefa84ac99da63215eb873eab38b31e856a01b927514e439f51570b992"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["autoconf", "help2man", "libiberty"]

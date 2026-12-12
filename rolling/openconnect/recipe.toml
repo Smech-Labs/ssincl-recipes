@@ -1,0 +1,21 @@
+[recipe]
+name = "openconnect"
+version = "9.21"
+release = 1
+description = "open client for various network vendors SSL VPNs"
+homepage = "https://www.infradead.org/openconnect/"
+license_hint = "LGPL-2.1-only"
+summary = """
+open client for various network vendors SSL VPNs
+
+"""
+
+[[source]]
+name = "openconnect"
+url = "https://www.infradead.org/openconnect/download/openconnect-9.21.tar.gz"
+sha256 = "5b32369467db6e5f317aa1ed12cfcbb81ed00bdbc765450b6bfcbdc300944a58"
+unpack_to = "."
+
+[build_deps]
+needed = ["glibc", "gnutls28", "groff", "krb5", "libproxy", "libtasn1-6", "libxml2", "lz4", "oath-toolkit", "openssl", "p11-kit", "pcsc-lite", "python3-defaults", "stoken", "tpm2-tss", "zlib"]
+host_only = ["ocserv", "socket-wrapper", "softhsm2", "uid-wrapper", "xdg-utils"]

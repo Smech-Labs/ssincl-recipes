@@ -1,0 +1,26 @@
+[recipe]
+name = "baloo"
+version = "rolling"
+release = 1
+description = "framework for file search and metadata management"
+homepage = "https://invent.kde.org/frameworks/baloo"
+license_hint = "NOASSERTION"
+summary = """
+framework for file search and metadata management
+
+"""
+
+[[source]]
+name = "baloo"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "baloo-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/baloo-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "kfilemetadata", "ki18n", "kidletime", "kio", "libxkbcommon", "lmdb", "qt6-base", "qt6-declarative", "solid"]
+host_only = ["cmake", "dbus-test-runner", "doxygen", "gettext"]

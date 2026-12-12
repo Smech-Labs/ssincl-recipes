@@ -1,0 +1,21 @@
+[recipe]
+name = "parted"
+version = "3.8"
+release = 1
+description = "disk partition manipulator"
+homepage = "https://www.gnu.org/software/parted"
+license_hint = "NOASSERTION"
+summary = """
+disk partition manipulator
+
+"""
+
+[[source]]
+name = "parted"
+url = "https://ftp.gnu.org/gnu/parted/parted-3.8.tar.xz"
+sha256 = "a2b7811f47b0ddb1f7b1d0aa456f7c1270da70708ce231c2fe054c7199eafa63"
+unpack_to = "."
+
+[build_deps]
+needed = ["lvm2", "ncurses", "readline", "texinfo", "util-linux"]
+host_only = ["autoconf", "automake", "check", "doxygen", "gettext", "gperf"]

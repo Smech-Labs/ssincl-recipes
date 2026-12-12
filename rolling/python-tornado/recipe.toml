@@ -1,0 +1,21 @@
+[recipe]
+name = "python-tornado"
+version = "6.6.0"
+release = 1
+description = "scalable, non-blocking web server and tools - Python 3 package"
+homepage = "https://www.tornadoweb.org/"
+license_hint = "Apache-2.0"
+summary = """
+scalable, non-blocking web server and tools - Python 3 package
+
+"""
+
+[[source]]
+name = "python-tornado"
+url = "https://files.pythonhosted.org/packages/d0/02/5f549b1ad5da6267ed1e1fac2eef69257b1979cc812497002499b7895ff9/tornado-6.6.tar.gz"
+sha256 = "34c4aa916d7f2b2d5cadee2c6850f5a4a7f3d688cbf58399ea9bd3057af4abd5"
+unpack_to = "."
+
+[build_deps]
+needed = ["ca-certificates", "python3-defaults"]
+host_only = ["pycurl", "setuptools", "twisted"]

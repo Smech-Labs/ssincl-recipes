@@ -1,0 +1,21 @@
+[recipe]
+name = "highway"
+version = "1.3.0"
+release = 1
+description = "Efficient and performance-portable SIMD wrapper (developer files)"
+homepage = "https://github.com/google/highway"
+license_hint = "Apache-2.0 AND BSD-3-Clause"
+summary = """
+Efficient and performance-portable SIMD wrapper (developer files)
+
+"""
+
+[[source]]
+name = "highway"
+url = "https://github.com/google/highway/archive/refs/tags/1.3.0.tar.gz"
+sha256 = "07b3c1ba2c1096878a85a31a5b9b3757427af963b1141ca904db2f9f4afe0bc2"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake", "googletest", "ninja-build"]

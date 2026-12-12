@@ -1,0 +1,20 @@
+[recipe]
+name = "debian-archive-keyring"
+version = "2025.1"
+release = 1
+description = "OpenPGP archive certificates of the Debian archive"
+license_hint = "NOASSERTION"
+summary = """
+OpenPGP archive certificates of the Debian archive
+
+"""
+
+[[source]]
+name = "debian-archive-keyring"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["gnupg2"]
+host_only = ["jetring"]

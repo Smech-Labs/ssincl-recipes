@@ -1,0 +1,21 @@
+[recipe]
+name = "libuv1"
+version = "1.53.0"
+release = 1
+description = "asynchronous event notification library - runtime library"
+homepage = "https://github.com/libuv/libuv"
+license_hint = "ISC and/or MIT AND MIT"
+summary = """
+asynchronous event notification library - runtime library
+
+"""
+
+[[source]]
+name = "libuv1"
+url = "https://github.com/libuv/libuv/archive/refs/tags/v1.53.0.tar.gz"
+sha256 = "279f3f67a24bb9921fe999ca6cd5e332fade8d515873ef9ba054b70e70a31d9e"
+unpack_to = "."
+
+[build_deps]
+needed = ["netbase"]
+host_only = ["cmake"]

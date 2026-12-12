@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-desktop"
+version = "rolling"
+release = 1
+description = "Tools and widgets for the desktop"
+homepage = "https://invent.kde.org/plasma/plasma-desktop"
+license_hint = "NOASSERTION"
+summary = """
+Tools and widgets for the desktop
+
+"""
+
+[[source]]
+name = "plasma-desktop"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-desktop-{1}.tar.xz"
+
+[build_deps]
+needed = ["attica", "baloo", "extra-cmake-modules", "fontconfig", "freetype", "glib2.0", "ibus", "icu", "kaccounts-integration", "kauth", "kcmutils", "kcodecs", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "kdeclarative", "kded", "kdoctools", "kglobalaccel", "kguiaddons", "ki18n", "kiconthemes", "kio", "kirigami", "kirigami-addons", "kitemmodels", "knewstuff", "knotifications", "knotifyconfig", "kpackage", "kpipewire", "krunner", "kscreenlocker", "ksvg", "kwidgetsaddons", "kwin", "kxmlgui", "libaccounts-qt", "libcanberra", "libksysguard", "libplasma", "libx11", "libxcb", "libxkbcommon", "packagekit-qt", "plasma-activities", "plasma-activities-stats", "plasma-pa", "plasma-workspace", "plasma5support", "qqc2-desktop-style", "qt6-5compat", "qt6-base", "qt6-declarative", "qt6-shadertools", "qt6-svg", "qt6-wayland", "sdl2-compat", "signon-plugin-oauth2", "signond", "sonnet", "systemd", "wayland", "xcb-util", "xcb-util-image", "xcb-util-keysyms", "xdg-user-dirs", "xft", "xorg-server", "xserver-xorg-input-libinput"]
+host_only = ["cmake", "gettext", "wayland-protocols"]

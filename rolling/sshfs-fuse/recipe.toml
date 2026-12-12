@@ -1,0 +1,21 @@
+[recipe]
+name = "sshfs-fuse"
+version = "3.7.3"
+release = 1
+description = "filesystem client based on SSH File Transfer Protocol"
+homepage = "https://github.com/libfuse/sshfs"
+license_hint = "GPL-2.0-only"
+summary = """
+filesystem client based on SSH File Transfer Protocol
+
+"""
+
+[[source]]
+name = "sshfs-fuse"
+url = "https://github.com/libfuse/sshfs/archive/refs/tags/sshfs-3.7.3.tar.gz"
+sha256 = "52a1a1e017859dfe72a550e6fef8ad4f8703ce312ae165f74b579fd7344e3a26"
+unpack_to = "."
+
+[build_deps]
+needed = ["fuse3", "glib2.0", "python3-defaults"]
+host_only = ["meson", "pytest", "python-docutils"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "libbpf"
+version = "1.8.0"
+release = 1
+description = "eBPF helper library (shared library)"
+homepage = "https://github.com/libbpf/libbpf"
+license_hint = "NOASSERTION"
+summary = """
+eBPF helper library (shared library)
+
+"""
+
+[[source]]
+name = "libbpf"
+url = "https://github.com/libbpf/libbpf/archive/refs/tags/v1.8.0.tar.gz"
+sha256 = "b7a1e685f90f6a63ead0dd85d053694b222975da8d09c1a966041cff6f0055ff"
+unpack_to = "."
+
+[build_deps]
+needed = ["elfutils", "zlib"]
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "fwupd"
+version = "2.1.10"
+release = 1
+description = "Firmware update daemon"
+homepage = "https://github.com/fwupd/fwupd"
+license_hint = "LGPL-2.1-only"
+summary = """
+Firmware update daemon
+
+"""
+
+[[source]]
+name = "fwupd"
+url = "https://github.com/fwupd/fwupd/archive/refs/tags/2.1.10.tar.gz"
+sha256 = "0b0b6196dd8a292ffe752254a5d19f438cd1d026f223a73efbd10aa3e117f7d5"
+unpack_to = "."
+
+[build_deps]
+needed = ["cairo", "curl", "fontconfig", "fonts-noto", "fonts-noto-cjk", "freetype", "glib2.0", "glibc", "gnutls28", "hwdata", "libdrm", "libmbim", "libmnl", "libqmi", "libqrtr-glib", "libusb-1.0", "libxmlb", "modemmanager", "pango1.0", "pciutils", "policykit-1", "pygobject", "python3-defaults", "readline", "shared-mime-info", "sqlite3", "systemd", "tpm2-tss", "util-linux", "xz", "zstd"]
+host_only = ["7zip", "bash-completion", "dbus-python", "flask", "fwupd-efi", "gettext", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gnu-efi", "gobject-introspection", "jinja2", "libcairo-dev", "libftdi1", "libjaylink", "meson", "mingw-w64", "python-packaging", "python-pefile", "typogrify", "umockdev", "vala"]

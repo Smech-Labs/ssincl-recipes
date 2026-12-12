@@ -1,0 +1,21 @@
+[recipe]
+name = "libheif"
+version = "1.23.7"
+release = 1
+description = "HEIF and AVIF file format decoder and encoder - shared library"
+homepage = "http://www.libheif.org"
+license_hint = "NOASSERTION"
+summary = """
+HEIF and AVIF file format decoder and encoder - shared library
+
+"""
+
+[[source]]
+name = "libheif"
+url = "http://www.libheif.org/libheif-1.23.7.tar.xz"
+sha256 = "4eebbf3bf069640bd9865057d960eba6f108a41c1ca187835a40247adc78e689"
+unpack_to = "."
+
+[build_deps]
+needed = ["aom", "brotli", "dav1d", "ffmpeg", "gdk-pixbuf", "libde265", "libjpeg-turbo", "libpng1.6", "libwebp", "libyuv", "openjpeg2", "rust-rav1e", "sdl2-compat", "svt-av1", "tiff", "x265"]
+host_only = ["cmake", "kvazaar", "libwebm", "libz-dev"]

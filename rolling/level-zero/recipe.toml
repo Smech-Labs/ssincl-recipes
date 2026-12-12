@@ -1,0 +1,21 @@
+[recipe]
+name = "level-zero"
+version = "1.32.0"
+release = 1
+description = "oneAPI Level Zero -- share libraries"
+homepage = "https://github.com/oneapi-src/level-zero"
+license_hint = "Apache-2.0 AND MIT"
+summary = """
+oneAPI Level Zero -- share libraries
+
+"""
+
+[[source]]
+name = "level-zero"
+url = "https://github.com/oneapi-src/level-zero/archive/refs/tags/v1.32.0.tar.gz"
+sha256 = "b658d3be89b2ea3c5e6b3214592acb58a4875e738184b1a4cc7e9cf878b5f7b9"
+unpack_to = "."
+
+[build_deps]
+needed = ["spdlog"]
+host_only = ["cmake"]

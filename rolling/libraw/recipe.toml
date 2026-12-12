@@ -1,0 +1,21 @@
+[recipe]
+name = "libraw"
+version = "0.22.3"
+release = 1
+description = "raw image decoder library"
+homepage = "https://www.libraw.org"
+license_hint = "NOASSERTION"
+summary = """
+raw image decoder library
+
+"""
+
+[[source]]
+name = "libraw"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["lcms2", "libjpeg-turbo"]
+host_only = []

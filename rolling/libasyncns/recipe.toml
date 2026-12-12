@@ -1,0 +1,21 @@
+[recipe]
+name = "libasyncns"
+version = "0.8"
+release = 1
+description = "Asynchronous name service query library"
+homepage = "https://0pointer.de/lennart/projects/libasyncns/"
+license_hint = "LGPL-2.1-only"
+summary = """
+Asynchronous name service query library
+
+"""
+
+[[source]]
+name = "libasyncns"
+url = "https://0pointer.de/lennart/projects/libasyncns/libasyncns-0.8.tar.gz"
+sha256 = "4f1a66e746cbe54ff3c2fbada5843df4fbbbe7481d80be003e8d11161935ab74"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["doxygen"]

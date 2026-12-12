@@ -1,0 +1,21 @@
+[recipe]
+name = "kde-spectacle"
+version = "6.7.4"
+release = 1
+description = "Screenshot capture utility"
+homepage = "https://apps.kde.org/en/spectacle"
+license_hint = "NOASSERTION"
+summary = """
+Screenshot capture utility
+
+"""
+
+[[source]]
+name = "kde-spectacle"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "kdoctools", "kglobalaccel", "kguiaddons", "ki18n", "kio", "kirigami", "knotifications", "kpipewire", "kquickimageeditor", "kstatusnotifieritem", "kwidgetsaddons", "kwindowsystem", "kxmlgui", "layer-shell-qt", "libx11", "libxcb", "opencv", "pipewire", "prison", "purpose", "qt6-base", "qt6-declarative", "qt6-multimedia", "qt6-svg", "qt6-wayland", "tesseract", "wayland", "xcb-util", "xcb-util-cursor", "xcb-util-image", "zxing-cpp"]
+host_only = ["cmake", "gettext", "kcolorpicker", "kimageannotator", "plasma-wayland-protocols"]

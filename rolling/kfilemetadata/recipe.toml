@@ -1,0 +1,26 @@
+[recipe]
+name = "kfilemetadata"
+version = "rolling"
+release = 1
+description = "library for extracting file metadata"
+homepage = "https://invent.kde.org/frameworks/kfilemetadata"
+license_hint = "NOASSERTION"
+summary = """
+library for extracting file metadata
+
+"""
+
+[[source]]
+name = "kfilemetadata"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kfilemetadata-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kfilemetadata-{2}.tar.xz"
+
+[build_deps]
+needed = ["attr", "exiv2", "extra-cmake-modules", "ffmpeg", "karchive", "kcodecs", "kconfig", "kcoreaddons", "kdegraphics-mobipocket", "ki18n", "libappimage", "libxkbcommon", "poppler", "python3-defaults", "qt6-base", "qt6-tools", "taglib", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen", "ebook-tools"]

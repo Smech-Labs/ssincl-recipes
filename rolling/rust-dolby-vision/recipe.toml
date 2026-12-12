@@ -1,0 +1,21 @@
+[recipe]
+name = "rust-dolby-vision"
+version = "3.4.0"
+release = 1
+description = "read and write Dolby Vision metadata (shared library)"
+homepage = "https://github.com/quietvoid/dovi_tool/tree/main/dolby_vision"
+license_hint = "NOASSERTION"
+summary = """
+read and write Dolby Vision metadata (shared library)
+
+"""
+
+[[source]]
+name = "rust-dolby-vision"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["librust-anyhow-1+default-dev", "librust-bitvec-1+default-dev", "librust-bitvec-helpers-4+bitstream-io-dev", "librust-crc-3+default-dev", "librust-roxmltree+default-dev", "librust-tinyvec-1+default-dev", "librust-tinyvec-1+rustc-1-55-dev", "rust-bitstream-io", "rust-cargo-c", "rustc"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "webrtc-audio-processing"
+version = "1.3"
+release = 1
+description = "WebRTC Audio Coding library"
+homepage = "http://freedesktop.org/software/pulseaudio/webrtc-audio-processing/"
+license_hint = "BSD-3-Clause"
+summary = """
+WebRTC Audio Coding library
+
+"""
+
+[[source]]
+name = "webrtc-audio-processing"
+url = "http://freedesktop.org/software/pulseaudio/webrtc-audio-processing/webrtc-audio-processing-1.3.tar.xz"
+sha256 = "2365e93e778d7b61b5d6e02d21c47d97222e9c7deff9e1d0838ad6ec2e86f1b9"
+unpack_to = "."
+
+[build_deps]
+needed = ["abseil"]
+host_only = ["meson"]

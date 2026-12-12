@@ -1,0 +1,21 @@
+[recipe]
+name = "sentry-python"
+version = "2.64.0"
+release = 1
+description = "New Python SDK for Sentry.io (Python 3)"
+homepage = "https://github.com/getsentry/sentry-python"
+license_hint = "MIT"
+summary = """
+New Python SDK for Sentry.io (Python 3)
+
+"""
+
+[[source]]
+name = "sentry-python"
+url = "https://github.com/getsentry/sentry-python/archive/refs/tags/2.64.0.tar.gz"
+sha256 = "8f7caa9068ae0dd8e084da04fac50a71ec6d7223115de88324b9e2633f61004d"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["setuptools"]

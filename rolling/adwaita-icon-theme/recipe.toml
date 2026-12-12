@@ -1,0 +1,21 @@
+[recipe]
+name = "adwaita-icon-theme"
+version = "51.0"
+release = 1
+description = "default icon theme of GNOME"
+homepage = "https://gitlab.gnome.org/GNOME/adwaita-icon-theme"
+license_hint = "LGPL AND LGPL-3-only"
+summary = """
+default icon theme of GNOME
+
+"""
+
+[[source]]
+name = "adwaita-icon-theme"
+url = "https://download.gnome.org/sources/adwaita-icon-theme/51/adwaita-icon-theme-51.0.tar.xz"
+sha256 = "ba561cf3c96305a47179fa5605856ad695c9238ea07f7093aebd9ba80c4e323b"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

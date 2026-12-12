@@ -1,0 +1,21 @@
+[recipe]
+name = "attr"
+version = "2.6.0"
+release = 1
+description = "filesystem extended attributes handling - utilities"
+homepage = "https://savannah.nongnu.org/projects/attr/"
+license_hint = "NOASSERTION"
+summary = """
+filesystem extended attributes handling - utilities
+
+"""
+
+[[source]]
+name = "attr"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["gettext"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "nftables"
+version = "1.1.7"
+release = 1
+description = "Program to control packet filtering rules by Netfilter project"
+homepage = "https://www.netfilter.org/"
+license_hint = "NOASSERTION"
+summary = """
+Program to control packet filtering rules by Netfilter project
+
+"""
+
+[[source]]
+name = "nftables"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["gmp", "iptables", "jansson", "libedit", "libmnl", "libnftnl", "libtool", "python3-defaults"]
+host_only = ["automake", "setuptools"]

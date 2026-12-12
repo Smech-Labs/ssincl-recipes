@@ -1,0 +1,21 @@
+[recipe]
+name = "rust-threecpio"
+version = "0.14.0"
+release = 1
+description = "Manage initrd cpio archives"
+homepage = "https://github.com/bdrung/3cpio"
+license_hint = "ISC"
+summary = """
+Manage initrd cpio archives
+
+"""
+
+[[source]]
+name = "rust-threecpio"
+url = "https://github.com/bdrung/3cpio/archive/refs/tags/0.14.0.tar.gz"
+sha256 = "86d30ba9e32a508924944da82361183ab67bd946e7d346458b0eb5e0819a0cce"
+unpack_to = "."
+
+[build_deps]
+needed = ["bzip2", "lz4", "xz", "zstd"]
+host_only = ["asciidoctor", "librust-glob-0.3+default-dev", "librust-lexopt-0.3+default-dev", "librust-libc-0.2+default-dev", "lzop", "rustc"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "curl"
+version = "8.24.0"
+release = 1
+description = "command line tool for transferring data with URL syntax"
+homepage = "https://curl.se/"
+license_hint = "curl"
+summary = """
+command line tool for transferring data with URL syntax
+
+"""
+
+[[source]]
+name = "curl"
+url = "https://curl.se/download/curl-8.24.0.tar.xz"
+sha256 = "fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174"
+unpack_to = "."
+
+[build_deps]
+needed = ["brotli", "ca-certificates", "glibc", "gnutls28", "groff", "krb5", "libidn2", "libpsl", "libssh2", "libtool", "nghttp2", "nghttp3", "ngtcp2", "openldap", "openssh", "openssl", "python3-defaults", "zlib", "zstd"]
+host_only = ["autoconf", "automake", "impacket", "rtmpdump", "stunnel"]

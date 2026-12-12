@@ -1,0 +1,21 @@
+[recipe]
+name = "libsoxr"
+version = "0.1.3"
+release = 1
+description = "High quality 1D sample-rate conversion library"
+homepage = "http://sourceforge.net/projects/soxr/"
+license_hint = "NOASSERTION"
+summary = """
+High quality 1D sample-rate conversion library
+
+"""
+
+[[source]]
+name = "libsoxr"
+url = "http://sourceforge.net/projects/soxr/download/libsoxr-0.1.3.tar.xz"
+sha256 = "f256748b03e32dbdfcd3ac180bc4db6f117552c3c5b3dead683aea8575083f20"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake"]

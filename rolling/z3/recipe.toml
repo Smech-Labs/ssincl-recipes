@@ -1,0 +1,21 @@
+[recipe]
+name = "z3"
+version = "4.13.3"
+release = 1
+description = "theorem prover from Microsoft Research"
+homepage = "https://github.com/Z3Prover/z3"
+license_hint = "MIT"
+summary = """
+theorem prover from Microsoft Research
+
+"""
+
+[[source]]
+name = "z3"
+url = "https://github.com/Z3Prover/z3/archive/refs/tags/z3-4.13.3.tar.gz"
+sha256 = "f59c9cf600ea57fb64ffeffbffd0f2d2b896854f339e846f48f069d23bc14ba0"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["cmake", "java-common", "setuptools", "simde"]

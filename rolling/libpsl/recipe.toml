@@ -1,0 +1,21 @@
+[recipe]
+name = "libpsl"
+version = "0.23.3"
+release = 1
+description = "Explore the Public Suffix List"
+homepage = "https://github.com/rockdaboot/libpsl"
+license_hint = "MIT"
+summary = """
+Explore the Public Suffix List
+
+"""
+
+[[source]]
+name = "libpsl"
+url = "https://github.com/rockdaboot/libpsl/archive/refs/tags/0.23.3.tar.gz"
+sha256 = "6ae8b6bd4d8632ca0808f496d490f92adf27fee1b4747505ee1a1f2d42a278b9"
+unpack_to = "."
+
+[build_deps]
+needed = ["libidn2", "libunistring", "publicsuffix", "python3-defaults"]
+host_only = ["autoconf-archive", "automake", "gtk-doc", "meson"]

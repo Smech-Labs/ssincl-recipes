@@ -1,0 +1,25 @@
+[recipe]
+name = "polkit-kde-agent-1"
+version = "rolling"
+release = 1
+description = "KDE dialogs for PolicyKit"
+homepage = "https://invent.kde.org/plasma/polkit-kde-agent-1"
+license_hint = "NOASSERTION"
+summary = """
+KDE dialogs for PolicyKit
+
+"""
+
+[[source]]
+name = "polkit-kde-agent-1"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/polkit-kde-agent-1-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcoreaddons", "kcrash", "kdbusaddons", "ki18n", "knotifications", "kwindowsystem", "libxkbcommon", "polkit-qt-1", "qt6-base", "qt6-declarative"]
+host_only = ["cmake", "gettext"]

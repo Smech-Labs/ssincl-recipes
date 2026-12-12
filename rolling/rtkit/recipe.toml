@@ -1,0 +1,21 @@
+[recipe]
+name = "rtkit"
+version = "0.14"
+release = 1
+description = "Realtime Policy and Watchdog Daemon"
+homepage = "https://gitlab.freedesktop.org/pipewire/rtkit"
+license_hint = "NOASSERTION"
+summary = """
+Realtime Policy and Watchdog Daemon
+
+"""
+
+[[source]]
+name = "rtkit"
+url = "https://gitlab.freedesktop.org/pipewire/rtkit/-/archive/v0.14/rtkit-v0.14.tar.gz"
+sha256 = "55dd379b11f52b81655e2dc676de9d602d050cb0beb18ef01f0f65569f0a5e59"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "libcap2", "systemd"]
+host_only = ["meson", "ninja-build", "vim"]

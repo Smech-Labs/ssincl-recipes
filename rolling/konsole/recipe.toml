@@ -1,0 +1,26 @@
+[recipe]
+name = "konsole"
+version = "rolling"
+release = 1
+description = "X terminal emulator"
+homepage = "https://konsole.kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+X terminal emulator
+
+"""
+
+[[source]]
+name = "konsole"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "konsole-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/konsole-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "icu", "kbookmarks", "kconfig", "kconfigwidgets", "kcoreaddons", "kcrash", "kdbusaddons", "kdoctools", "kglobalaccel", "kguiaddons", "ki18n", "kiconthemes", "kio", "knewstuff", "knotifications", "knotifyconfig", "kparts", "kpty", "kservice", "ktextwidgets", "kwidgetsaddons", "kwindowsystem", "kxmlgui", "libssh", "libx11", "qcoro", "qt6-5compat", "qt6-base", "qt6-multimedia", "zlib"]
+host_only = ["cmake", "gettext"]

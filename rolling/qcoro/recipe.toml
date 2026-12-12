@@ -1,0 +1,21 @@
+[recipe]
+name = "qcoro"
+version = "0.13.0"
+release = 1
+description = "C++20 coroutines for Qt5 - documentation & examples"
+homepage = "https://qcoro.dev"
+license_hint = "NOASSERTION"
+summary = """
+C++20 coroutines for Qt5 - documentation & examples
+
+"""
+
+[[source]]
+name = "qcoro"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "qt6-base", "qt6-declarative", "qt6-websockets", "qtbase-opensource-src", "qtdeclarative-opensource-src", "xauth", "xorg-server"]
+host_only = ["cmake", "pkg-kde-tools", "qtquickcontrols-opensource-src", "qtwebsockets-opensource-src"]

@@ -1,0 +1,25 @@
+[recipe]
+name = "kscreenlocker"
+version = "rolling"
+release = 1
+description = "Development files for kscreenlocker"
+homepage = "https://invent.kde.org/plasma/kscreenlocker"
+license_hint = "NOASSERTION"
+summary = """
+Development files for kscreenlocker
+
+"""
+
+[[source]]
+name = "kscreenlocker"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kscreenlocker-{1}.tar.xz"
+
+[build_deps]
+needed = ["dbus", "extra-cmake-modules", "kcmutils", "kcrash", "kglobalaccel", "ki18n", "kidletime", "kio", "knotifications", "ksvg", "kwindowsystem", "kxmlgui", "layer-shell-qt", "libkscreen", "libplasma", "libx11", "libxcb", "libxcursor", "libxi", "pam", "qt6-base", "qt6-declarative", "solid", "wayland", "xauth", "xcb-util", "xcb-util-keysyms", "xorg-server"]
+host_only = ["cmake", "gettext"]

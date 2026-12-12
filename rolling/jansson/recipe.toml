@@ -1,0 +1,21 @@
+[recipe]
+name = "jansson"
+version = "2.15.1"
+release = 1
+description = "C library for encoding, decoding and manipulating JSON data"
+homepage = "http://www.digip.org/jansson/"
+license_hint = "NOASSERTION"
+summary = """
+C library for encoding, decoding and manipulating JSON data
+
+"""
+
+[[source]]
+name = "jansson"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

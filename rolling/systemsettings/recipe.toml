@@ -1,0 +1,25 @@
+[recipe]
+name = "systemsettings"
+version = "rolling"
+release = 1
+description = "System Settings interface"
+homepage = "https://invent.kde.org/plasma/systemsettings"
+license_hint = "NOASSERTION"
+summary = """
+System Settings interface
+
+"""
+
+[[source]]
+name = "systemsettings"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/systemsettings-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kauth", "kcmutils", "kcolorscheme", "kconfig", "kcrash", "kdbusaddons", "kdoctools", "kguiaddons", "ki18n", "kiconthemes", "kio", "kirigami", "kitemmodels", "kitemviews", "kjobwidgets", "krunner", "kservice", "kwidgetsaddons", "kwindowsystem", "kxmlgui", "plasma-activities", "qt6-base", "qt6-declarative"]
+host_only = ["cmake", "gettext"]

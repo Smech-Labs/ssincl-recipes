@@ -1,0 +1,25 @@
+[recipe]
+name = "kde-cli-tools"
+version = "rolling"
+release = 1
+description = "tools to use KDE services from the command line"
+homepage = "https://invent.kde.org/plasma/kde-cli-tools"
+license_hint = "NOASSERTION"
+summary = """
+tools to use KDE services from the command line
+
+"""
+
+[[source]]
+name = "kde-cli-tools"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kde-cli-tools-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcmutils", "kconfig", "kcoreaddons", "kdesu", "kdoctools", "ki18n", "kiconthemes", "kio", "kparts", "kservice", "kwidgetsaddons", "kwindowsystem", "qt6-base", "qt6-svg"]
+host_only = ["cmake", "gettext"]

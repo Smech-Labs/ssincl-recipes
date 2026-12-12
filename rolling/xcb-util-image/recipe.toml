@@ -1,0 +1,21 @@
+[recipe]
+name = "xcb-util-image"
+version = "0.4.0"
+release = 1
+description = "utility libraries for X C Binding -- image"
+homepage = "https://xcb.freedesktop.org"
+license_hint = "MIT"
+summary = """
+utility libraries for X C Binding -- image
+
+"""
+
+[[source]]
+name = "xcb-util-image"
+url = "https://www.x.org/releases/individual/xcb/xcb-util-image-0.4.0.tar.gz"
+sha256 = "cb2c86190cf6216260b7357a57d9100811bb6f78c24576a3a5bfef6ad3740a42"
+unpack_to = "."
+
+[build_deps]
+needed = ["libxcb", "xcb-util"]
+host_only = ["xorgproto", "xutils-dev"]

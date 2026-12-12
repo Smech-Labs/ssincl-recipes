@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-pa"
+version = "rolling"
+release = 1
+description = "Plasma 6 Volume controller"
+homepage = "https://invent.kde.org/plasma/plasma-pa"
+license_hint = "NOASSERTION"
+summary = """
+Plasma 6 Volume controller
+
+"""
+
+[[source]]
+name = "plasma-pa"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-pa-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "glib2.0", "kcmutils", "kconfig", "kcoreaddons", "kdbusaddons", "kdeclarative", "kdoctools", "kglobalaccel", "ki18n", "kirigami", "kstatusnotifieritem", "ksvg", "libcanberra", "libplasma", "libxkbcommon", "pulseaudio", "pulseaudio-qt", "qt6-base", "qt6-declarative"]
+host_only = ["cmake", "gettext"]

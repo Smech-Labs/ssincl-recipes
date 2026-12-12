@@ -1,0 +1,20 @@
+[recipe]
+name = "console-setup"
+version = "1.250"
+release = 1
+description = "console font and keymap setup program"
+license_hint = "NOASSERTION"
+summary = """
+console font and keymap setup program
+
+"""
+
+[[source]]
+name = "console-setup"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["fonts-dejavu", "liblocale-gettext-perl", "perl"]
+host_only = ["bdfresize", "libxml-parser-perl", "otf2bdf", "unifont"]

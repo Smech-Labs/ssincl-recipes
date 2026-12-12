@@ -1,0 +1,27 @@
+[recipe]
+name = "qt6-multimedia"
+version = "rolling"
+release = 1
+description = "Qt 6 Multimedia library"
+homepage = "https://www.qt.io/developers/"
+license_hint = "NOASSERTION"
+summary = """
+Qt 6 Multimedia library
+
+"""
+
+[[source]]
+name = "qt6-multimedia"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.qt.io/official_releases/qt/", suffix = "/", starts_with = "6." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/", suffix = "/", starts_with = "{1}." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/", prefix = "qtmultimedia-everywhere-src-", suffix = ".tar.xz" },
+]
+url = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/qtmultimedia-everywhere-src-{3}.tar.xz"
+
+[build_deps]
+needed = ["alsa-lib", "ffmpeg", "gst-plugins-base1.0", "gstreamer1.0", "libglvnd", "libva", "libxext", "libxrandr", "openssl", "pipewire", "pulseaudio", "qt6-base", "qt6-declarative", "qt6-quick3d", "qt6-shadertools", "qt6-svg", "vulkan-loader"]
+host_only = ["cmake", "eigen3", "ninja-build", "pkg-kde-tools"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "x265"
+version = "4.3"
+release = 1
+description = "H.265/HEVC video stream encoder"
+homepage = "https://github.com/Multicorewareinc/x265"
+license_hint = "GPL-2.0-only"
+summary = """
+H.265/HEVC video stream encoder
+
+"""
+
+[[source]]
+name = "x265"
+url = "https://github.com/Multicorewareinc/x265/archive/refs/tags/4.3.tar.gz"
+sha256 = "fb157f809b74dabbef5002af99489fcaebb4d0073724beffdaaf2be15cbaf7ac"
+unpack_to = "."
+
+[build_deps]
+needed = ["git", "numactl"]
+host_only = ["cmake", "nasm", "ninja-build"]

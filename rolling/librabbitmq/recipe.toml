@@ -1,0 +1,21 @@
+[recipe]
+name = "librabbitmq"
+version = "0.18.1"
+release = 1
+description = "Command-line utilities for interacting with AMQP servers"
+homepage = "https://github.com/alanxz/rabbitmq-c"
+license_hint = "MIT"
+summary = """
+Command-line utilities for interacting with AMQP servers
+
+"""
+
+[[source]]
+name = "librabbitmq"
+url = "https://github.com/alanxz/rabbitmq-c/archive/refs/tags/v0.18.1.tar.gz"
+sha256 = "0779bd4f00175ff2f722f9dc43b542bea3bc606ed079e7099fa8a18627c2ddc9"
+unpack_to = "."
+
+[build_deps]
+needed = ["libtool", "openssl", "popt"]
+host_only = ["cmake", "xmlto"]

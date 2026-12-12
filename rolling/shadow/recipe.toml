@@ -1,0 +1,21 @@
+[recipe]
+name = "shadow"
+version = "4.20.4"
+release = 1
+description = "change and administer password and group data"
+homepage = "https://github.com/shadow-maint/shadow"
+license_hint = "BSD-3-Clause"
+summary = """
+change and administer password and group data
+
+"""
+
+[[source]]
+name = "shadow"
+url = "https://github.com/shadow-maint/shadow/archive/refs/tags/4.20.4.tar.gz"
+sha256 = "7363ef795b6cce52e4fcfbd2a0dc127be94376f82bbb72d59a059b9e3b11aab6"
+unpack_to = "."
+
+[build_deps]
+needed = ["acl", "audit", "docbook-xml", "docbook-xsl", "libbsd", "libselinux", "libsemanage", "libtool", "libxcrypt", "libxml2", "libxslt", "pam", "systemd"]
+host_only = ["gettext", "itstool"]

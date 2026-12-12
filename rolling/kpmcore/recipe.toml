@@ -1,0 +1,26 @@
+[recipe]
+name = "kpmcore"
+version = "rolling"
+release = 1
+description = "KDE Partition Manager Core"
+homepage = "https://invent.kde.org/system/kpmcore"
+license_hint = "NOASSERTION"
+summary = """
+KDE Partition Manager Core
+
+"""
+
+[[source]]
+name = "kpmcore"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kpmcore-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kpmcore-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcoreaddons", "ki18n", "kwidgetsaddons", "polkit-qt-1", "qt6-base", "util-linux"]
+host_only = ["cmake", "gettext"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "publicsuffix"
+version = "20261204.1400"
+release = 1
+description = "accurate, machine-readable list of domain name suffixes"
+homepage = "https://publicsuffix.org"
+license_hint = "NOASSERTION"
+summary = """
+accurate, machine-readable list of domain name suffixes
+
+"""
+
+[[source]]
+name = "publicsuffix"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libpsl", "python3-defaults"]
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "sqlite3"
+version = "3.55.0"
+release = 1
+description = "Command line interface for SQLite 3"
+homepage = "https://www.sqlite.org/"
+license_hint = "NOASSERTION"
+summary = """
+Command line interface for SQLite 3
+
+"""
+
+[[source]]
+name = "sqlite3"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["icu", "libtommath", "libtool", "readline"]
+host_only = ["autoconf", "automake", "chrpath", "lynx", "tcl8.6", "tcl9.1"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "dns-root-data"
+version = "2025080400"
+release = 1
+description = "DNS root hints and DNSSEC trust anchor"
+homepage = "https://data.iana.org/root-anchors/"
+license_hint = "NOASSERTION"
+summary = """
+DNS root hints and DNSSEC trust anchor
+
+"""
+
+[[source]]
+name = "dns-root-data"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["gnupg2", "openssl"]
+host_only = ["libdatetime-format-rfc3339-perl", "libdatetime-perl", "libnet-dns-perl", "libpath-tiny-perl", "libxml-libxml-perl"]

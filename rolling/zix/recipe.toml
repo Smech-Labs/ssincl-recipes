@@ -1,0 +1,21 @@
+[recipe]
+name = "zix"
+version = "0.8.2"
+release = 1
+description = "library of portability wrappers and data structures (shared library)"
+homepage = "https://gitlab.com/drobilla/zix"
+license_hint = "0BSD AND ISC"
+summary = """
+library of portability wrappers and data structures (shared library)
+
+"""
+
+[[source]]
+name = "zix"
+url = "https://gitlab.com/drobilla/zix/-/archive/v0.8.2/zix-v0.8.2.tar.gz"
+sha256 = "a2464cdc11fa359b5e713b3c82bf0b476952efe397a02374ddbc1b62eee04f13"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["meson", "ninja-build"]

@@ -1,0 +1,26 @@
+[recipe]
+name = "kfind"
+version = "rolling"
+release = 1
+description = "file search utility by KDE"
+homepage = "https://apps.kde.org/kfind/"
+license_hint = "NOASSERTION"
+summary = """
+file search utility by KDE
+
+"""
+
+[[source]]
+name = "kfind"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kfind-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kfind-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "karchive", "kcoreaddons", "kcrash", "kfilemetadata", "ki18n", "kio", "kwidgetsaddons", "kxmlgui", "qt6-5compat", "qt6-base"]
+host_only = ["cmake", "gettext"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "gnutls28"
+version = "3.8.14"
+release = 1
+description = "GNU TLS library - commandline utilities"
+homepage = "https://www.gnutls.org/"
+license_hint = "NOASSERTION"
+summary = """
+GNU TLS library - commandline utilities
+
+"""
+
+[[source]]
+name = "gnutls28"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["ca-certificates", "libidn2", "libtasn1-6", "libunistring", "nettle", "openssl", "p11-kit", "python3-defaults"]
+host_only = ["bison", "chrpath", "cmocka", "gperf", "net-tools", "softhsm2", "unbound"]

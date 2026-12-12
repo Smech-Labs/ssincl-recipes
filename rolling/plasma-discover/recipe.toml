@@ -1,0 +1,21 @@
+[recipe]
+name = "plasma-discover"
+version = "6.7.4"
+release = 1
+description = "Discover software management suite"
+homepage = "https://invent.kde.org/plasma/discover"
+license_hint = "NOASSERTION"
+summary = """
+Discover software management suite
+
+"""
+
+[[source]]
+name = "plasma-discover"
+url = "https://invent.kde.org/plasma/discover/plasma-discover-6.7.4.tar.xz"
+sha256 = "3a902f8267e202eed96b344394ae7b3ad5585aa619682cfb7810cb5322701247"
+unpack_to = "."
+
+[build_deps]
+needed = ["appstream", "attica", "curl", "discount", "extra-cmake-modules", "fwupd", "karchive", "kauth", "kcmutils", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "ki18n", "kiconthemes", "kidletime", "kio", "kirigami", "kirigami-addons", "kjobwidgets", "knewstuff", "knotifications", "kstatusnotifieritem", "kuserfeedback", "kxmlgui", "packagekit-qt", "purpose", "qcoro", "qt6-5compat", "qt6-base", "qt6-declarative", "qt6-webview"]
+host_only = ["cmake", "flatpak", "gettext", "snapd-glib"]

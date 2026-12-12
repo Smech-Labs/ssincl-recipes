@@ -1,0 +1,21 @@
+[recipe]
+name = "tpm2-tss"
+version = "4.2.3"
+release = 1
+description = "TPM2 Software stack library - metapackage for libraries"
+homepage = "https://github.com/tpm2-software/tpm2-tss"
+license_hint = "BSD-2-Clause AND BSD-3-Clause AND CC-BY-4.0 AND CC0-1.0 AND FSFULLR"
+summary = """
+TPM2 Software stack library - metapackage for libraries
+
+"""
+
+[[source]]
+name = "tpm2-tss"
+url = "https://github.com/tpm2-software/tpm2-tss/archive/refs/tags/4.2.3.tar.gz"
+sha256 = "8772c30bcf2ac21ae3e5e09b29449dd4b0b14b83ec0c2eec2ab55f47a925d113"
+unpack_to = "."
+
+[build_deps]
+needed = ["acl", "curl", "docbook-xml", "docbook-xsl", "json-c", "libtool", "libusb-1.0", "libxslt", "openssl", "systemd", "util-linux"]
+host_only = ["autoconf", "autoconf-archive", "cmocka", "ding-libs", "doxygen", "libftdi1", "libtpms", "uthash"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "libgudev"
+version = "238"
+release = 1
+description = "GObject-based wrapper library for libudev"
+homepage = "https://wiki.gnome.org/Projects/libgudev"
+license_hint = "LGPL-2.1-only"
+summary = """
+GObject-based wrapper library for libudev
+
+"""
+
+[[source]]
+name = "libgudev"
+url = "https://download.gnome.org/sources/libgudev/238/libgudev-238.tar.xz"
+sha256 = "61266ab1afc9d73dbc60a8b2af73e99d2fdff47d99544d085760e4fa667b5dd1"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "glibc", "systemd"]
+host_only = ["gir1.2-gobject-2.0-dev", "gobject-introspection", "gtk-doc", "meson", "umockdev"]

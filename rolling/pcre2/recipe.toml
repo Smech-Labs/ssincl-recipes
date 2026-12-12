@@ -1,0 +1,21 @@
+[recipe]
+name = "pcre2"
+version = "10.49"
+release = 1
+description = "New Perl Compatible Regular Expression Library - utilities"
+homepage = "https://github.com/PCRE2Project/pcre2"
+license_hint = "BSD-2-Clause and/or BSD-3-Clause"
+summary = """
+New Perl Compatible Regular Expression Library - utilities
+
+"""
+
+[[source]]
+name = "pcre2"
+url = "https://github.com/PCRE2Project/pcre2/archive/refs/tags/pcre2-10.49.tar.gz"
+sha256 = "69d04dcddcf9e038aeae8f58b0c07ee5e08abb835ee8daa2bd6acee433dc112c"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

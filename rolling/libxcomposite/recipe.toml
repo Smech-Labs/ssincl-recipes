@@ -1,0 +1,20 @@
+[recipe]
+name = "libxcomposite"
+version = "0.4.6"
+release = 1
+description = "X11 Composite extension library"
+license_hint = "NOASSERTION"
+summary = """
+X11 Composite extension library
+
+"""
+
+[[source]]
+name = "libxcomposite"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxfixes"]
+host_only = ["xmlto", "xorgproto", "xutils-dev"]

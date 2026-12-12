@@ -1,0 +1,21 @@
+[recipe]
+name = "switcheroo-control"
+version = "3.0"
+release = 1
+description = "D-Bus service to check the availability of dual-GPU"
+homepage = "https://gitlab.freedesktop.org/hadess/switcheroo-control"
+license_hint = "NOASSERTION"
+summary = """
+D-Bus service to check the availability of dual-GPU
+
+"""
+
+[[source]]
+name = "switcheroo-control"
+url = "https://gitlab.freedesktop.org/hadess/switcheroo-control/-/archive/3.0/switcheroo-control-3.0.tar.gz"
+sha256 = "7c690b8e01a88493c43f760f6ab317ea7200e87d17cdeb796a6f4ce81f323537"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "libdrm", "libgudev", "pygobject", "systemd"]
+host_only = ["dbus-python", "gtk-doc", "meson", "python-dbusmock", "umockdev"]

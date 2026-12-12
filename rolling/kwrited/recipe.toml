@@ -1,0 +1,25 @@
+[recipe]
+name = "kwrited"
+version = "rolling"
+release = 1
+description = "Read and write console output to X"
+homepage = "https://invent.kde.org/plasma/kwrited"
+license_hint = "NOASSERTION"
+summary = """
+Read and write console output to X
+
+"""
+
+[[source]]
+name = "kwrited"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kwrited-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcoreaddons", "kdbusaddons", "ki18n", "knotifications", "kpty", "libxkbcommon", "qt6-base"]
+host_only = ["cmake", "gettext"]

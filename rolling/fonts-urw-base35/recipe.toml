@@ -1,0 +1,21 @@
+[recipe]
+name = "fonts-urw-base35"
+version = "20200910"
+release = 1
+description = "font set metric-compatible with the 35 PostScript Level 2 Base Fonts"
+homepage = "https://github.com/ArtifexSoftware/urw-base35-fonts"
+license_hint = "AGPLv3"
+summary = """
+font set metric-compatible with the 35 PostScript Level 2 Base Fonts
+
+"""
+
+[[source]]
+name = "fonts-urw-base35"
+url = "https://github.com/ArtifexSoftware/urw-base35-fonts/archive/refs/tags/20200910.tar.gz"
+sha256 = "e0d9b7f11885fdfdc4987f06b2aa0565ad2a4af52b22e5ebf79e1a98abd0ae2f"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["t1utils"]

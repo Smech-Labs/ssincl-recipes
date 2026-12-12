@@ -1,0 +1,21 @@
+[recipe]
+name = "kup-backup"
+version = "0.10.0"
+release = 1
+description = "backup tool for KDE's Plasma desktop"
+homepage = "https://apps.kde.org/kup/"
+license_hint = "NOASSERTION"
+summary = """
+backup tool for KDE's Plasma desktop
+
+"""
+
+[[source]]
+name = "kup-backup"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcmutils", "kconfig", "kcoreaddons", "kdbusaddons", "ki18n", "kiconthemes", "kidletime", "kio", "knotifications", "kxmlgui", "libgit2", "libplasma", "plasma5support", "qt6-base", "solid"]
+host_only = ["cmake", "kinit"]

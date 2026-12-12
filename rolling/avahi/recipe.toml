@@ -1,0 +1,21 @@
+[recipe]
+name = "avahi"
+version = "0.8"
+release = 1
+description = "Avahi browsing, publishing and discovery utilities"
+homepage = "https://avahi.org/"
+license_hint = "LGPL-2.1-only"
+summary = """
+Avahi browsing, publishing and discovery utilities
+
+"""
+
+[[source]]
+name = "avahi"
+url = "https://avahi.org/download/avahi-0.8.tar.gz"
+sha256 = "060309d7a333d38d951bc27598c677af1796934dbd98e1024e7ad8de798fedda"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "gdbm", "glib2.0", "gtk+3.0", "libcap2", "pygobject", "python3-defaults", "systemd"]
+host_only = ["dbus-python", "gir1.2-gobject-2.0-dev", "gobject-introspection", "intltool", "libdaemon", "libexpat-dev", "xmltoman"]

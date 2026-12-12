@@ -1,0 +1,21 @@
+[recipe]
+name = "shine"
+version = "3.1.1"
+release = 1
+description = "Fixed-point MP3 encoding library - frontend binary"
+homepage = "https://github.com/savonet/shine"
+license_hint = "LGPL-2-only"
+summary = """
+Fixed-point MP3 encoding library - frontend binary
+
+"""
+
+[[source]]
+name = "shine"
+url = "https://github.com/savonet/shine/archive/refs/tags/3.1.1.tar.gz"
+sha256 = "565b87867d6f8e6616a236445d194e36f4daa9b4e7af823fcf5010af7610c49e"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

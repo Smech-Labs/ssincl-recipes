@@ -1,0 +1,21 @@
+[recipe]
+name = "exfatprogs"
+version = "1.4.5"
+release = 1
+description = "exFAT file system utilities"
+homepage = "https://github.com/exfatprogs/exfatprogs"
+license_hint = "GPL-2.0-only"
+summary = """
+exFAT file system utilities
+
+"""
+
+[[source]]
+name = "exfatprogs"
+url = "https://github.com/exfatprogs/exfatprogs/archive/refs/tags/1.4.5.tar.gz"
+sha256 = "7f2c8aa42e8c416326573e3b77f4c9984917d037a2158d24123f88d412956680"
+unpack_to = "."
+
+[build_deps]
+needed = ["util-linux"]
+host_only = ["vim"]

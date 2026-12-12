@@ -1,0 +1,21 @@
+[recipe]
+name = "hwdata"
+version = "0.413"
+release = 1
+description = "hardware identification / configuration data"
+homepage = "https://github.com/vcrhonek/hwdata"
+license_hint = "GPL-2.0-only"
+summary = """
+hardware identification / configuration data
+
+"""
+
+[[source]]
+name = "hwdata"
+url = "https://github.com/vcrhonek/hwdata/archive/refs/tags/v0.413.tar.gz"
+sha256 = "5a71ab7a48c668ef912fcfdbec046949087019f8dd7fb967445d36fbeb778350"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

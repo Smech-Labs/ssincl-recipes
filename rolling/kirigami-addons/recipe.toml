@@ -1,0 +1,21 @@
+[recipe]
+name = "kirigami-addons"
+version = "1.16.2"
+release = 1
+description = "development files for kirigami-addons"
+homepage = "https://invent.kde.org/libraries/kirigami-addons/"
+license_hint = "BSD-2-Clause AND BSD-3-Clause AND CC-BY-SA-4.0 AND CC0-1.0 AND GPL-2.0-or-later AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only"
+summary = """
+development files for kirigami-addons
+
+"""
+
+[[source]]
+name = "kirigami-addons"
+url = "https://download.kde.org/stable/kirigami-addons/kirigami-addons-1.16.2.tar.xz"
+sha256 = "71e5c4dcadfb73547450bae0f8bfe3688832045aa7a84e5b9027fe9d810a9673"
+unpack_to = "."
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcolorscheme", "kconfig", "kcoreaddons", "kcrash", "kglobalaccel", "kguiaddons", "ki18n", "kiconthemes", "kirigami", "kitemmodels", "qqc2-desktop-style", "qt6-base", "qt6-declarative", "qt6-multimedia", "sonnet"]
+host_only = ["cmake"]

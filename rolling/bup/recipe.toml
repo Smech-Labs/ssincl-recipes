@@ -1,0 +1,21 @@
+[recipe]
+name = "bup"
+version = "0.33.11"
+release = 1
+description = "highly efficient file backup system based on git"
+homepage = "https://github.com/bup/bup"
+license_hint = "LGPL-2-only"
+summary = """
+highly efficient file backup system based on git
+
+"""
+
+[[source]]
+name = "bup"
+url = "https://github.com/bup/bup/archive/refs/tags/0.33.11.tar.gz"
+sha256 = "3196dbb733b161510ae0814091b1530af65dd5a0ce7de9d32237a2733f20623d"
+unpack_to = "."
+
+[build_deps]
+needed = ["acl", "attr", "git", "par2cmdline", "python-pylibacl", "python-pyxattr", "python3-defaults", "readline", "rsync", "tzdata"]
+host_only = ["dctrl-tools", "pytest", "pytest-xdist"]

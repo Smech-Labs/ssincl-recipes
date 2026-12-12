@@ -1,0 +1,21 @@
+[recipe]
+name = "libedit"
+version = "3.1-20260512"
+release = 1
+description = "BSD editline and history libraries"
+homepage = "https://www.thrysoee.dk/editline/"
+license_hint = "NOASSERTION"
+summary = """
+BSD editline and history libraries
+
+"""
+
+[[source]]
+name = "libedit"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["groff", "libbsd", "ncurses"]
+host_only = []

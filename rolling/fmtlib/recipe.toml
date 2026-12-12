@@ -1,0 +1,21 @@
+[recipe]
+name = "fmtlib"
+version = "12.2.1"
+release = 1
+description = "fast type-safe C++ formatting library -- library"
+homepage = "https://fmt.dev/"
+license_hint = "NOASSERTION"
+summary = """
+fast type-safe C++ formatting library -- library
+
+"""
+
+[[source]]
+name = "fmtlib"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake", "googletest"]

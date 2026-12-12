@@ -1,0 +1,26 @@
+[recipe]
+name = "qt6-graphs"
+version = "rolling"
+release = 1
+description = "qt6-graphs, part of Qt 6.12.1."
+homepage = "https://www.qt.io/"
+license_hint = "NOASSERTION"
+summary = """
+qt6-graphs is released as part of Qt 6.12.1. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "qt6-graphs"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.qt.io/official_releases/qt/", suffix = "/", starts_with = "6." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/", suffix = "/", starts_with = "{1}." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/", prefix = "qtgraphs-everywhere-src-", suffix = ".tar.xz" },
+]
+url = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/qtgraphs-everywhere-src-{3}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

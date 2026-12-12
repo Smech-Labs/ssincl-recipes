@@ -1,0 +1,25 @@
+[recipe]
+name = "kinfocenter"
+version = "rolling"
+release = 1
+description = "system information viewer"
+homepage = "https://invent.kde.org/plasma/kinfocenter"
+license_hint = "NOASSERTION"
+summary = """
+system information viewer
+
+"""
+
+[[source]]
+name = "kinfocenter"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kinfocenter-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kauth", "kcmutils", "kconfig", "kcoreaddons", "kdoctools", "ki18n", "kio", "kirigami", "kservice", "libdrm", "libglvnd", "libusb-1.0", "qt6-base", "solid"]
+host_only = ["cmake", "gettext"]

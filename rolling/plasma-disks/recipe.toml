@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-disks"
+version = "rolling"
+release = 1
+description = "Monitor S.M.A.R.T. capable devices for imminent failure in Plasma"
+homepage = "https://invent.kde.org/plasma/plasma-disks"
+license_hint = "NOASSERTION"
+summary = """
+Monitor S.M.A.R.T. capable devices for imminent failure in Plasma
+
+"""
+
+[[source]]
+name = "plasma-disks"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-disks-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kauth", "kcmutils", "kconfig", "kcoreaddons", "kdbusaddons", "ki18n", "kio", "knotifications", "kservice", "qt6-base", "solid"]
+host_only = ["cmake"]

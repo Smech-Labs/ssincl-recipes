@@ -1,0 +1,21 @@
+[recipe]
+name = "zvbi"
+version = "0.2.46"
+release = 1
+description = "Vertical Blanking Interval (VBI) utilities"
+homepage = "https://github.com/zapping-vbi/zvbi"
+license_hint = "BSD-2-Clause and/or GPL-2"
+summary = """
+Vertical Blanking Interval (VBI) utilities
+
+"""
+
+[[source]]
+name = "zvbi"
+url = "https://github.com/zapping-vbi/zvbi/archive/refs/tags/v0.2.46.tar.gz"
+sha256 = "817a26118e2654155ee761cd39414885986a4315fdb6617af5314090ddfffd10"
+unpack_to = "."
+
+[build_deps]
+needed = ["libpng1.6", "tzdata"]
+host_only = ["doxygen", "libxml-simple-perl"]

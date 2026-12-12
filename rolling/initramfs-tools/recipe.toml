@@ -1,0 +1,20 @@
+[recipe]
+name = "initramfs-tools"
+version = "0.151"
+release = 1
+description = "generic modular initramfs generator (automation)"
+license_hint = "NOASSERTION"
+summary = """
+generic modular initramfs generator (automation)
+
+"""
+
+[[source]]
+name = "initramfs-tools"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["bash-completion", "shunit2"]

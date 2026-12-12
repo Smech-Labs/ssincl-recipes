@@ -1,0 +1,25 @@
+[recipe]
+name = "pim-data-exporter"
+version = "rolling"
+release = 1
+description = "pim-data-exporter, part of KDE Gear 26.12.0."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+pim-data-exporter is released as part of Gear 26.12.0. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "pim-data-exporter"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "pim-data-exporter-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/pim-data-exporter-{2}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

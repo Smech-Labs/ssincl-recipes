@@ -1,0 +1,20 @@
+[recipe]
+name = "sgml-data"
+version = "2.0.11+nmu1"
+release = 1
+description = "common SGML and XML data"
+license_hint = "NOASSERTION"
+summary = """
+common SGML and XML data
+
+"""
+
+[[source]]
+name = "sgml-data"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

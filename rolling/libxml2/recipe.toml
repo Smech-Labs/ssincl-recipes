@@ -1,0 +1,21 @@
+[recipe]
+name = "libxml2"
+version = "2.15.4"
+release = 1
+description = "GNOME XML library"
+homepage = "http://xmlsoft.org"
+license_hint = "NOASSERTION"
+summary = """
+GNOME XML library
+
+"""
+
+[[source]]
+name = "libxml2"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["docbook-xsl", "libxslt", "python3-defaults", "readline", "xz", "zlib"]
+host_only = ["doxygen", "rename", "setuptools"]

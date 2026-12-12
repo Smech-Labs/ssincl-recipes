@@ -1,0 +1,21 @@
+[recipe]
+name = "libmng"
+version = "2.0.3"
+release = 1
+description = "Multiple-image Network Graphics library"
+homepage = "https://www.libmng.com"
+license_hint = "NOASSERTION"
+summary = """
+Multiple-image Network Graphics library
+
+"""
+
+[[source]]
+name = "libmng"
+url = "https://www.libmng.com/libmng-2.0.3.tar.xz"
+sha256 = "3bc4b099cb24784c78315a086799988d9998aa3c0d1718e2a0dd2c56a561723d"
+unpack_to = "."
+
+[build_deps]
+needed = ["lcms2", "libjpeg-turbo", "libtool", "zlib"]
+host_only = ["autoconf", "automake"]

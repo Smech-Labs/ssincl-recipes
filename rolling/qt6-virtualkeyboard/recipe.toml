@@ -1,0 +1,27 @@
+[recipe]
+name = "qt6-virtualkeyboard"
+version = "rolling"
+release = 1
+description = "Qt 6 Virtual Keyboard library"
+homepage = "https://www.qt.io/developers/"
+license_hint = "NOASSERTION"
+summary = """
+Qt 6 Virtual Keyboard library
+
+"""
+
+[[source]]
+name = "qt6-virtualkeyboard"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.qt.io/official_releases/qt/", suffix = "/", starts_with = "6." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/", suffix = "/", starts_with = "{1}." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/", prefix = "qtvirtualkeyboard-everywhere-src-", suffix = ".tar.xz" },
+]
+url = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/qtvirtualkeyboard-everywhere-src-{3}.tar.xz"
+
+[build_deps]
+needed = ["hunspell", "libglvnd", "libxcb", "openssl", "qt6-base", "qt6-declarative", "qt6-multimedia", "qt6-svg", "vulkan-loader", "xauth", "xorg-server"]
+host_only = ["cmake", "libreoffice-dictionaries", "ninja-build", "pkg-kde-tools"]

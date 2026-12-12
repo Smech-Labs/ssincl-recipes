@@ -1,0 +1,21 @@
+[recipe]
+name = "xdg-utils-cxx"
+version = "1.0.1"
+release = 1
+description = "Core libraries for xdg-utils-cxx - transitional"
+homepage = "https://github.com/azubieta/xdg-utils-cxx"
+license_hint = "MIT"
+summary = """
+Core libraries for xdg-utils-cxx - transitional
+
+"""
+
+[[source]]
+name = "xdg-utils-cxx"
+url = "https://github.com/azubieta/xdg-utils-cxx/archive/refs/tags/v1.0.1.tar.gz"
+sha256 = "2cdeda2385faa0ce496a5b276f5145f2dfb3f67ee77789cf8f57752abc83e69b"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake", "pkg-kde-tools"]

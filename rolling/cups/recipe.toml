@@ -1,0 +1,21 @@
+[recipe]
+name = "cups"
+version = "2.4.21"
+release = 1
+description = "Common UNIX Printing System(tm) - PPD/driver support, web interface"
+homepage = "https://github.com/OpenPrinting/cups/"
+license_hint = "Apache-2.0"
+summary = """
+Common UNIX Printing System(tm) - PPD/driver support, web interface
+
+"""
+
+[[source]]
+name = "cups"
+url = "https://github.com/OpenPrinting/cups/archive/refs/tags/v2.4.21.tar.gz"
+sha256 = "fb3d22d149be67073fd69d2d47dbd7fdee6ef9a10cbbb05bad3d68b7924c53b2"
+unpack_to = "."
+
+[build_deps]
+needed = ["avahi", "dbus", "gnutls28", "krb5", "libpaper", "libtool", "libusb-1.0", "pam", "systemd", "zlib"]
+host_only = ["po4a"]

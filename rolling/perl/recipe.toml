@@ -1,0 +1,21 @@
+[recipe]
+name = "perl"
+version = "5.44.0"
+release = 1
+description = "Larry Wall's Practical Extraction and Report Language"
+homepage = "https://dev.perl.org/perl5/"
+license_hint = "NOASSERTION"
+summary = """
+Larry Wall's Practical Extraction and Report Language
+
+"""
+
+[[source]]
+name = "perl"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["bzip2", "gdbm", "glibc", "libxcrypt", "netbase", "procps", "zlib"]
+host_only = ["cpio", "db-defaults", "dist", "file"]

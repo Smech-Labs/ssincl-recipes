@@ -1,0 +1,21 @@
+[recipe]
+name = "bluez"
+version = "5.88"
+release = 1
+description = "Bluetooth tools and daemons"
+homepage = "https://bluez.github.io/"
+license_hint = "NOASSERTION"
+summary = """
+Bluetooth tools and daemons
+
+"""
+
+[[source]]
+name = "bluez"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["alsa-lib", "dbus", "elfutils", "evolution-data-server", "glib2.0", "json-c", "readline", "systemd"]
+host_only = ["bison", "check", "ell", "flex", "libical3", "pygments", "python-docutils"]

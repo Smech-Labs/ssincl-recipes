@@ -1,0 +1,21 @@
+[recipe]
+name = "krb5"
+version = "1.22.3"
+release = 1
+description = "documentation for MIT Kerberos"
+homepage = "https://web.mit.edu/kerberos/"
+license_hint = "NOASSERTION"
+summary = """
+documentation for MIT Kerberos
+
+"""
+
+[[source]]
+name = "krb5"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["cyrus-sasl2", "e2fsprogs", "keyutils", "lmdb", "openldap", "openssl", "systemd"]
+host_only = ["byacc", "cmocka", "docbook-to-man", "libverto", "pyrad", "python-kdcproxy"]

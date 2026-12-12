@@ -1,0 +1,21 @@
+[recipe]
+name = "libtommath"
+version = "1.3.0"
+release = 1
+description = "multiple-precision integer library [runtime]"
+homepage = "http://www.libtom.net/LibTomMath/"
+license_hint = "NOASSERTION"
+summary = """
+multiple-precision integer library [runtime]
+
+"""
+
+[[source]]
+name = "libtommath"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libtool"]
+host_only = ["autoconf"]

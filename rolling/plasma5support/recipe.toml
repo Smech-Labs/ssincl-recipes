@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma5support"
+version = "rolling"
+release = 1
+description = "weather data from multiple sources"
+homepage = "https://invent.kde.org/plasma/plasma5support"
+license_hint = "NOASSERTION"
+summary = """
+weather data from multiple sources
+
+"""
+
+[[source]]
+name = "plasma5support"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma5support-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "kguiaddons", "kholidays", "ki18n", "kidletime", "kio", "knotifications", "kservice", "kunitconversion", "libksysguard", "libx11", "libxfixes", "libxkbcommon", "networkmanager-qt", "plasma-activities", "qt6-base", "qt6-declarative", "solid"]
+host_only = ["cmake"]

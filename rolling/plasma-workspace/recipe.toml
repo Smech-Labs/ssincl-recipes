@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-workspace"
+version = "rolling"
+release = 1
+description = "base for Plasma Desktop, Mobile, and Bigscreen graphical environments"
+homepage = "https://invent.kde.org/plasma/plasma-workspace"
+license_hint = "NOASSERTION"
+summary = """
+base for Plasma Desktop, Mobile, and Bigscreen graphical environments
+
+"""
+
+[[source]]
+name = "plasma-workspace"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-workspace-{1}.tar.xz"
+
+[build_deps]
+needed = ["appstream", "baloo", "breeze", "dbus", "extra-cmake-modules", "fontconfig", "icu", "karchive", "kauth", "kcmutils", "kcolorscheme", "kcoreaddons", "kcrash", "kdbusaddons", "kdeclarative", "kded", "kdoctools", "kglobalaccel", "kguiaddons", "kholidays", "ki18n", "kiconthemes", "kidletime", "kio", "kirigami", "kirigami-addons", "kitemmodels", "knewstuff", "knighttime", "knotifications", "knotifyconfig", "kpackage", "kparts", "kpipewire", "kquickcharts", "krunner", "kscreenlocker", "kstatusnotifieritem", "ksvg", "ktexteditor", "ktextwidgets", "kunitconversion", "kuserfeedback", "kwallet", "kwayland", "kwin", "layer-shell-qt", "libcanberra", "libdrm", "libice", "libkexiv2", "libkscreen", "libksysguard", "libplasma", "libqalculate", "libsm", "libx11", "libxcb", "libxcrypt", "libxcursor", "libxfixes", "libxrender", "libxtst", "milou", "networkmanager-qt", "packagekit-qt", "pipewire", "plasma-activities", "plasma-activities-stats", "plasma5support", "polkit-qt-1", "prison", "qcoro", "qt6-5compat", "qt6-base", "qt6-declarative", "qt6-location", "qt6-positioning", "qt6-shadertools", "qt6-svg", "qt6-virtualkeyboard", "qt6-wayland", "systemd", "wayland", "xcb-util", "xcb-util-cursor", "xcb-util-image", "xcb-util-wm", "xft", "zlib"]
+host_only = ["appmenu-gtk-module", "cmake", "phonon", "plasma-wayland-protocols"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "sound-theme-freedesktop"
+version = "0.8"
+release = 1
+description = "freedesktop.org sound theme"
+homepage = "https://www.freedesktop.org/wiki/Specifications/sound-theme-spec/"
+license_hint = "NOASSERTION"
+summary = """
+freedesktop.org sound theme
+
+"""
+
+[[source]]
+name = "sound-theme-freedesktop"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0"]
+host_only = ["dpkg-build-api", "intltool"]

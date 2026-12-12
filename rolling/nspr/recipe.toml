@@ -1,0 +1,21 @@
+[recipe]
+name = "nspr"
+version = "4.41"
+release = 1
+description = "NetScape Portable Runtime Library"
+homepage = "http://www.mozilla.org/projects/nspr/"
+license_hint = "NOASSERTION"
+summary = """
+NetScape Portable Runtime Library
+
+"""
+
+[[source]]
+name = "nspr"
+url = "http://www.mozilla.org/projects/nspr/nspr-4.41.tar.xz"
+sha256 = "1a3ad510ec40a130e97635da62a0bf4c5405d3d04a3c832fc11ba45884dbf283"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "lvm2"
+version = "2.03.31"
+release = 1
+description = "Linux Logical Volume Manager"
+homepage = "https://sourceware.org/lvm2/"
+license_hint = "NOASSERTION"
+summary = """
+Linux Logical Volume Manager
+
+"""
+
+[[source]]
+name = "lvm2"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libedit", "libselinux", "systemd", "util-linux"]
+host_only = ["autoconf-archive", "automake", "corosync", "dlm", "libaio", "sanlock"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "power-profiles-daemon"
+version = "0.30"
+release = 1
+description = "D-Bus service for power profile handling"
+homepage = "https://gitlab.freedesktop.org/upower/power-profiles-daemon"
+license_hint = "NOASSERTION"
+summary = """
+D-Bus service for power profile handling
+
+"""
+
+[[source]]
+name = "power-profiles-daemon"
+url = "https://gitlab.freedesktop.org/upower/power-profiles-daemon/-/archive/0.30/power-profiles-daemon-0.30.tar.gz"
+sha256 = "90f2c95024861d9f4062abedd514084939224e7a49edd468f001af7260ec8e6c"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "libgudev", "libxml2", "policykit-1", "pygobject", "python3-defaults", "systemd", "upower"]
+host_only = ["argparse-manpage", "bash-completion", "dbus-python", "meson", "python-dbusmock", "python-shtab", "umockdev"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "intel-processor-trace"
+version = "2.2"
+release = 1
+description = "Intel Processor Trace Decoder Library"
+homepage = "https://github.com/intel/libipt"
+license_hint = "BSD-3-Clause"
+summary = """
+Intel Processor Trace Decoder Library
+
+"""
+
+[[source]]
+name = "intel-processor-trace"
+url = "https://github.com/intel/libipt/archive/refs/tags/v2.2.tar.gz"
+sha256 = "f09a18fefba81d4fc2530d90858789e0c596f1b634e5777e6ccaf492966e9845"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake"]

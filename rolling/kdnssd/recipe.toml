@@ -1,0 +1,26 @@
+[recipe]
+name = "kdnssd"
+version = "rolling"
+release = 1
+description = "Abstraction to system DNSSD features"
+homepage = "https://invent.kde.org/frameworks/kdnssd"
+license_hint = "NOASSERTION"
+summary = """
+Abstraction to system DNSSD features
+
+"""
+
+[[source]]
+name = "kdnssd"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kdnssd-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kdnssd-{2}.tar.xz"
+
+[build_deps]
+needed = ["avahi", "extra-cmake-modules", "qt6-base", "qt6-tools"]
+host_only = ["cmake", "doxygen"]

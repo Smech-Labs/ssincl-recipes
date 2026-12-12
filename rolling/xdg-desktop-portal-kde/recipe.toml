@@ -1,0 +1,25 @@
+[recipe]
+name = "xdg-desktop-portal-kde"
+version = "rolling"
+release = 1
+description = "backend implementation for xdg-desktop-portal using Qt"
+homepage = "https://invent.kde.org/plasma/xdg-desktop-portal-kde"
+license_hint = "NOASSERTION"
+summary = """
+backend implementation for xdg-desktop-portal using Qt
+
+"""
+
+[[source]]
+name = "xdg-desktop-portal-kde"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/xdg-desktop-portal-kde-{1}.tar.xz"
+
+[build_deps]
+needed = ["cups", "dbus", "extra-cmake-modules", "kcmutils", "kconfig", "kcoreaddons", "kcrash", "kdeclarative", "kglobalaccel", "kguiaddons", "ki18n", "kiconthemes", "kio", "kirigami", "kirigami-addons", "kitemmodels", "knotifications", "kpipewire", "kservice", "kstatusnotifieritem", "kwayland", "kwidgetsaddons", "kwindowsystem", "libxkbcommon", "plasma-workspace", "pygobject", "qt6-5compat", "qt6-base", "qt6-declarative", "qt6-wayland", "wayland", "xauth", "xorg-server"]
+host_only = ["cmake", "gettext", "plasma-wayland-protocols", "wayland-protocols"]

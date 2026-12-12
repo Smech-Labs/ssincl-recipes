@@ -1,0 +1,21 @@
+[recipe]
+name = "user-session-migration"
+version = "0.5.2"
+release = 1
+description = "Tool to migrate in-session user data"
+homepage = "https://launchpad.net/session-migration"
+license_hint = "NOASSERTION"
+summary = """
+Tool to migrate in-session user data
+
+"""
+
+[[source]]
+name = "user-session-migration"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "systemd"]
+host_only = ["cmake"]

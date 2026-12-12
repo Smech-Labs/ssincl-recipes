@@ -1,0 +1,21 @@
+[recipe]
+name = "libunistring"
+version = "1.4.2"
+release = 1
+description = "Unicode string library for C"
+homepage = "https://www.gnu.org/software/libunistring/"
+license_hint = "NOASSERTION"
+summary = """
+Unicode string library for C
+
+"""
+
+[[source]]
+name = "libunistring"
+url = "https://ftp.gnu.org/gnu/libunistring/libunistring-1.4.2.tar.xz"
+sha256 = "5b46e74377ed7409c5b75e7a96f95377b095623b689d8522620927964a41499c"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

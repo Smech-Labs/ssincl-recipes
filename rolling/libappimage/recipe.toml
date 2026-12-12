@@ -1,0 +1,21 @@
+[recipe]
+name = "libappimage"
+version = "1.0.4-5"
+release = 1
+description = "Development files for libappimage"
+homepage = "https://github.com/AppImageCommunity/libappimage"
+license_hint = "MIT"
+summary = """
+Development files for libappimage
+
+"""
+
+[[source]]
+name = "libappimage"
+url = "https://github.com/AppImageCommunity/libappimage/archive/refs/tags/v1.0.4-5.tar.gz"
+sha256 = "2c4e18860a790c5959da6eb064cbd07f165fe6a9b15989491a3a3f176d06af31"
+unpack_to = "."
+
+[build_deps]
+needed = ["cairo", "glib2.0", "libarchive", "librsvg", "squashfuse", "xdg-utils-cxx", "xz", "zlib"]
+host_only = ["boost-defaults", "cmake", "pkg-kde-tools"]

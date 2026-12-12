@@ -1,0 +1,21 @@
+[recipe]
+name = "tslib"
+version = "1.22"
+release = 1
+description = "touch screen library utilities"
+homepage = "http://tslib.org"
+license_hint = "NOASSERTION"
+summary = """
+touch screen library utilities
+
+"""
+
+[[source]]
+name = "tslib"
+url = "http://tslib.org/tslib-1.22.tar.xz"
+sha256 = "57f4c2e9a8db7912f7f96607d223c1869934d70aa984fef274d021abf9f8accd"
+unpack_to = "."
+
+[build_deps]
+needed = ["libtool"]
+host_only = ["autoconf", "automake"]

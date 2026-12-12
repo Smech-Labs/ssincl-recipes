@@ -1,0 +1,21 @@
+[recipe]
+name = "at-spi2-core"
+version = "2.62.2"
+release = 1
+description = "Assistive Technology Service Provider Interface (D-Bus core)"
+homepage = "https://wiki.gnome.org/Accessibility"
+license_hint = "LGPL-2.1-only"
+summary = """
+Assistive Technology Service Provider Interface (D-Bus core)
+
+"""
+
+[[source]]
+name = "at-spi2-core"
+url = "https://download.gnome.org/sources/at-spi2-core/2.62/at-spi2-core-2.62.2.tar.xz"
+sha256 = "7ce81820ddf873b8d930177e0790f730f60d22d8e0acee9ba8f75d8202598de3"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "glib2.0", "libx11", "libxml2", "libxres", "libxtst", "systemd", "xauth", "xorg-server"]
+host_only = ["gir1.2-dbus-1.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "meson"]

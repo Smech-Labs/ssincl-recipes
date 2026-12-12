@@ -1,0 +1,25 @@
+[recipe]
+name = "layer-shell-qt"
+version = "rolling"
+release = 1
+description = "use the Wayland wl-layer-shell protocol - plugin"
+homepage = "http://www.kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+use the Wayland wl-layer-shell protocol - plugin
+
+"""
+
+[[source]]
+name = "layer-shell-qt"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/layer-shell-qt-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "libxkbcommon", "qt6-base", "qt6-declarative", "qt6-wayland", "wayland"]
+host_only = ["cmake", "wayland-protocols"]

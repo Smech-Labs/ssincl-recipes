@@ -1,0 +1,21 @@
+[recipe]
+name = "libogg"
+version = "1.3.6"
+release = 1
+description = "Ogg bitstream library"
+homepage = "https://xiph.org/ogg/"
+license_hint = "NOASSERTION"
+summary = """
+Ogg bitstream library
+
+"""
+
+[[source]]
+name = "libogg"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake"]

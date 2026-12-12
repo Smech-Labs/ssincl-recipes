@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-vault"
+version = "rolling"
+release = 1
+description = "Plasma applet and services for creating encrypted vaults"
+homepage = "https://invent.kde.org/plasma/plasma-vault"
+license_hint = "NOASSERTION"
+summary = """
+Plasma applet and services for creating encrypted vaults
+
+"""
+
+[[source]]
+name = "plasma-vault"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-vault-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kconfigwidgets", "kcoreaddons", "kdbusaddons", "ki18n", "kio", "kitemmodels", "kservice", "kwidgetsaddons", "libksysguard", "libplasma", "networkmanager-qt", "plasma-activities", "qt6-base", "qt6-declarative"]
+host_only = ["cmake", "gettext"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "par2cmdline"
+version = "2.0.0"
+release = 1
+description = "PAR 2.0 compatible file verification and repair tool"
+homepage = "https://github.com/Parchive/par2cmdline/"
+license_hint = "GPL-2.0-only"
+summary = """
+PAR 2.0 compatible file verification and repair tool
+
+"""
+
+[[source]]
+name = "par2cmdline"
+url = "https://github.com/Parchive/par2cmdline/archive/refs/tags/v2.0.0.tar.gz"
+sha256 = "58c90d40a9af27e385a2b797a6d3ab4a6661a79eaa23c105b7d91d4e014c1c65"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake", "cxxopts"]

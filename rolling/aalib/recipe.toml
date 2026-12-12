@@ -1,0 +1,21 @@
+[recipe]
+name = "aalib"
+version = "1.4p5"
+release = 1
+description = "ASCII art library"
+homepage = "http://aa-project.sourceforge.net/aalib/"
+license_hint = "NOASSERTION"
+summary = """
+ASCII art library
+
+"""
+
+[[source]]
+name = "aalib"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["gpm", "libx11", "patch", "slang2", "texinfo"]
+host_only = ["libncurses5-dev"]

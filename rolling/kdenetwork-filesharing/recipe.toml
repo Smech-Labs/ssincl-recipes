@@ -1,0 +1,26 @@
+[recipe]
+name = "kdenetwork-filesharing"
+version = "rolling"
+release = 1
+description = "network filesharing configuration module"
+homepage = "https://invent.kde.org/network/kdenetwork-filesharing"
+license_hint = "NOASSERTION"
+summary = """
+network filesharing configuration module
+
+"""
+
+[[source]]
+name = "kdenetwork-filesharing"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kdenetwork-filesharing-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kdenetwork-filesharing-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kauth", "kcompletion", "kcoreaddons", "kdeclarative", "ki18n", "kio", "kwidgetsaddons", "packagekit-qt", "qcoro", "qt6-base", "qt6-declarative"]
+host_only = ["cmake", "gettext", "pkg-kde-tools"]

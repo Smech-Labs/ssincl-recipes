@@ -1,0 +1,21 @@
+[recipe]
+name = "tesseract"
+version = "5.5.4"
+release = 1
+description = "Tesseract OCR library"
+homepage = "https://github.com/tesseract-ocr/"
+license_hint = "NOASSERTION"
+summary = """
+Tesseract OCR library
+
+"""
+
+[[source]]
+name = "tesseract"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["cairo", "curl", "icu", "leptonlib", "libarchive", "libpng1.6", "libtool", "pango1.0", "zlib"]
+host_only = ["asciidoctor", "autoconf-archive", "automake", "ruby-asciidoctor-pdf", "tesseract-lang"]

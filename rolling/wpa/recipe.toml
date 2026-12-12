@@ -1,0 +1,21 @@
+[recipe]
+name = "wpa"
+version = "2.11"
+release = 1
+description = "graphical user interface for wpa_supplicant"
+homepage = "https://w1.fi/wpa_supplicant/"
+license_hint = "NOASSERTION"
+summary = """
+graphical user interface for wpa_supplicant
+
+"""
+
+[[source]]
+name = "wpa"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "libnl3", "openssl", "pcsc-lite", "qtbase-opensource-src", "readline"]
+host_only = ["docbook-to-man", "docbook-utils", "libncurses5-dev"]

@@ -1,0 +1,20 @@
+[recipe]
+name = "xauth"
+version = "1.1.2"
+release = 1
+description = "X authentication utility"
+license_hint = "NOASSERTION"
+summary = """
+X authentication utility
+
+"""
+
+[[source]]
+name = "xauth"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxext", "libxmu"]
+host_only = ["xutils-dev"]

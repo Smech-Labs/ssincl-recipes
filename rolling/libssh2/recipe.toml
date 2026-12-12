@@ -1,0 +1,21 @@
+[recipe]
+name = "libssh2"
+version = "1.11.1"
+release = 1
+description = "SSH2 client-side library"
+homepage = "https://libssh2.org/"
+license_hint = "NOASSERTION"
+summary = """
+SSH2 client-side library
+
+"""
+
+[[source]]
+name = "libssh2"
+url = "https://libssh2.org/download/libssh2-1.11.1.tar.xz"
+sha256 = "9954cb54c4f548198a7cbebad248bdc87dd64bd26185708a294b2b50771e3769"
+unpack_to = "."
+
+[build_deps]
+needed = ["openssl", "zlib"]
+host_only = []

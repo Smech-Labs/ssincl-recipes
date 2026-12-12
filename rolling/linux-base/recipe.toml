@@ -1,0 +1,20 @@
+[recipe]
+name = "linux-base"
+version = "4.17"
+release = 1
+description = "Linux image base package"
+license_hint = "NOASSERTION"
+summary = """
+Linux image base package
+
+"""
+
+[[source]]
+name = "linux-base"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["libtext-glob-perl", "po4a"]

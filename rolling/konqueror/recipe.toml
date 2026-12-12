@@ -1,0 +1,26 @@
+[recipe]
+name = "konqueror"
+version = "rolling"
+release = 1
+description = "advanced file manager, web browser and document viewer"
+homepage = "https://apps.kde.org/konqueror"
+license_hint = "NOASSERTION"
+summary = """
+advanced file manager, web browser and document viewer
+
+"""
+
+[[source]]
+name = "konqueror"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "konqueror-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/konqueror-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "karchive", "kbookmarks", "kcmutils", "kcodecs", "kcompletion", "kconfig", "kcoreaddons", "kcrash", "kdbusaddons", "kdesu", "kdoctools", "kguiaddons", "ki18n", "kiconthemes", "kio", "kjobwidgets", "knotifications", "kparts", "ktextwidgets", "kwallet", "kwindowsystem", "kxmlgui", "libx11", "plasma-activities", "qt6-base", "qt6-webengine", "sonnet", "zlib"]
+host_only = ["cmake", "gettext"]

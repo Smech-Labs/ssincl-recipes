@@ -1,0 +1,25 @@
+[recipe]
+name = "markdownpart"
+version = "rolling"
+release = 1
+description = "markdownpart, part of KDE Gear 26.12.0."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+markdownpart is released as part of Gear 26.12.0. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "markdownpart"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "markdownpart-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/markdownpart-{2}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

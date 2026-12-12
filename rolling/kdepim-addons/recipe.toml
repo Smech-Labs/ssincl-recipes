@@ -1,0 +1,25 @@
+[recipe]
+name = "kdepim-addons"
+version = "rolling"
+release = 1
+description = "kdepim-addons, part of KDE Gear 26.12.0."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+kdepim-addons is released as part of Gear 26.12.0. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "kdepim-addons"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kdepim-addons-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kdepim-addons-{2}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

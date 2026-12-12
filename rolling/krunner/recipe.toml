@@ -1,0 +1,26 @@
+[recipe]
+name = "krunner"
+version = "rolling"
+release = 1
+description = "Used to write plugins loaded at runtime called \"Runners\""
+homepage = "https://invent.kde.org/frameworks/krunner"
+license_hint = "NOASSERTION"
+summary = """
+Used to write plugins loaded at runtime called "Runners"
+
+"""
+
+[[source]]
+name = "krunner"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "krunner-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/krunner-{2}.tar.xz"
+
+[build_deps]
+needed = ["dbus", "extra-cmake-modules", "kconfig", "kcoreaddons", "ki18n", "kitemmodels", "kwindowsystem", "libxkbcommon", "qt6-base", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen"]

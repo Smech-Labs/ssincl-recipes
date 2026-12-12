@@ -1,0 +1,25 @@
+[recipe]
+name = "kscreen"
+version = "rolling"
+release = 1
+description = "KDE monitor hotplug and screen handling"
+homepage = "https://invent.kde.org/plasma/kscreen"
+license_hint = "NOASSERTION"
+summary = """
+KDE monitor hotplug and screen handling
+
+"""
+
+[[source]]
+name = "kscreen"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kscreen-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcmutils", "kconfig", "kcrash", "kdbusaddons", "ki18n", "kitemmodels", "ksvg", "kxmlgui", "layer-shell-qt", "libkscreen", "libplasma", "libx11", "libxcb", "libxi", "libxkbcommon", "plasma5support", "qt6-base", "qt6-declarative", "qt6-sensors", "xcb-util"]
+host_only = ["cmake", "gettext", "wayland-protocols"]

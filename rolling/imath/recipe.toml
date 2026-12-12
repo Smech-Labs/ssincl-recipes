@@ -1,0 +1,21 @@
+[recipe]
+name = "imath"
+version = "3.2.3"
+release = 1
+description = "Utility libraries from ASF used by OpenEXR - development"
+homepage = "https://www.openexr.com"
+license_hint = "NOASSERTION"
+summary = """
+Utility libraries from ASF used by OpenEXR - development
+
+"""
+
+[[source]]
+name = "imath"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["boost-defaults", "cmake", "doxygen", "numpy"]

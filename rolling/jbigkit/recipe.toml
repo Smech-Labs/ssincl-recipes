@@ -1,0 +1,21 @@
+[recipe]
+name = "jbigkit"
+version = "2.1"
+release = 1
+description = "JBIGkit libraries"
+homepage = "http://www.cl.cam.ac.uk/~mgk25/jbigkit/"
+license_hint = "GPL-2.0-only"
+summary = """
+JBIGkit libraries
+
+"""
+
+[[source]]
+name = "jbigkit"
+url = "http://www.cl.cam.ac.uk/~mgk25/jbigkit/download/jbigkit-2.1.tar.gz"
+sha256 = "de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

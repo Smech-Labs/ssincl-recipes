@@ -1,0 +1,21 @@
+[recipe]
+name = "game-music-emu"
+version = "0.6.5"
+release = 1
+description = "Playback library for video game music files - shared library"
+homepage = "https://github.com/libgme/game-music-emu"
+license_hint = "NOASSERTION"
+summary = """
+Playback library for video game music files - shared library
+
+"""
+
+[[source]]
+name = "game-music-emu"
+url = "https://github.com/libgme/game-music-emu/archive/refs/tags/0.6.5.tar.gz"
+sha256 = "8531678502451c2cf04248cda45c8b4645e19fcfb63e6a7ec2549641c47bb392"
+unpack_to = "."
+
+[build_deps]
+needed = ["zlib"]
+host_only = ["cmake"]

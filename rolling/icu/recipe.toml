@@ -1,0 +1,21 @@
+[recipe]
+name = "icu"
+version = "78.3"
+release = 1
+description = "API documentation for ICU classes and functions"
+homepage = "https://icu.unicode.org/"
+license_hint = "NOASSERTION"
+summary = """
+API documentation for ICU classes and functions
+
+"""
+
+[[source]]
+name = "icu"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["autoconf-archive"]

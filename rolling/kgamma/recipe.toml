@@ -1,0 +1,21 @@
+[recipe]
+name = "kgamma"
+version = "6.7.4"
+release = 1
+description = "monitor calibration panel for KDE"
+homepage = "https://invent.kde.org/plasma/kgamma"
+license_hint = "CC0-1.0 AND GPL-2.0-or-later"
+summary = """
+monitor calibration panel for KDE
+
+"""
+
+[[source]]
+name = "kgamma"
+url = "https://download.kde.org/stable/plasma/6.7.4/kgamma-6.7.4.tar.xz"
+sha256 = "b08d2eba7148677980d3b607b240ffc70b5ed0ae1449457290be5e5b11b3d886"
+unpack_to = "."
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcmutils", "kconfig", "kconfigwidgets", "kdoctools", "ki18n", "libx11", "libxkbcommon", "libxxf86vm", "qt6-base"]
+host_only = ["cmake", "gettext"]

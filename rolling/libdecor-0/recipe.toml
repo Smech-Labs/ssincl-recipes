@@ -1,0 +1,21 @@
+[recipe]
+name = "libdecor-0"
+version = "0.2.5"
+release = 1
+description = "client-side window decoration library"
+homepage = "https://gitlab.freedesktop.org/libdecor/libdecor"
+license_hint = "MIT"
+summary = """
+client-side window decoration library
+
+"""
+
+[[source]]
+name = "libdecor-0"
+url = "https://gitlab.freedesktop.org/libdecor/libdecor/-/archive/0.2.5/libdecor-0.2.5.tar.gz"
+sha256 = "39c109a9a7eae943ba34d18a282c447d5729f9c486c8bc05ea305e4acd341522"
+unpack_to = "."
+
+[build_deps]
+needed = ["cairo", "dbus", "gtk+3.0", "libglvnd", "libxkbcommon", "pango1.0", "wayland"]
+host_only = ["meson", "wayland-protocols"]

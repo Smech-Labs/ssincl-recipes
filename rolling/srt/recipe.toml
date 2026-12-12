@@ -1,0 +1,21 @@
+[recipe]
+name = "srt"
+version = "1.5.7"
+release = 1
+description = "Secure Reliable Transport UDP streaming library (CLI tools)"
+homepage = "https://github.com/Haivision/srt"
+license_hint = "MPL-2.0"
+summary = """
+Secure Reliable Transport UDP streaming library (CLI tools)
+
+"""
+
+[[source]]
+name = "srt"
+url = "https://github.com/Haivision/srt/archive/refs/tags/v1.5.7.tar.gz"
+sha256 = "017cd1e437ef2073a4dd10ddf7b55e86bc3d6ebac0393d13bd22f6a57055d32b"
+unpack_to = "."
+
+[build_deps]
+needed = ["gnutls28", "openssl"]
+host_only = ["cmake", "googletest", "help2man"]

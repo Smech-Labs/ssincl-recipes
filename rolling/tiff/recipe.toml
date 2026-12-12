@@ -1,0 +1,21 @@
+[recipe]
+name = "tiff"
+version = "4.7.2"
+release = 1
+description = "Tag Image File Format (TIFF) library"
+homepage = "https://libtiff.gitlab.io/libtiff/"
+license_hint = "NOASSERTION"
+summary = """
+Tag Image File Format (TIFF) library
+
+"""
+
+[[source]]
+name = "tiff"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["freeglut", "jbigkit", "lerc", "libdeflate", "libglu", "libjpeg-turbo", "libwebp", "libxi", "xz", "zlib", "zstd"]
+host_only = ["sphinx"]

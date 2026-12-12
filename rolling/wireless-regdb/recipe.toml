@@ -1,0 +1,21 @@
+[recipe]
+name = "wireless-regdb"
+version = "2026.09.03"
+release = 1
+description = "wireless regulatory database for Linux"
+homepage = "https://wireless.wiki.kernel.org/en/developers/regulatory/wireless-regdb"
+license_hint = "NOASSERTION"
+summary = """
+wireless regulatory database for Linux
+
+"""
+
+[[source]]
+name = "wireless-regdb"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["openssl", "python3-defaults"]
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "python-pyxattr"
+version = "0.9.0"
+release = 1
+description = "module for manipulating filesystem extended attributes (Python3)"
+homepage = "https://pyxattr.k1024.org/"
+license_hint = "LGPL-2.1-only"
+summary = """
+module for manipulating filesystem extended attributes (Python3)
+
+"""
+
+[[source]]
+name = "python-pyxattr"
+url = "https://files.pythonhosted.org/packages/f0/ba/7f38b1b699d7d9642b03a947dd7360de8b37ed39540391eed51aa0adb5cb/pyxattr-0.9.0.tar.gz"
+sha256 = "9e459f91268bc97daa6ccd49f3f96cfd1189e52d072cca66cb685c6bdf3d7516"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["setuptools"]

@@ -1,0 +1,26 @@
+[recipe]
+name = "kconfigwidgets"
+version = "rolling"
+release = 1
+description = "Extra widgets for easier configuration support"
+homepage = "https://invent.kde.org/frameworks/kconfigwidgets"
+license_hint = "NOASSERTION"
+summary = """
+Extra widgets for easier configuration support
+
+"""
+
+[[source]]
+name = "kconfigwidgets"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kconfigwidgets-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kconfigwidgets-{2}.tar.xz"
+
+[build_deps]
+needed = ["dbus", "extra-cmake-modules", "kcodecs", "kcolorscheme", "kconfig", "kcoreaddons", "kguiaddons", "ki18n", "kwidgetsaddons", "libxkbcommon", "qt6-base", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen", "gettext"]

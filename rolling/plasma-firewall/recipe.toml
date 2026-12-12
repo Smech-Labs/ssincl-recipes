@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-firewall"
+version = "rolling"
+release = 1
+description = "Plasma configuration module for firewalls"
+homepage = "https://invent.kde.org/plasma/plasma-firewall"
+license_hint = "NOASSERTION"
+summary = """
+Plasma configuration module for firewalls
+
+"""
+
+[[source]]
+name = "plasma-firewall"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-firewall-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kauth", "kcmutils", "kconfig", "kcoreaddons", "ki18n", "libxkbcommon", "python3-defaults", "qt6-base", "qt6-declarative", "xauth", "xorg-server"]
+host_only = ["cmake", "gettext"]

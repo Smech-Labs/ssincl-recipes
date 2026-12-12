@@ -1,0 +1,21 @@
+[recipe]
+name = "media-player-info"
+version = "26"
+release = 1
+description = "Media player identification files"
+homepage = "https://gitlab.freedesktop.org/media-player-info/media-player-info"
+license_hint = "BSD-3-Clause"
+summary = """
+Media player identification files
+
+"""
+
+[[source]]
+name = "media-player-info"
+url = "https://gitlab.freedesktop.org/media-player-info/media-player-info/-/archive/26/media-player-info-26.tar.gz"
+sha256 = "1565832cb81a3c882fd92539e2903aac7053c63c86d67f96471ed1527fc22b3d"
+unpack_to = "."
+
+[build_deps]
+needed = ["appstream", "python3-defaults", "systemd"]
+host_only = []

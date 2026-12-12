@@ -1,0 +1,20 @@
+[recipe]
+name = "xserver-xorg-video-amdgpu"
+version = "25.0.0"
+release = 1
+description = "X.Org X server -- AMDGPU display driver"
+license_hint = "NOASSERTION"
+summary = """
+X.Org X server -- AMDGPU display driver
+
+"""
+
+[[source]]
+name = "xserver-xorg-video-amdgpu"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libdrm", "libglvnd", "mesa", "systemd", "xorg-server"]
+host_only = ["meson", "xorgproto", "xutils-dev"]

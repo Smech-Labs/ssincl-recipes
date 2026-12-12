@@ -1,0 +1,21 @@
+[recipe]
+name = "gtk4"
+version = "4.24.1"
+release = 1
+description = "GTK graphical user interface library"
+homepage = "https://www.gtk.org/"
+license_hint = "LGPL-2-only"
+summary = """
+GTK graphical user interface library
+
+"""
+
+[[source]]
+name = "gtk4"
+url = "https://download.gnome.org/sources/gtk/4.24/gtk-4.24.1.tar.xz"
+sha256 = "e98abe720e16129c8c0f50761dee0a2e9ae2478055e31018f6cf977fcf6513e9"
+unpack_to = "."
+
+[build_deps]
+needed = ["adwaita-icon-theme", "at-spi2-core", "cairo", "colord", "cups", "dbus", "fontconfig", "fonts-noto", "fribidi", "gdk-pixbuf", "glib2.0", "glibc", "gsettings-desktop-schemas", "gstreamer1.0", "harfbuzz", "iso-codes", "json-glib", "libcloudproviders", "libepoxy", "libjpeg-turbo", "libpng1.6", "librsvg", "libx11", "libxcomposite", "libxcursor", "libxdamage", "libxext", "libxfixes", "libxi", "libxinerama", "libxkbcommon", "libxkbfile", "libxml2", "libxrandr", "mesa", "pango1.0", "policykit-1", "pygobject", "tiff", "vulkan-loader", "wayland", "xauth", "xorg-server"]
+host_only = ["fonts-cantarell", "gir1.2-cairo-1.0-dev", "gir1.2-gdkpixbuf-2.0-dev", "gir1.2-gio-2.0-dev", "gir1.2-graphene-1.0-dev", "gir1.2-pango-1.0-dev", "gir1.2-pangocairo-1.0-dev", "gir1.2-xlib-2.0-dev", "gobject-introspection", "graphene", "gst-plugins-bad1.0", "meson", "python-docutils", "sassc", "shaderc", "sysprof", "wayland-protocols", "weston"]

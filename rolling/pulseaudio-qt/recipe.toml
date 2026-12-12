@@ -1,0 +1,21 @@
+[recipe]
+name = "pulseaudio-qt"
+version = "1.9.0"
+release = 1
+description = "Pulseaudio bindings library for Qt 6"
+homepage = "https://invent.kde.org/libraries/pulseaudio-qt"
+license_hint = "CC0-1.0 AND LGPL-2.1-only AND LGPL-3.0-only"
+summary = """
+Pulseaudio bindings library for Qt 6
+
+"""
+
+[[source]]
+name = "pulseaudio-qt"
+url = "https://download.kde.org/stable/pulseaudio-qt/pulseaudio-qt-1.9.0.tar.xz"
+sha256 = "c2aace3ac1a9c8c9b9c57ba0ffc99a3d310737cc004db0491802e03536e27c69"
+unpack_to = "."
+
+[build_deps]
+needed = ["extra-cmake-modules", "pulseaudio", "qt6-base", "qt6-declarative", "qt6-tools"]
+host_only = ["cmake", "doxygen"]

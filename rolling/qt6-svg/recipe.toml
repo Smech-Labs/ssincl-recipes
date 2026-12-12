@@ -1,0 +1,27 @@
+[recipe]
+name = "qt6-svg"
+version = "rolling"
+release = 1
+description = "Qt 6 SVG library"
+homepage = "https://www.qt.io/developers/"
+license_hint = "NOASSERTION"
+summary = """
+Qt 6 SVG library
+
+"""
+
+[[source]]
+name = "qt6-svg"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.qt.io/official_releases/qt/", suffix = "/", starts_with = "6." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/", suffix = "/", starts_with = "{1}." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/", prefix = "qtsvg-everywhere-src-", suffix = ".tar.xz" },
+]
+url = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/qtsvg-everywhere-src-{3}.tar.xz"
+
+[build_deps]
+needed = ["libglvnd", "qt6-base", "vulkan-loader", "zlib"]
+host_only = ["cmake", "ninja-build", "pkg-kde-tools"]

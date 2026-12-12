@@ -1,0 +1,21 @@
+[recipe]
+name = "source-highlight"
+version = "3.1.9"
+release = 1
+description = "convert source code to syntax highlighted document"
+homepage = "http://www.gnu.org/software/src-highlite/"
+license_hint = "NOASSERTION"
+summary = """
+convert source code to syntax highlighted document
+
+"""
+
+[[source]]
+name = "source-highlight"
+url = "https://ftp.gnu.org/gnu/src-highlite/source-highlight-3.1.9.tar.gz"
+sha256 = "3a7fd28378cb5416f8de2c9e77196ec915145d44e30ff4e0ee8beb3fe6211c91"
+unpack_to = "."
+
+[build_deps]
+needed = ["texinfo"]
+host_only = ["automake", "boost-defaults", "exuberant-ctags", "gawk", "help2man"]

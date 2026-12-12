@@ -1,0 +1,21 @@
+[recipe]
+name = "xcb-util-keysyms"
+version = "0.4.1"
+release = 1
+description = "utility libraries for X C Binding -- keysyms"
+homepage = "https://xcb.freedesktop.org"
+license_hint = "MIT"
+summary = """
+utility libraries for X C Binding -- keysyms
+
+"""
+
+[[source]]
+name = "xcb-util-keysyms"
+url = "https://www.x.org/releases/individual/lib/xcb-util-keysyms-0.4.1.tar.xz"
+sha256 = "7c260a5294412aed429df1da2f8afd3bd07b7cba3fec772fba15a613a6d5c638"
+unpack_to = "."
+
+[build_deps]
+needed = ["libxcb"]
+host_only = ["xorgproto", "xutils-dev"]

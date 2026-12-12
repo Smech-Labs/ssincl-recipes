@@ -1,0 +1,21 @@
+[recipe]
+name = "poppler-data"
+version = "0.4.12"
+release = 1
+description = "encoding data for the poppler PDF rendering library"
+homepage = "https://poppler.freedesktop.org/"
+license_hint = "GPL-2 and/or HPND-sell-variant and/or MIT"
+summary = """
+encoding data for the poppler PDF rendering library
+
+"""
+
+[[source]]
+name = "poppler-data"
+url = "https://poppler.freedesktop.org/poppler-data-0.4.12.tar.gz"
+sha256 = "c835b640a40ce357e1b83666aabd95edffa24ddddd49b8daff63adb851cdab74"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

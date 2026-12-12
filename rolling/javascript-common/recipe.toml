@@ -1,0 +1,20 @@
+[recipe]
+name = "javascript-common"
+version = "12+nmu1"
+release = 1
+description = "Base support for JavaScript library packages"
+license_hint = "NOASSERTION"
+summary = """
+Base support for JavaScript library packages
+
+"""
+
+[[source]]
+name = "javascript-common"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

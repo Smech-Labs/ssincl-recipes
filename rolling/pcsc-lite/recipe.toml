@@ -1,0 +1,21 @@
+[recipe]
+name = "pcsc-lite"
+version = "2.5.5"
+release = 1
+description = "Middleware to access a smart card using PC/SC (daemon side)"
+homepage = "https://pcsclite.apdu.fr/"
+license_hint = "NOASSERTION"
+summary = """
+Middleware to access a smart card using PC/SC (daemon side)
+
+"""
+
+[[source]]
+name = "pcsc-lite"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libusb-1.0", "policykit-1", "systemd"]
+host_only = ["flex", "meson"]

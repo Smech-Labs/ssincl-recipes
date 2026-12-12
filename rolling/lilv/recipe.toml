@@ -1,0 +1,21 @@
+[recipe]
+name = "lilv"
+version = "0.28.0"
+release = 1
+description = "library for simple use of LV2 plugins (runtime files)"
+homepage = "https://drobilla.net/software/lilv.html"
+license_hint = "NOASSERTION"
+summary = """
+library for simple use of LV2 plugins (runtime files)
+
+"""
+
+[[source]]
+name = "lilv"
+url = "https://drobilla.net/software/lilv.html/lilv-0.28.0.tar.xz"
+sha256 = "c9868c851d56db3d46d5bf40d07bf6a608a119603b8a50eefea6896da5fb12df"
+unpack_to = "."
+
+[build_deps]
+needed = ["libsndfile", "python3-defaults", "serd", "sord", "sratom", "zix"]
+host_only = ["lv2", "meson", "ninja-build"]

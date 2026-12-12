@@ -1,0 +1,21 @@
+[recipe]
+name = "jbig2dec"
+version = "0.20"
+release = 1
+description = "JBIG2 decoder library - tools"
+homepage = "https://jbig2dec.com/"
+license_hint = "NOASSERTION"
+summary = """
+JBIG2 decoder library - tools
+
+"""
+
+[[source]]
+name = "jbig2dec"
+url = "https://jbig2dec.com/jbig2dec-0.20.tar.xz"
+sha256 = "348b324053fb9bbc6b924db838988d0623c71a8e7ae5d0eaa6b57c18925ad7d5"
+unpack_to = "."
+
+[build_deps]
+needed = ["libpng1.6", "python3-defaults"]
+host_only = ["d-shlibs"]

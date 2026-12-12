@@ -1,0 +1,21 @@
+[recipe]
+name = "man-db"
+version = "2.13.3"
+release = 1
+description = "tools for reading manual pages"
+homepage = "https://man-db.gitlab.io/man-db/"
+license_hint = "NOASSERTION"
+summary = """
+tools for reading manual pages
+
+"""
+
+[[source]]
+name = "man-db"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["gdbm", "groff", "libpipeline", "libseccomp", "systemd", "util-linux", "zlib"]
+host_only = ["flex", "gettext", "gnulib", "po4a"]

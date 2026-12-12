@@ -1,0 +1,21 @@
+[recipe]
+name = "xmlsec1"
+version = "1.3.12"
+release = 1
+description = "XML security command line processor"
+homepage = "https://www.aleksey.com/xmlsec/"
+license_hint = "NOASSERTION"
+summary = """
+XML security command line processor
+
+"""
+
+[[source]]
+name = "xmlsec1"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["gnutls28", "libxml2", "libxslt", "nss", "openssl"]
+host_only = ["help2man"]

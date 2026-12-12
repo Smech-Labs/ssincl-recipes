@@ -1,0 +1,21 @@
+[recipe]
+name = "brotli"
+version = "1.2.1"
+release = 1
+description = "lossless compression algorithm and format (command line utility)"
+homepage = "https://github.com/google/brotli"
+license_hint = "MIT"
+summary = """
+lossless compression algorithm and format (command line utility)
+
+"""
+
+[[source]]
+name = "brotli"
+url = "https://github.com/google/brotli/archive/refs/tags/v1.2.1.tar.gz"
+sha256 = "98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["cmake", "setuptools"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "volume-key"
+version = "0.3.12"
+release = 1
+description = "Utility for manipulating storage encryption keys and passphrases"
+homepage = "https://pagure.io/volume_key"
+license_hint = "NOASSERTION"
+summary = """
+Utility for manipulating storage encryption keys and passphrases
+
+"""
+
+[[source]]
+name = "volume-key"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["cryptsetup", "glib2.0", "nss", "python3-defaults", "util-linux"]
+host_only = ["libgpgme11-dev", "setuptools", "swig"]

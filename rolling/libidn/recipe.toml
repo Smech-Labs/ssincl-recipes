@@ -1,0 +1,21 @@
+[recipe]
+name = "libidn"
+version = "1.44"
+release = 1
+description = "Command line interface to GNU Libidn"
+homepage = "https://www.gnu.org/software/libidn/"
+license_hint = "GPL-2.0-only"
+summary = """
+Command line interface to GNU Libidn
+
+"""
+
+[[source]]
+name = "libidn"
+url = "https://ftp.gnu.org/gnu/libidn/libidn-1.44.tar.gz"
+sha256 = "499608bab3a65650a0ea52888c13a8deebe3f71408e319acd9ec52e02eb13959"
+unpack_to = "."
+
+[build_deps]
+needed = ["git", "texinfo"]
+host_only = ["gengetopt", "gnulib", "gperf", "graphviz", "help2man"]

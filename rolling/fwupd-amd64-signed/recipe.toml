@@ -1,0 +1,21 @@
+[recipe]
+name = "fwupd-amd64-signed"
+version = "1.9+3"
+release = 1
+description = "Tools to manage UEFI firmware updates (signed)"
+homepage = "https://github.com/fwupd/fwupd-efi"
+license_hint = "NOASSERTION"
+summary = """
+Tools to manage UEFI firmware updates (signed)
+
+"""
+
+[[source]]
+name = "fwupd-amd64-signed"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["fwupd-efi", "sbsigntool"]

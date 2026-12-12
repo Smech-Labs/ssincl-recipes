@@ -1,0 +1,21 @@
+[recipe]
+name = "libqrtr-glib"
+version = "1.4.0"
+release = 1
+description = "Support library to use the QRTR protocol"
+homepage = "https://gitlab.freedesktop.org/mobile-broadband/libqrtr-glib/"
+license_hint = "LGPL-2.1-or-later"
+summary = """
+Support library to use the QRTR protocol
+
+"""
+
+[[source]]
+name = "libqrtr-glib"
+url = "https://gitlab.freedesktop.org/mobile-broadband/libqrtr-glib/-/archive/1.4.0/libqrtr-glib-1.4.0.tar.gz"
+sha256 = "9e5f988c6005af347f6d0ac95c872e473c9c10c3ec3714ee0b73d896db7d5766"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "python3-defaults"]
+host_only = ["gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "meson"]

@@ -1,0 +1,25 @@
+[recipe]
+name = "kwayland"
+version = "rolling"
+release = 1
+description = "development files for kwayland"
+homepage = "https://invent.kde.org/frameworks/kwayland"
+license_hint = "NOASSERTION"
+summary = """
+development files for kwayland
+
+"""
+
+[[source]]
+name = "kwayland"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kwayland-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "libglvnd", "qt6-base", "qt6-tools", "qt6-wayland", "wayland"]
+host_only = ["cmake", "doxygen", "plasma-wayland-protocols", "wayland-protocols"]

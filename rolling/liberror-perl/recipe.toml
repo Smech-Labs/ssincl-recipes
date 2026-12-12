@@ -1,0 +1,21 @@
+[recipe]
+name = "liberror-perl"
+version = "0.17031"
+release = 1
+description = "Perl module for error/exception handling in an OO-ish way"
+homepage = "https://metacpan.org/release/Error"
+license_hint = "NOASSERTION"
+summary = """
+Perl module for error/exception handling in an OO-ish way
+
+"""
+
+[[source]]
+name = "liberror-perl"
+url = "https://metacpan.org/release/Error/liberror-perl-0.17031.tar.xz"
+sha256 = "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["libmodule-build-perl"]

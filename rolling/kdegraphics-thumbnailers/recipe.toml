@@ -1,0 +1,26 @@
+[recipe]
+name = "kdegraphics-thumbnailers"
+version = "rolling"
+release = 1
+description = "graphics file format thumbnailers for KDE SC"
+homepage = "https://invent.kde.org/graphics/kdegraphics-thumbnailers"
+license_hint = "NOASSERTION"
+summary = """
+graphics file format thumbnailers for KDE SC
+
+"""
+
+[[source]]
+name = "kdegraphics-thumbnailers"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kdegraphics-thumbnailers-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kdegraphics-thumbnailers-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "karchive", "kdegraphics-mobipocket", "kio", "libkdcraw", "libkexiv2", "qt6-base"]
+host_only = ["cmake"]

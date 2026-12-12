@@ -1,0 +1,21 @@
+[recipe]
+name = "libpcap"
+version = "1.11.1"
+release = 1
+description = "development library for libpcap (transitional package)"
+homepage = "https://www.tcpdump.org/"
+license_hint = "NOASSERTION"
+summary = """
+development library for libpcap (transitional package)
+
+"""
+
+[[source]]
+name = "libpcap"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["bluez", "dbus", "netbase"]
+host_only = ["bison", "flex", "linux"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "libfreeaptx"
+version = "0.2.2"
+release = 1
+description = "Free implementation of aptX"
+homepage = "https://github.com/iamthehorker/libfreeaptx"
+license_hint = "LGPL-2.1-only"
+summary = """
+Free implementation of aptX
+
+"""
+
+[[source]]
+name = "libfreeaptx"
+url = "https://github.com/iamthehorker/libfreeaptx/archive/refs/tags/0.2.2.tar.gz"
+sha256 = "5ab5ebddf3f2eb7ce47a505b87460b00fc1ede99c70010796d3575ab31ea80bf"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

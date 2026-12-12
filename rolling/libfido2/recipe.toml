@@ -1,0 +1,21 @@
+[recipe]
+name = "libfido2"
+version = "1.17.0"
+release = 1
+description = "library for generating and verifying FIDO 2.0 objects"
+homepage = "https://developers.yubico.com/libfido2/"
+license_hint = "BSD-2-Clause"
+summary = """
+library for generating and verifying FIDO 2.0 objects
+
+"""
+
+[[source]]
+name = "libfido2"
+url = "https://developers.yubico.com/libfido2/releases/libfido2-1.17.0.tar.gz"
+sha256 = "c1012c8871d71b65872fd5ff1a9d6b0838a55683a03e85ba97479ce57129c736"
+unpack_to = "."
+
+[build_deps]
+needed = ["libcbor", "openssl", "systemd", "zlib"]
+host_only = ["cmake", "mdocml"]

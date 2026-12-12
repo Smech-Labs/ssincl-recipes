@@ -1,0 +1,21 @@
+[recipe]
+name = "openldap"
+version = "2.6.14"
+release = 1
+description = "OpenLDAP server (slapd)"
+homepage = "https://www.openldap.org/"
+license_hint = "NOASSERTION"
+summary = """
+OpenLDAP server (slapd)
+
+"""
+
+[[source]]
+name = "openldap"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["cyrus-sasl2", "groff", "krb5", "libtool", "openssl", "perl", "tcp-wrappers"]
+host_only = ["argon2", "cracklib2", "heimdal", "unixodbc"]

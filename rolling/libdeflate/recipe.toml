@@ -1,0 +1,21 @@
+[recipe]
+name = "libdeflate"
+version = "1.25"
+release = 1
+description = "fast, whole-buffer DEFLATE-based compression and decompression"
+homepage = "https://github.com/ebiggers/libdeflate"
+license_hint = "MIT"
+summary = """
+fast, whole-buffer DEFLATE-based compression and decompression
+
+"""
+
+[[source]]
+name = "libdeflate"
+url = "https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.25.tar.gz"
+sha256 = "d11473c1ad4c57d874695e8026865e38b47116bbcb872bfc622ec8f37a86017d"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults", "zlib"]
+host_only = ["cmake", "dpkg-build-api", "help2man", "vim"]

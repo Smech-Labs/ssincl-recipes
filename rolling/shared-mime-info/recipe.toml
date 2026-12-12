@@ -1,0 +1,21 @@
+[recipe]
+name = "shared-mime-info"
+version = "2.4"
+release = 1
+description = "FreeDesktop.org shared MIME database and spec"
+homepage = "https://freedesktop.org/wiki/Software/shared-mime-info"
+license_hint = "NOASSERTION"
+summary = """
+FreeDesktop.org shared MIME database and spec
+
+"""
+
+[[source]]
+name = "shared-mime-info"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["docbook-xml", "glib2.0", "libxml2"]
+host_only = ["docbook-utils", "gettext", "itstool", "meson"]

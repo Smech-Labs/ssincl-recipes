@@ -1,0 +1,26 @@
+[recipe]
+name = "kitemmodels"
+version = "rolling"
+release = 1
+description = "additional item/view models for Qt Itemview"
+homepage = "https://invent.kde.org/frameworks/kitemmodels"
+license_hint = "NOASSERTION"
+summary = """
+additional item/view models for Qt Itemview
+
+"""
+
+[[source]]
+name = "kitemmodels"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kitemmodels-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kitemmodels-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "libxkbcommon", "qt6-base", "qt6-declarative", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen"]

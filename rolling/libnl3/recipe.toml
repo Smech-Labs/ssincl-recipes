@@ -1,0 +1,21 @@
+[recipe]
+name = "libnl3"
+version = "3.12.0"
+release = 1
+description = "library for dealing with netlink sockets"
+homepage = "https://github.com/thom311/libnl"
+license_hint = "NOASSERTION"
+summary = """
+library for dealing with netlink sockets
+
+"""
+
+[[source]]
+name = "libnl3"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["bison", "flex", "linux"]

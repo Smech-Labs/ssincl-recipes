@@ -1,0 +1,21 @@
+[recipe]
+name = "usbutils"
+version = "019"
+release = 1
+description = "Linux USB utilities"
+homepage = "https://github.com/gregkh/usbutils"
+license_hint = "CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.1-or-later AND MIT"
+summary = """
+Linux USB utilities
+
+"""
+
+[[source]]
+name = "usbutils"
+url = "https://github.com/gregkh/usbutils/archive/refs/tags/v019.tar.gz"
+sha256 = "f0df341a2125a4bdf2f88c77c3828af9f24c2d58e30928c45b23f41e1315df7a"
+unpack_to = "."
+
+[build_deps]
+needed = ["libusb-1.0", "systemd"]
+host_only = ["meson"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "expat"
+version = "2.11.0"
+release = 1
+description = "XML parsing C library - example application"
+homepage = "https://libexpat.github.io/"
+license_hint = "NOASSERTION"
+summary = """
+XML parsing C library - example application
+
+"""
+
+[[source]]
+name = "expat"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libbsd"]
+host_only = ["docbook-to-man", "docbook2x"]

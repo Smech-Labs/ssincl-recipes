@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-activities-stats"
+version = "rolling"
+release = 1
+description = "usage data collected by the activities system"
+homepage = "https://invent.kde.org/plasma/plasma-activities-stats"
+license_hint = "NOASSERTION"
+summary = """
+usage data collected by the activities system
+
+"""
+
+[[source]]
+name = "plasma-activities-stats"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-activities-stats-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kconfig", "kcoreaddons", "libxkbcommon", "plasma-activities", "qt6-base", "qt6-declarative", "qt6-tools"]
+host_only = ["boost-defaults", "cmake", "doxygen"]

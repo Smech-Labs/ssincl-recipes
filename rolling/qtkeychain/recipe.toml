@@ -1,0 +1,21 @@
+[recipe]
+name = "qtkeychain"
+version = "0.18.0"
+release = 1
+description = "Qt API to store passwords (Qt 5 version)"
+homepage = "https://github.com/frankosterfeld/qtkeychain"
+license_hint = "BSD-3-Clause"
+summary = """
+Qt API to store passwords (Qt 5 version)
+
+"""
+
+[[source]]
+name = "qtkeychain"
+url = "https://github.com/frankosterfeld/qtkeychain/archive/refs/tags/0.18.0.tar.gz"
+sha256 = "837af59f2b950760a73eff81ccae817f7d3051183b447438dc610bb984a41691"
+unpack_to = "."
+
+[build_deps]
+needed = ["libsecret", "qt6-base", "qt6-tools", "qtbase-opensource-src"]
+host_only = ["cmake", "pkg-kde-tools", "qttools-opensource-src"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "ntfs-3g"
+version = "2026.11.30"
+release = 1
+description = "read/write NTFS driver for FUSE"
+homepage = "https://github.com/tuxera/ntfs-3g/wiki"
+license_hint = "GPL-2.0-only"
+summary = """
+read/write NTFS driver for FUSE
+
+"""
+
+[[source]]
+name = "ntfs-3g"
+url = "https://github.com/tuxera/ntfs-3g/archive/refs/tags/2026.11.30.tar.gz"
+sha256 = "3a86ffaac5a10aa7f432de43b30be25777c233ec3108d1b2787ca004f7a467d3"
+unpack_to = "."
+
+[build_deps]
+needed = ["gnutls28", "libgcrypt20", "libgpg-error"]
+host_only = ["chrpath"]

@@ -1,0 +1,25 @@
+[recipe]
+name = "skanpage"
+version = "rolling"
+release = 1
+description = "skanpage, part of KDE Gear 26.12.0."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+skanpage is released as part of Gear 26.12.0. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "skanpage"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "skanpage-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/skanpage-{2}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

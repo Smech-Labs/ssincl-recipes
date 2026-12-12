@@ -1,0 +1,25 @@
+[recipe]
+name = "libkscreen"
+version = "rolling"
+release = 1
+description = "library for screen management - shared library"
+homepage = "https://invent.kde.org/plasma/libkscreen"
+license_hint = "NOASSERTION"
+summary = """
+library for screen management - shared library
+
+"""
+
+[[source]]
+name = "libkscreen"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/libkscreen-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "libx11", "libxcb", "libxkbcommon", "libxrandr", "qt6-base", "qt6-tools", "qt6-wayland"]
+host_only = ["cmake", "doxygen", "plasma-wayland-protocols"]

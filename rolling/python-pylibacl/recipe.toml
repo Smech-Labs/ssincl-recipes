@@ -1,0 +1,21 @@
+[recipe]
+name = "python-pylibacl"
+version = "0.8.0"
+release = 1
+description = "module for manipulating POSIX.1e ACLs (Python3 version)"
+homepage = "https://pylibacl.k1024.org/"
+license_hint = "LGPL-2.1-only"
+summary = """
+module for manipulating POSIX.1e ACLs (Python3 version)
+
+"""
+
+[[source]]
+name = "python-pylibacl"
+url = "https://files.pythonhosted.org/packages/df/bd/62d663dd8afe84d360ba79de60ba91caa341686ba47deeeecc37cc9c856e/pylibacl-0.8.0.tar.gz"
+sha256 = "cdac1131b1a23b5f8c06525c9173967ae83113239b1a3c86404df52ae74cb02d"
+unpack_to = "."
+
+[build_deps]
+needed = ["acl", "python3-defaults"]
+host_only = ["setuptools"]

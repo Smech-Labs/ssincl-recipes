@@ -1,0 +1,21 @@
+[recipe]
+name = "accountsservice"
+version = "26.27.3"
+release = 1
+description = "query and manipulate user account information"
+homepage = "https://www.freedesktop.org/wiki/Software/AccountsService/"
+license_hint = "NOASSERTION"
+summary = """
+query and manipulate user account information
+
+"""
+
+[[source]]
+name = "accountsservice"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["adduser", "dbus", "glib2.0", "glibc", "json-c", "libxcrypt", "policykit-1", "pygobject", "systemd"]
+host_only = ["dbus-python", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "intltool", "meson", "python-dbusmock", "vala", "xmlto"]

@@ -1,0 +1,26 @@
+[recipe]
+name = "syntax-highlighting"
+version = "rolling"
+release = 1
+description = "Syntax highlighting Engine"
+homepage = "https://invent.kde.org/frameworks/syntax-highlighting"
+license_hint = "NOASSERTION"
+summary = """
+Syntax highlighting Engine
+
+"""
+
+[[source]]
+name = "syntax-highlighting"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "syntax-highlighting-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/syntax-highlighting-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "libxkbcommon", "perl", "qt6-base", "qt6-declarative", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["cmake", "doxygen", "xerces-c"]

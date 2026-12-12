@@ -1,0 +1,21 @@
+[recipe]
+name = "python-urllib3"
+version = "2.8.0"
+release = 1
+description = "HTTP library with thread-safe connection pooling for Python3"
+homepage = "https://urllib3.readthedocs.org"
+license_hint = "MIT"
+summary = """
+HTTP library with thread-safe connection pooling for Python3
+
+"""
+
+[[source]]
+name = "python-urllib3"
+url = "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
+sha256 = "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+unpack_to = "."
+
+[build_deps]
+needed = ["brotli", "python-cryptography", "python3-defaults"]
+host_only = ["hatch-vcs", "hatchling", "httpx", "pyopenssl", "pytest", "python-coverage", "python-h2", "python-idna", "python-pytest-timeout", "python-quart-trio", "python-socksipy", "python-trio", "python-trustme", "quart"]

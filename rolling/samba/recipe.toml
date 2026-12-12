@@ -1,0 +1,21 @@
+[recipe]
+name = "samba"
+version = "4.25.3"
+release = 1
+description = "SMB/CIFS file, print, and login server for Unix"
+homepage = "https://www.samba.org"
+license_hint = "NOASSERTION"
+summary = """
+SMB/CIFS file, print, and login server for Unix
+
+"""
+
+[[source]]
+name = "samba"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["acl", "avahi", "cups", "dbus", "docbook-xml", "docbook-xsl", "gnutls28", "icu", "jansson", "keyutils", "krb5", "libarchive", "libbsd", "libcap2", "libpcap", "libtasn1-6", "libtirpc", "liburing", "libxcrypt", "libxslt", "lmdb", "ngtcp2", "openldap", "pam", "perl", "popt", "python3-defaults", "readline", "systemd", "util-linux", "zlib"]
+host_only = ["bison", "ceph", "dnspython", "flex", "gcc-mingw-w64", "glusterfs", "libgpgme11-dev", "libparse-yapp-perl", "python-etcd", "python-markdown", "rpcsvc-proto", "setuptools", "xfsprogs"]

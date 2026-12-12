@@ -1,0 +1,25 @@
+[recipe]
+name = "ksmtp"
+version = "rolling"
+release = 1
+description = "ksmtp, part of KDE Gear 26.12.0."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+ksmtp is released as part of Gear 26.12.0. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "ksmtp"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "ksmtp-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/ksmtp-{2}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "norm"
+version = "1.5.9"
+release = 1
+description = "NACK-Oriented Reliable Multicast (NORM) library (development files)"
+homepage = "https://www.nrl.navy.mil/itd/ncs/products/norm"
+license_hint = "NOASSERTION"
+summary = """
+NACK-Oriented Reliable Multicast (NORM) library (development files)
+
+"""
+
+[[source]]
+name = "norm"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libpcap", "libxml2"]
+host_only = ["cmake"]

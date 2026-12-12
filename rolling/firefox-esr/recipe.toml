@@ -1,0 +1,20 @@
+[recipe]
+name = "firefox-esr"
+version = "153.9.0esr"
+release = 1
+description = "Mozilla Firefox web browser - Extended Support Release (ESR)"
+license_hint = "NOASSERTION"
+summary = """
+Mozilla Firefox web browser - Extended Support Release (ESR)
+
+"""
+
+[[source]]
+name = "firefox-esr"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["alsa-lib", "dbus", "glib2.0", "glibc", "gtk+3.0", "iso-codes", "libdrm", "libevent", "libffi", "libjpeg-turbo", "libvpx", "libx11", "libxt", "nspr", "nss", "pulseaudio", "python3-defaults", "readline", "xauth", "xfonts-base", "xorg-server", "zlib"]
+host_only = ["fonts-dejima-mincho", "fonts-freefont", "llvm-defaults", "nasm", "nodejs", "rust-cbindgen", "rustc", "startup-notification", "ttf-bitstream-vera", "unzip", "zip"]

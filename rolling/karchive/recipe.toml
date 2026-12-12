@@ -1,0 +1,26 @@
+[recipe]
+name = "karchive"
+version = "rolling"
+release = 1
+description = "Qt 6 addon providing access to numerous types of archives"
+homepage = "https://invent.kde.org/frameworks/karchive"
+license_hint = "NOASSERTION"
+summary = """
+Qt 6 addon providing access to numerous types of archives
+
+"""
+
+[[source]]
+name = "karchive"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "karchive-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/karchive-{2}.tar.xz"
+
+[build_deps]
+needed = ["bzip2", "extra-cmake-modules", "openssl", "qt6-base", "qt6-tools", "xz", "zlib", "zstd"]
+host_only = ["cmake", "doxygen"]

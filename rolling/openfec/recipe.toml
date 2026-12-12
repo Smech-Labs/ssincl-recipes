@@ -1,0 +1,21 @@
+[recipe]
+name = "openfec"
+version = "1.4.2.12"
+release = 1
+description = "Application-Level Forward Erasure Correction codes (shared library)"
+homepage = "https://github.com/roc-streaming/openfec"
+license_hint = "CECILL-C"
+summary = """
+Application-Level Forward Erasure Correction codes (shared library)
+
+"""
+
+[[source]]
+name = "openfec"
+url = "https://github.com/roc-streaming/openfec/archive/refs/tags/v1.4.2.12.tar.gz"
+sha256 = "3397f58c8fff945ece8ea19e7859040c98a5c6497e5d791397794094e15e5873"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake"]

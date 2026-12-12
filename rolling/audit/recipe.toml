@@ -1,0 +1,21 @@
+[recipe]
+name = "audit"
+version = "4.2.1"
+release = 1
+description = "User space tools for security auditing"
+homepage = "https://people.redhat.com/sgrubb/audit/"
+license_hint = "NOASSERTION"
+summary = """
+User space tools for security auditing
+
+"""
+
+[[source]]
+name = "audit"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["krb5", "libcap-ng", "openldap", "openssl", "python3-defaults", "tcp-wrappers"]
+host_only = ["linux", "swig"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "libmysofa"
+version = "1.3.5"
+release = 1
+description = "library to read HRTFs stored in the AES69-2015 SOFA format"
+homepage = "https://github.com/hoene/libmysofa"
+license_hint = "BSD-3-Clause"
+summary = """
+library to read HRTFs stored in the AES69-2015 SOFA format
+
+"""
+
+[[source]]
+name = "libmysofa"
+url = "https://github.com/hoene/libmysofa/archive/refs/tags/v1.3.5.tar.gz"
+sha256 = "f29508c335c83d8703f943ffc9ca783ac39aca84e851357f13a55af0f8143137"
+unpack_to = "."
+
+[build_deps]
+needed = ["zlib"]
+host_only = ["cmake", "cunit", "nodejs"]

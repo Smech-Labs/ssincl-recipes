@@ -1,0 +1,20 @@
+[recipe]
+name = "libxrandr"
+version = "1.5.4"
+release = 1
+description = "X11 RandR extension library"
+license_hint = "NOASSERTION"
+summary = """
+X11 RandR extension library
+
+"""
+
+[[source]]
+name = "libxrandr"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxext", "libxrender"]
+host_only = ["xorgproto", "xutils-dev"]

@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-thunderbolt"
+version = "rolling"
+release = 1
+description = "Plasma addons for managing Thunderbolt devices"
+homepage = "https://invent.kde.org/plasma/plasma-thunderbolt"
+license_hint = "NOASSERTION"
+summary = """
+Plasma addons for managing Thunderbolt devices
+
+"""
+
+[[source]]
+name = "plasma-thunderbolt"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-thunderbolt-{1}.tar.xz"
+
+[build_deps]
+needed = ["bolt", "dbus", "extra-cmake-modules", "kcmutils", "kcoreaddons", "kdbusaddons", "ki18n", "knotifications", "libxkbcommon", "qt6-base", "qt6-declarative", "xauth", "xorg-server"]
+host_only = ["cmake", "gettext"]

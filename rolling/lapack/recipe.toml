@@ -1,0 +1,21 @@
+[recipe]
+name = "lapack"
+version = "3.12.1"
+release = 1
+description = "Basic Linear Algebra Reference implementations, shared library"
+homepage = "https://www.netlib.org/lapack/"
+license_hint = "NOASSERTION"
+summary = """
+Basic Linear Algebra Reference implementations, shared library
+
+"""
+
+[[source]]
+name = "lapack"
+url = "https://www.netlib.org/lapack/lapack-3.12.1.tar.gz"
+sha256 = "37b00c90947488521f475b5a187fff4da4a5cfe61b525efcacf7a97f39a45ec6"
+unpack_to = "."
+
+[build_deps]
+needed = ["gcc-defaults", "python3-defaults"]
+host_only = []

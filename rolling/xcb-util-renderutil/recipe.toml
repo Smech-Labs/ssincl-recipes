@@ -1,0 +1,21 @@
+[recipe]
+name = "xcb-util-renderutil"
+version = "0.3.10"
+release = 1
+description = "utility libraries for X C Binding -- render-util"
+homepage = "https://xcb.freedesktop.org"
+license_hint = "HPND-sell-variant and/or MIT"
+summary = """
+utility libraries for X C Binding -- render-util
+
+"""
+
+[[source]]
+name = "xcb-util-renderutil"
+url = "https://www.x.org/releases/individual/lib/xcb-util-renderutil-0.3.10.tar.xz"
+sha256 = "3e15d4f0e22d8ddbfbb9f5d77db43eacd7a304029bf25a6166cc63caa96d04ba"
+unpack_to = "."
+
+[build_deps]
+needed = ["libxcb"]
+host_only = ["xutils-dev"]

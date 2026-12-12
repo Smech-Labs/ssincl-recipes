@@ -1,0 +1,21 @@
+[recipe]
+name = "libnftnl"
+version = "1.3.2"
+release = 1
+description = "Netfilter nftables userspace API library"
+homepage = "https://git.netfilter.org/libnftnl"
+license_hint = "NOASSERTION"
+summary = """
+Netfilter nftables userspace API library
+
+"""
+
+[[source]]
+name = "libnftnl"
+url = "https://git.netfilter.org/libnftnl/libnftnl-1.3.2.tar.xz"
+sha256 = "3ea3e43ce3cee3e5c1a36ad8fd30d893a46b8be3f9bdc98a9e6ffa6445c2d6c8"
+unpack_to = "."
+
+[build_deps]
+needed = ["libmnl", "libtool"]
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "libcbor"
+version = "0.10.2"
+release = 1
+description = "library for parsing and generating CBOR (RFC 7049) (development headers)"
+homepage = "https://github.com/PJK/libcbor"
+license_hint = "MIT"
+summary = """
+library for parsing and generating CBOR (RFC 7049) (development headers)
+
+"""
+
+[[source]]
+name = "libcbor"
+url = "https://github.com/PJK/libcbor/archive/refs/tags/v0.10.2.tar.gz"
+sha256 = "e75f712215d7b7e5c89ef322a09b701f7159f028b8b48978865725f00f79875b"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake", "cmocka"]

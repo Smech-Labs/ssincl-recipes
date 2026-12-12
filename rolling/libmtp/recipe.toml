@@ -1,0 +1,21 @@
+[recipe]
+name = "libmtp"
+version = "1.1.23"
+release = 1
+description = "Media Transfer Protocol (MTP) library tools"
+homepage = "https://libmtp.sourceforge.net/"
+license_hint = "NOASSERTION"
+summary = """
+Media Transfer Protocol (MTP) library tools
+
+"""
+
+[[source]]
+name = "libmtp"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["docbook-xsl", "libgcrypt20", "libusb-1.0", "libxslt", "systemd"]
+host_only = ["autoconf", "automake", "chrpath", "doxygen"]

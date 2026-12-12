@@ -1,0 +1,21 @@
+[recipe]
+name = "libnfnetlink"
+version = "1.0.2"
+release = 1
+description = "Netfilter netlink library"
+homepage = "https://git.netfilter.org/libnfnetlink"
+license_hint = "NOASSERTION"
+summary = """
+Netfilter netlink library
+
+"""
+
+[[source]]
+name = "libnfnetlink"
+url = "https://git.netfilter.org/libnfnetlink/libnfnetlink-1.0.2.tar.xz"
+sha256 = "7e4edba0fcf966163f9f9bdb4f92100dab24c426d5258cd5a38bea8f65e95b6a"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

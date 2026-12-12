@@ -1,0 +1,21 @@
+[recipe]
+name = "libonig"
+version = "6.9.10"
+release = 1
+description = "regular expressions library"
+homepage = "https://github.com/kkos/oniguruma"
+license_hint = "BSD-2-Clause"
+summary = """
+regular expressions library
+
+"""
+
+[[source]]
+name = "libonig"
+url = "https://github.com/kkos/oniguruma/archive/refs/tags/v6.9.10.tar.gz"
+sha256 = "ad92309d0d13eebc27f6592e875f3efbfa3dda2bf6da5952e00f0a2120c921a8"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

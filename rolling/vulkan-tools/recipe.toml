@@ -1,0 +1,21 @@
+[recipe]
+name = "vulkan-tools"
+version = "1.4.341.0"
+release = 1
+description = "Miscellaneous Vulkan utilities"
+homepage = "https://github.com/KhronosGroup/Vulkan-Tools"
+license_hint = "NOASSERTION"
+summary = """
+Miscellaneous Vulkan utilities
+
+"""
+
+[[source]]
+name = "vulkan-tools"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxcb", "libxrandr", "python3-defaults", "vulkan-loader", "wayland"]
+host_only = ["cmake", "glslang", "vulkan-volk", "wayland-protocols"]

@@ -1,0 +1,26 @@
+[recipe]
+name = "kwindowsystem"
+version = "rolling"
+release = 1
+description = "Convenience access to certain properties and features of the window manager"
+homepage = "https://invent.kde.org/frameworks/kwindowsystem"
+license_hint = "NOASSERTION"
+summary = """
+Convenience access to certain properties and features of the window manager
+
+"""
+
+[[source]]
+name = "kwindowsystem"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kwindowsystem-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kwindowsystem-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "libx11", "libxcb", "libxfixes", "libxkbcommon", "libxrender", "qt6-base", "qt6-declarative", "qt6-tools", "qt6-wayland", "xcb-util-keysyms", "xcb-util-wm"]
+host_only = ["cmake", "doxygen", "plasma-wayland-protocols", "wayland-protocols"]

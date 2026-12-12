@@ -1,0 +1,21 @@
+[recipe]
+name = "libavif"
+version = "1.4.2"
+release = 1
+description = "Library for handling .avif files"
+homepage = "https://github.com/AOMediaCodec/libavif"
+license_hint = "BSD-2-Clause"
+summary = """
+Library for handling .avif files
+
+"""
+
+[[source]]
+name = "libavif"
+url = "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.4.2.tar.gz"
+sha256 = "2b645287340ba5a631d268b551dc2d72bd73ac33335962dd36dcdb6d8366921d"
+unpack_to = "."
+
+[build_deps]
+needed = ["aom", "cjson", "dav1d", "gdk-pixbuf", "libgav1", "libjpeg-turbo", "libpng1.6", "libwebp", "libyuv", "rust-rav1e", "svt-av1", "zlib"]
+host_only = ["cmake", "googletest", "pandoc"]

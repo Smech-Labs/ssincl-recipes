@@ -1,0 +1,26 @@
+[recipe]
+name = "kuserfeedback"
+version = "rolling"
+release = 1
+description = "development files for KUserFeedback"
+homepage = "https://invent.kde.org/frameworks/kuserfeedback"
+license_hint = "NOASSERTION"
+summary = """
+development files for KUserFeedback
+
+"""
+
+[[source]]
+name = "kuserfeedback"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kuserfeedback-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kuserfeedback-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "libxkbcommon", "qt6-base", "qt6-charts", "qt6-declarative", "qt6-svg", "qt6-tools", "xauth", "xorg-server"]
+host_only = ["bison", "cmake", "flex"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "v4l-utils"
+version = "1.32.0"
+release = 1
+description = "Collection of command line video4linux utilities"
+homepage = "https://linuxtv.org/wiki/index.php/V4l-utils"
+license_hint = "NOASSERTION"
+summary = """
+Collection of command line video4linux utilities
+
+"""
+
+[[source]]
+name = "v4l-utils"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["alsa-lib", "elfutils", "json-c", "libbpf", "libjpeg-turbo", "libtool", "libx11", "qt6-5compat", "qt6-base", "systemd"]
+host_only = ["doxygen", "gcc-bpf", "gettext", "graphviz", "libqt6opengl6-dev", "meson", "ninja-build"]

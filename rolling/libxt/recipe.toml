@@ -1,0 +1,20 @@
+[recipe]
+name = "libxt"
+version = "1.2.1"
+release = 1
+description = "X11 toolkit intrinsics library (development headers)"
+license_hint = "NOASSERTION"
+summary = """
+X11 toolkit intrinsics library (development headers)
+
+"""
+
+[[source]]
+name = "libxt"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "libice", "libsm", "libx11"]
+host_only = ["xmlto", "xorg-sgml-doctools", "xorgproto", "xutils-dev"]

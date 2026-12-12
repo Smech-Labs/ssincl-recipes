@@ -1,0 +1,21 @@
+[recipe]
+name = "abseil"
+version = "20260817.0"
+release = 1
+description = "extensions to the C++ standard library (development files)"
+homepage = "https://abseil.io/"
+license_hint = "NOASSERTION"
+summary = """
+extensions to the C++ standard library (development files)
+
+"""
+
+[[source]]
+name = "abseil"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["tzdata"]
+host_only = ["cmake", "googletest", "lsb-release-minimal"]

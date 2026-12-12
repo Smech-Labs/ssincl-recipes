@@ -1,0 +1,21 @@
+[recipe]
+name = "rust-sequoia-sqv"
+version = "1.5.0"
+release = 1
+description = "OpenPGP signature verification program from Sequoia"
+homepage = "https://sequoia-pgp.org/"
+license_hint = "NOASSERTION"
+summary = """
+OpenPGP signature verification program from Sequoia
+
+"""
+
+[[source]]
+name = "rust-sequoia-sqv"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["bash-completion", "librust-anyhow-1+default-dev", "librust-chrono-0.4+default-dev", "librust-clap-4+default-dev", "librust-clap-4+derive-dev", "librust-clap-4+string-dev", "librust-clap-4+wrap-help-dev", "librust-clap-complete-4+default-dev", "librust-sequoia-man-0.3+default-dev", "librust-sequoia-openpgp-2+compression-dev", "librust-sequoia-openpgp-2+crypto-nettle-dev", "librust-sequoia-policy-config-0.8+default-dev", "rustc"]

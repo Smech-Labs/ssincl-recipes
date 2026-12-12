@@ -1,0 +1,25 @@
+[recipe]
+name = "plasma-integration"
+version = "rolling"
+release = 1
+description = "Qt Platform Theme integration plugins for KDE Plasma 6"
+homepage = "https://invent.kde.org/plasma/plasma-integration"
+license_hint = "NOASSERTION"
+summary = """
+Qt Platform Theme integration plugins for KDE Plasma 6
+
+"""
+
+[[source]]
+name = "plasma-integration"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-integration-{1}.tar.xz"
+
+[build_deps]
+needed = ["breeze", "extra-cmake-modules", "kcolorscheme", "kconfig", "kconfigwidgets", "kguiaddons", "ki18n", "kiconthemes", "kio", "knotifications", "kstatusnotifieritem", "kwindowsystem", "kxmlgui", "libxcursor", "qt6-base", "qt6-declarative", "qt6-wayland", "qtbase-opensource-src", "wayland"]
+host_only = ["cmake", "gettext", "kwayland-kf5", "plasma-wayland-protocols", "qtquickcontrols2-opensource-src", "qtwayland-opensource-src", "qtx11extras-opensource-src"]

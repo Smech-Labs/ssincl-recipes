@@ -1,0 +1,21 @@
+[recipe]
+name = "kdsoap"
+version = "2.3.0"
+release = 1
+description = "Qt-based client-side and server-side SOAP component - binaries"
+homepage = "https://www.kdab.com/development-resources/qt-tools/kd-soap/"
+license_hint = "NOASSERTION"
+summary = """
+Qt-based client-side and server-side SOAP component - binaries
+
+"""
+
+[[source]]
+name = "kdsoap"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libxkbcommon", "qt6-base"]
+host_only = ["cmake"]

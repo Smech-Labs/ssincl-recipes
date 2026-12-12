@@ -1,0 +1,21 @@
+[recipe]
+name = "libtext-charwidth-perl"
+version = "0.04"
+release = 1
+description = "get display widths of characters on the terminal"
+homepage = "https://metacpan.org/release/Text-CharWidth"
+license_hint = "NOASSERTION"
+summary = """
+get display widths of characters on the terminal
+
+"""
+
+[[source]]
+name = "libtext-charwidth-perl"
+url = "https://metacpan.org/release/Text-CharWidth/libtext-charwidth-perl-0.04.tar.xz"
+sha256 = "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea"
+unpack_to = "."
+
+[build_deps]
+needed = ["perl"]
+host_only = ["perl-xs-dev"]

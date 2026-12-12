@@ -1,0 +1,21 @@
+[recipe]
+name = "zeromq3"
+version = "4.3.5"
+release = 1
+description = "lightweight messaging kernel (shared library)"
+homepage = "https://www.zeromq.org/"
+license_hint = "NOASSERTION"
+summary = """
+lightweight messaging kernel (shared library)
+
+"""
+
+[[source]]
+name = "zeromq3"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["krb5", "libbsd", "libpgm", "libsodium", "norm"]
+host_only = ["asciidoc", "xmlto"]

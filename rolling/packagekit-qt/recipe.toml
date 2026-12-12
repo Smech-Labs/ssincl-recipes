@@ -1,0 +1,21 @@
+[recipe]
+name = "packagekit-qt"
+version = "1.1.4"
+release = 1
+description = "Library for accessing PackageKit using Qt6"
+homepage = "https://www.freedesktop.org/software/PackageKit/"
+license_hint = "NOASSERTION"
+summary = """
+Library for accessing PackageKit using Qt6
+
+"""
+
+[[source]]
+name = "packagekit-qt"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["packagekit", "qt6-base"]
+host_only = ["cmake", "pkg-kde-tools"]

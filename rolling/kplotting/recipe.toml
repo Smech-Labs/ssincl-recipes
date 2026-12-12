@@ -1,0 +1,25 @@
+[recipe]
+name = "kplotting"
+version = "rolling"
+release = 1
+description = "kplotting, part of KDE Frameworks 6.33."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+kplotting is released as part of Frameworks 6.33. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "kplotting"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kplotting-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kplotting-{2}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

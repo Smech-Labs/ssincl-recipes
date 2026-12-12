@@ -1,0 +1,20 @@
+[recipe]
+name = "plasma-version"
+version = "6.7.1"
+release = 1
+description = "base package use to coordinate Plasma transitions"
+license_hint = "NOASSERTION"
+summary = """
+base package use to coordinate Plasma transitions
+
+"""
+
+[[source]]
+name = "plasma-version"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "snappy"
+version = "1.3.1"
+release = 1
+description = "fast compression/decompression library"
+homepage = "https://google.github.io/snappy/"
+license_hint = "NOASSERTION"
+summary = """
+fast compression/decompression library
+
+"""
+
+[[source]]
+name = "snappy"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["benchmark", "cmake", "googletest"]

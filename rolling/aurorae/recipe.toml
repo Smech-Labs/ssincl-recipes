@@ -1,0 +1,25 @@
+[recipe]
+name = "aurorae"
+version = "rolling"
+release = 1
+description = "KWin Aurorae decoration style engine"
+homepage = "https://invent.kde.org/plasma/aurorae"
+license_hint = "NOASSERTION"
+summary = """
+KWin Aurorae decoration style engine
+
+"""
+
+[[source]]
+name = "aurorae"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/aurorae-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcmutils", "kcolorscheme", "kconfig", "kcoreaddons", "kdecoration", "ki18n", "knewstuff", "kpackage", "ksvg", "kwindowsystem", "qt6-base", "qt6-declarative", "qt6-tools"]
+host_only = ["cmake"]

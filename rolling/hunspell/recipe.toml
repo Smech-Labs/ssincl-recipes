@@ -1,0 +1,21 @@
+[recipe]
+name = "hunspell"
+version = "1.7.6"
+release = 1
+description = "spell checker and morphological analyzer (program)"
+homepage = "https://hunspell.github.io/"
+license_hint = "NOASSERTION"
+summary = """
+spell checker and morphological analyzer (program)
+
+"""
+
+[[source]]
+name = "hunspell"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["ncurses", "readline"]
+host_only = ["gettext"]

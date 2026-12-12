@@ -1,0 +1,21 @@
+[recipe]
+name = "libglvnd"
+version = "1.7.0"
+release = 1
+description = "Vendor neutral GL dispatch library -- legacy GL support"
+homepage = "https://gitlab.freedesktop.org/glvnd/libglvnd"
+license_hint = "NOASSERTION"
+summary = """
+Vendor neutral GL dispatch library -- legacy GL support
+
+"""
+
+[[source]]
+name = "libglvnd"
+url = "https://gitlab.freedesktop.org/glvnd/libglvnd/-/archive/v1.7.0/libglvnd-v1.7.0.tar.gz"
+sha256 = "2b6e15b06aafb4c0b6e2348124808cbd9b291c647299eaaba2e3202f51ff2f3d"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxext", "xauth", "xorg-server"]
+host_only = ["meson", "setuptools", "xorgproto"]

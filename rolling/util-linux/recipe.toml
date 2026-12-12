@@ -1,0 +1,21 @@
+[recipe]
+name = "util-linux"
+version = "2.42.4"
+release = 1
+description = "miscellaneous system utilities"
+homepage = "https://github.com/util-linux/util-linux"
+license_hint = "GPL-2.0-only"
+summary = """
+miscellaneous system utilities
+
+"""
+
+[[source]]
+name = "util-linux"
+url = "https://github.com/util-linux/util-linux/archive/refs/tags/v2.42.4.tar.gz"
+sha256 = "e1d38037dab761a2d39114d88a6744ffd5a4576efa29fe41e1dfbd8453891fe7"
+unpack_to = "."
+
+[build_deps]
+needed = ["audit", "cryptsetup", "libcap-ng", "libselinux", "libtool", "libxcrypt", "ncurses", "netbase", "pam", "readline", "socat", "sqlite3", "systemd", "zlib"]
+host_only = ["asciidoctor", "bc", "bison", "flex", "gettext", "po4a"]

@@ -1,0 +1,26 @@
+[recipe]
+name = "kdoctools"
+version = "rolling"
+release = 1
+description = "Tools to generate documentation in various formats from DocBook"
+homepage = "https://invent.kde.org/frameworks/kdoctools"
+license_hint = "NOASSERTION"
+summary = """
+Tools to generate documentation in various formats from DocBook
+
+"""
+
+[[source]]
+name = "kdoctools"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kdoctools-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kdoctools-{2}.tar.xz"
+
+[build_deps]
+needed = ["docbook-xml", "docbook-xsl", "extra-cmake-modules", "karchive", "ki18n", "libxml2", "libxslt", "qt6-base", "qt6-tools"]
+host_only = ["cmake", "doxygen", "liburi-perl"]

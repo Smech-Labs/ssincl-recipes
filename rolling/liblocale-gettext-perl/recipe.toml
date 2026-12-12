@@ -1,0 +1,21 @@
+[recipe]
+name = "liblocale-gettext-perl"
+version = "1.07"
+release = 1
+description = "module using libc functions for internationalization in Perl"
+homepage = "https://metacpan.org/release/Locale-gettext"
+license_hint = "NOASSERTION"
+summary = """
+module using libc functions for internationalization in Perl
+
+"""
+
+[[source]]
+name = "liblocale-gettext-perl"
+url = "https://metacpan.org/release/Locale-gettext/liblocale-gettext-perl-1.07.tar.xz"
+sha256 = "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea"
+unpack_to = "."
+
+[build_deps]
+needed = ["glibc", "perl"]
+host_only = ["perl-xs-dev"]

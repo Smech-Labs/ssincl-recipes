@@ -1,0 +1,27 @@
+[recipe]
+name = "qt6-base"
+version = "rolling"
+release = 1
+description = "Qt 6 qmake Makefile generator tool"
+homepage = "https://www.qt.io/developers/"
+license_hint = "NOASSERTION"
+summary = """
+Qt 6 qmake Makefile generator tool
+
+"""
+
+[[source]]
+name = "qt6-base"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.qt.io/official_releases/qt/", suffix = "/", starts_with = "6." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/", suffix = "/", starts_with = "{1}." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/", prefix = "qtbase-everywhere-src-", suffix = ".tar.xz" },
+]
+url = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/qtbase-everywhere-src-{3}.tar.xz"
+
+[build_deps]
+needed = ["at-spi2-core", "cups", "dbus", "double-conversion", "fontconfig", "freetype", "glib2.0", "gtk+3.0", "harfbuzz", "icu", "krb5", "libb2", "libdrm", "libglu", "libglvnd", "libinput", "libjpeg-turbo", "libpng1.6", "libproxy", "liburing", "libx11", "libxcb", "libxext", "libxfixes", "libxi", "libxkbcommon", "libxrender", "md4c", "mesa", "mtdev", "openssl", "pcre2", "python3-defaults", "sqlite3", "systemd", "tslib", "vulkan-loader", "wayland", "xcb-util", "xcb-util-cursor", "xcb-util-image", "xcb-util-keysyms", "xcb-util-renderutil", "xcb-util-wm", "zlib", "zstd"]
+host_only = ["cmake", "firebird4.0", "jemalloc", "lksctp-tools", "mariadb", "ninja-build", "pkg-kde-tools", "postgresql-19", "unixodbc", "ust"]

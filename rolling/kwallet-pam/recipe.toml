@@ -1,0 +1,25 @@
+[recipe]
+name = "kwallet-pam"
+version = "rolling"
+release = 1
+description = "KWallet integration with PAM"
+homepage = "https://invent.kde.org/plasma/kwallet-pam"
+license_hint = "NOASSERTION"
+summary = """
+KWallet integration with PAM
+
+"""
+
+[[source]]
+name = "kwallet-pam"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kwallet-pam-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kwallet", "libgcrypt20", "libxkbcommon", "pam"]
+host_only = ["cmake"]

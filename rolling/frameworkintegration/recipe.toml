@@ -1,0 +1,26 @@
+[recipe]
+name = "frameworkintegration"
+version = "rolling"
+release = 1
+description = "integration of Qt application with KDE workspaces - KF6Style shared library"
+homepage = "https://invent.kde.org/frameworks/frameworkintegration"
+license_hint = "NOASSERTION"
+summary = """
+integration of Qt application with KDE workspaces - KF6Style shared library
+
+"""
+
+[[source]]
+name = "frameworkintegration"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "frameworkintegration-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/frameworkintegration-{2}.tar.xz"
+
+[build_deps]
+needed = ["appstream", "extra-cmake-modules", "kcolorscheme", "kconfig", "ki18n", "kiconthemes", "knewstuff", "knotifications", "kpackage", "kwidgetsaddons", "libxkbcommon", "packagekit-qt", "qt6-base", "xauth", "xorg-server"]
+host_only = ["cmake"]

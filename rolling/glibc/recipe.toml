@@ -1,0 +1,21 @@
+[recipe]
+name = "glibc"
+version = "2.43"
+release = 1
+description = "GNU C Library: Name Service Cache Daemon"
+homepage = "https://www.gnu.org/software/libc/libc.html"
+license_hint = "BSD-3-Clause AND GPL-2.0-only"
+summary = """
+GNU C Library: Name Service Cache Daemon
+
+"""
+
+[[source]]
+name = "glibc"
+url = "https://ftp.gnu.org/gnu/libc/glibc-2.43.tar.xz"
+sha256 = "d9c86c6b5dbddb43a3e08270c5844fc5177d19442cf5b8df4be7c07cd5fa3831"
+unpack_to = "."
+
+[build_deps]
+needed = ["audit", "libcap2", "libidn2", "libselinux", "netbase", "python3-defaults", "xz"]
+host_only = ["autoconf", "binutils", "bison", "file", "gawk", "gcc-15", "gettext", "gnumach", "gperf", "hurd-dev", "libgd2", "linux", "mig", "rdfind", "symlinks", "systemtap"]

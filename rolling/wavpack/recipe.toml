@@ -1,0 +1,21 @@
+[recipe]
+name = "wavpack"
+version = "5.9.0"
+release = 1
+description = "audio codec (lossy and lossless) - encoder and decoder"
+homepage = "http://www.wavpack.com"
+license_hint = "NOASSERTION"
+summary = """
+audio codec (lossy and lossless) - encoder and decoder
+
+"""
+
+[[source]]
+name = "wavpack"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

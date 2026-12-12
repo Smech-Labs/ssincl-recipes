@@ -1,0 +1,21 @@
+[recipe]
+name = "ijs"
+version = "0.35"
+release = 1
+description = "IJS raster image transport protocol: development files"
+homepage = "https://www.linuxprinting.org/ijs/"
+license_hint = "NOASSERTION"
+summary = """
+IJS raster image transport protocol: development files
+
+"""
+
+[[source]]
+name = "ijs"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

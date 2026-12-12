@@ -1,0 +1,25 @@
+[recipe]
+name = "oxygen-sounds"
+version = "rolling"
+release = 1
+description = "Sounds for the Oxygen desktop theme"
+homepage = "https://invent.kde.org/plasma/oxygen-sounds"
+license_hint = "NOASSERTION"
+summary = """
+Sounds for the Oxygen desktop theme
+
+"""
+
+[[source]]
+name = "oxygen-sounds"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/oxygen-sounds-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "qt6-base"]
+host_only = ["cmake"]

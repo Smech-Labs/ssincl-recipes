@@ -1,0 +1,21 @@
+[recipe]
+name = "fonts-dejavu"
+version = "2.37"
+release = 1
+description = "metapackage to pull in fonts-dejavu-core, -mono and -extra"
+homepage = "https://dejavu-fonts.github.io/"
+license_hint = "NOASSERTION"
+summary = """
+metapackage to pull in fonts-dejavu-core, -mono and -extra
+
+"""
+
+[[source]]
+name = "fonts-dejavu"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

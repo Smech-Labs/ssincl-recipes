@@ -1,0 +1,21 @@
+[recipe]
+name = "nghttp3"
+version = "1.17.0"
+release = 1
+description = "HTTP/3 mapping over QUIC and QPACK (library)"
+homepage = "https://github.com/ngtcp2/nghttp3"
+license_hint = "MIT"
+summary = """
+HTTP/3 mapping over QUIC and QPACK (library)
+
+"""
+
+[[source]]
+name = "nghttp3"
+url = "https://github.com/ngtcp2/nghttp3/archive/refs/tags/v1.17.0.tar.gz"
+sha256 = "ec2abb28f4ebf562008fd41e932dbe4baa1f49f9974e09a4157c25bf21ddd8d8"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

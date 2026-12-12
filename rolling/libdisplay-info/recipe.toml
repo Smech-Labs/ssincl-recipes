@@ -1,0 +1,21 @@
+[recipe]
+name = "libdisplay-info"
+version = "0.3.0"
+release = 1
+description = "EDID and DisplayID library (shared library)"
+homepage = "https://gitlab.freedesktop.org/emersion/libdisplay-info"
+license_hint = "MIT"
+summary = """
+EDID and DisplayID library (shared library)
+
+"""
+
+[[source]]
+name = "libdisplay-info"
+url = "https://gitlab.freedesktop.org/emersion/libdisplay-info/-/archive/0.3.0/libdisplay-info-0.3.0.tar.gz"
+sha256 = "2b467e3336aec63819d6aca28d7310d3dc7415b2b3a3c3a5aec9d3727053c078"
+unpack_to = "."
+
+[build_deps]
+needed = ["hwdata"]
+host_only = ["edid-decode", "meson"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "chromaprint"
+version = "1.6.2"
+release = 1
+description = "audio fingerprint library"
+homepage = "https://acoustid.org/chromaprint"
+license_hint = "NOASSERTION"
+summary = """
+audio fingerprint library
+
+"""
+
+[[source]]
+name = "chromaprint"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["ffmpeg"]
+host_only = ["cmake", "googletest", "python-docutils"]

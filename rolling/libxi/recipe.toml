@@ -1,0 +1,21 @@
+[recipe]
+name = "libxi"
+version = "1.8.4"
+release = 1
+description = "X11 Input extension library"
+homepage = "https://www.x.org/"
+license_hint = "NOASSERTION"
+summary = """
+X11 Input extension library
+
+"""
+
+[[source]]
+name = "libxi"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxext", "libxfixes", "libxslt"]
+host_only = ["asciidoc", "lynx", "xmlto", "xorg-sgml-doctools", "xorgproto", "xutils-dev"]

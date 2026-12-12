@@ -1,0 +1,25 @@
+[recipe]
+name = "qqc2-breeze-style"
+version = "rolling"
+release = 1
+description = "development files for Breeze inspired QQC2 Style"
+homepage = "https://invent.kde.org/plasma/qqc2-breeze-style"
+license_hint = "NOASSERTION"
+summary = """
+development files for Breeze inspired QQC2 Style
+
+"""
+
+[[source]]
+name = "qqc2-breeze-style"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/qqc2-breeze-style-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcolorscheme", "kconfig", "kcoreaddons", "kguiaddons", "ki18n", "kiconthemes", "kirigami", "kquickcharts", "libxkbcommon", "qt6-base", "qt6-declarative"]
+host_only = ["cmake"]

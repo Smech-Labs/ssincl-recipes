@@ -1,0 +1,21 @@
+[recipe]
+name = "libsoup"
+version = "3.8.1"
+release = 1
+description = "HTTP library implementation in C -- Development files"
+homepage = "https://libsoup.gnome.org/libsoup-3.0/index.html"
+license_hint = "LGPL-2-only"
+summary = """
+HTTP library implementation in C -- Development files
+
+"""
+
+[[source]]
+name = "libsoup"
+url = "https://download.gnome.org/sources/libsoup/3.8/libsoup-3.8.1.tar.xz"
+sha256 = "5013dcef9136f6f861e6529fca578af50c1f52a39219027fb5aff652d1371a04"
+unpack_to = "."
+
+[build_deps]
+needed = ["brotli", "ca-certificates", "curl", "glib-networking", "glib2.0", "gnutls28", "krb5", "libpsl", "nghttp2", "samba", "sqlite3", "systemd", "zstd"]
+host_only = ["apache2", "gi-docgen", "gir1.2-gio-2.0-dev", "gobject-introspection", "meson", "php-defaults", "sysprof", "vala"]

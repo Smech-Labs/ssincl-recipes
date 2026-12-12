@@ -1,0 +1,21 @@
+[recipe]
+name = "fuse3"
+version = "3.18.3"
+release = 1
+description = "Filesystem in Userspace (3.x version)"
+homepage = "https://github.com/libfuse/libfuse/wiki"
+license_hint = "NOASSERTION"
+summary = """
+Filesystem in Userspace (3.x version)
+
+"""
+
+[[source]]
+name = "fuse3"
+url = "https://github.com/libfuse/libfuse/wiki/fuse3-3.18.3.tar.xz"
+sha256 = "4aa2c51068b27ee17ec500e1fdea3270a84f134a67212b430561aef239861ac3"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults", "systemd"]
+host_only = ["meson", "pytest"]

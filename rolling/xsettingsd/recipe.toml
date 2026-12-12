@@ -1,0 +1,21 @@
+[recipe]
+name = "xsettingsd"
+version = "1.0.2"
+release = 1
+description = "Provides settings to X11 applications"
+homepage = "https://github.com/derat/xsettingsd"
+license_hint = "NOASSERTION"
+summary = """
+Provides settings to X11 applications
+
+"""
+
+[[source]]
+name = "xsettingsd"
+url = "https://github.com/derat/xsettingsd/archive/refs/tags/v1.0.2.tar.gz"
+sha256 = "69b5d1987608d1b5f2a0085f2f88cc55936a99b92279118e655d665ebb5e50d3"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11"]
+host_only = ["scons"]

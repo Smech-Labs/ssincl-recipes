@@ -1,0 +1,25 @@
+[recipe]
+name = "kmenuedit"
+version = "rolling"
+release = 1
+description = "XDG menu editor"
+homepage = "https://invent.kde.org/plasma/kmenuedit"
+license_hint = "NOASSERTION"
+summary = """
+XDG menu editor
+
+"""
+
+[[source]]
+name = "kmenuedit"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kmenuedit-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcrash", "kdbusaddons", "kdoctools", "kglobalaccel", "ki18n", "kiconthemes", "kio", "kitemviews", "kwindowsystem", "kxmlgui", "qt6-base", "sonnet"]
+host_only = ["cmake", "gettext"]

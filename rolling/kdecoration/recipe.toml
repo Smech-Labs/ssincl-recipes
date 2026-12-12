@@ -1,0 +1,25 @@
+[recipe]
+name = "kdecoration"
+version = "rolling"
+release = 1
+description = "library to create window decorations"
+homepage = "https://invent.kde.org/plasma/kdecoration"
+license_hint = "NOASSERTION"
+summary = """
+library to create window decorations
+
+"""
+
+[[source]]
+name = "kdecoration"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/kdecoration-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "ki18n", "libxkbcommon", "qt6-base"]
+host_only = ["cmake", "gettext"]

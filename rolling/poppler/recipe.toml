@@ -1,0 +1,21 @@
+[recipe]
+name = "poppler"
+version = "26.11.0"
+release = 1
+description = "PDF rendering library"
+homepage = "https://poppler.freedesktop.org/"
+license_hint = "GPL-2.0-only"
+summary = """
+PDF rendering library
+
+"""
+
+[[source]]
+name = "poppler"
+url = "https://poppler.freedesktop.org/poppler-26.11.0.tar.xz"
+sha256 = "41c32680160addf5a8dd7a830e4869c01e9f6bee1abb91e44fabd1ba9d7828fb"
+unpack_to = "."
+
+[build_deps]
+needed = ["brotli", "cairo", "curl", "fontconfig", "freetype", "gdk-pixbuf", "glib2.0", "gpgmepp", "gtk+3.0", "harfbuzz", "lcms2", "libjpeg-turbo", "libpng1.6", "nss", "openjpeg2", "python3-defaults", "qt6-base", "qtbase-opensource-src", "tiff", "zlib"]
+host_only = ["boost-defaults", "cmake", "gir1.2-cairo-1.0-dev", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gtk-doc"]

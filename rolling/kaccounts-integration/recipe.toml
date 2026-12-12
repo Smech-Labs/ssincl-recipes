@@ -1,0 +1,26 @@
+[recipe]
+name = "kaccounts-integration"
+version = "rolling"
+release = 1
+description = "integration for Accounts-SSO and SignOn-SSO"
+homepage = "https://invent.kde.org/network/kaccounts-integration"
+license_hint = "NOASSERTION"
+summary = """
+integration for Accounts-SSO and SignOn-SSO
+
+"""
+
+[[source]]
+name = "kaccounts-integration"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kaccounts-integration-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kaccounts-integration-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kcmutils", "kconfig", "kcoreaddons", "kdbusaddons", "ki18n", "kio", "kirigami", "kwallet", "libaccounts-qt", "qcoro", "qt6-base", "qt6-declarative", "signond"]
+host_only = ["cmake", "gettext", "pkg-kde-tools"]

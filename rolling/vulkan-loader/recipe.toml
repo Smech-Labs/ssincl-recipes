@@ -1,0 +1,21 @@
+[recipe]
+name = "vulkan-loader"
+version = "1.4.363.0"
+release = 1
+description = "Vulkan loader library"
+homepage = "https://github.com/KhronosGroup/Vulkan-Loader"
+license_hint = "NOASSERTION"
+summary = """
+Vulkan loader library
+
+"""
+
+[[source]]
+name = "vulkan-loader"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxcb", "libxrandr", "python3-defaults", "wayland"]
+host_only = ["cmake", "googletest", "llvm-defaults", "pyparsing"]

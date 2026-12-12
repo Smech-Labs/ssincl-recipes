@@ -1,0 +1,21 @@
+[recipe]
+name = "python3-defaults"
+version = "3.14.8"
+release = 1
+description = "IDE for Python using Tkinter (default version)"
+homepage = "https://www.python.org/"
+license_hint = "NOASSERTION"
+summary = """
+IDE for Python using Tkinter (default version)
+
+"""
+
+[[source]]
+name = "python3-defaults"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["python3.14"]
+host_only = ["html2text", "python-docutils", "sphinx"]

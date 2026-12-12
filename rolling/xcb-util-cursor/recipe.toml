@@ -1,0 +1,21 @@
+[recipe]
+name = "xcb-util-cursor"
+version = "0.1.6"
+release = 1
+description = "utility libraries for X C Binding -- cursor"
+homepage = "http://xcb.freedesktop.org/"
+license_hint = "MIT"
+summary = """
+utility libraries for X C Binding -- cursor
+
+"""
+
+[[source]]
+name = "xcb-util-cursor"
+url = "https://www.x.org/releases/individual/lib/xcb-util-cursor-0.1.6.tar.xz"
+sha256 = "fdeb8bd127873519be5cc70dcd0d3b5d33b667877200f9925a59fdcad8f7a933"
+unpack_to = "."
+
+[build_deps]
+needed = ["libxcb", "xcb-util-image", "xcb-util-renderutil"]
+host_only = ["autoconf", "automake", "xutils-dev"]

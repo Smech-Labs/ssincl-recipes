@@ -1,0 +1,20 @@
+[recipe]
+name = "libxfixes"
+version = "6.0.0"
+release = 1
+description = "X11 miscellaneous 'fixes' extension library"
+license_hint = "NOASSERTION"
+summary = """
+X11 miscellaneous 'fixes' extension library
+
+"""
+
+[[source]]
+name = "libxfixes"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11"]
+host_only = ["xorgproto", "xutils-dev"]

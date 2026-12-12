@@ -1,0 +1,21 @@
+[recipe]
+name = "zimg"
+version = "3.0.6"
+release = 1
+description = "scaling, colorspace, depth conversion library (shared library)"
+homepage = "https://github.com/sekrit-twc/zimg"
+license_hint = "WTFPL-2"
+summary = """
+scaling, colorspace, depth conversion library (shared library)
+
+"""
+
+[[source]]
+name = "zimg"
+url = "https://github.com/sekrit-twc/zimg/archive/refs/tags/release-3.0.6.tar.gz"
+sha256 = "be89390f13a5c9b2388ce0f44a5e89364a20c1c57ce46d382b1fcc3967057577"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

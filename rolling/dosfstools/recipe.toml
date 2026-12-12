@@ -1,0 +1,21 @@
+[recipe]
+name = "dosfstools"
+version = "4.2"
+release = 1
+description = "utilities for making and checking MS-DOS FAT filesystems"
+homepage = "https://github.com/dosfstools/dosfstools"
+license_hint = "NOASSERTION"
+summary = """
+utilities for making and checking MS-DOS FAT filesystems
+
+"""
+
+[[source]]
+name = "dosfstools"
+url = "https://github.com/dosfstools/dosfstools/archive/refs/tags/v4.2.tar.gz"
+sha256 = "355a6725524b50e64ae94060ed28579e0e004c519fc964f7085188cd87a99ba7"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["vim"]

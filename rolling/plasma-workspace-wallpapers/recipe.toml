@@ -1,0 +1,24 @@
+[recipe]
+name = "plasma-workspace-wallpapers"
+version = "rolling"
+release = 1
+description = "plasma-workspace-wallpapers, part of KDE Plasma 6.8.4."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+plasma-workspace-wallpapers is released as part of Plasma 6.8.4. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "plasma-workspace-wallpapers"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/plasma-workspace-wallpapers-{1}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

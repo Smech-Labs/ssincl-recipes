@@ -1,0 +1,21 @@
+[recipe]
+name = "mpclib3"
+version = "1.3.1"
+release = 1
+description = "multiple precision complex floating-point library"
+homepage = "http://www.multiprecision.org/mpc/"
+license_hint = "NOASSERTION"
+summary = """
+multiple precision complex floating-point library
+
+"""
+
+[[source]]
+name = "mpclib3"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["gmp", "mpfr4"]
+host_only = []

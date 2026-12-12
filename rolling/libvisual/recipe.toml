@@ -1,0 +1,21 @@
+[recipe]
+name = "libvisual"
+version = "0.4.2"
+release = 1
+description = "tool from Libvisual to visualize a music from audio players"
+homepage = "http://libvisual.org"
+license_hint = "NOASSERTION"
+summary = """
+tool from Libvisual to visualize a music from audio players
+
+"""
+
+[[source]]
+name = "libvisual"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["autoconf-archive", "gettext", "sdl12-compat"]

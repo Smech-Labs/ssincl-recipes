@@ -1,0 +1,26 @@
+[recipe]
+name = "kstatusnotifieritem"
+version = "rolling"
+release = 1
+description = "Implementation of Status Notifier Items"
+homepage = "https://invent.kde.org/frameworks/kstatusnotifieritem"
+license_hint = "NOASSERTION"
+summary = """
+Implementation of Status Notifier Items
+
+"""
+
+[[source]]
+name = "kstatusnotifieritem"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/frameworks/", suffix = "/" },
+  { index = "https://download.kde.org/stable/frameworks/{1}/", prefix = "kstatusnotifieritem-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/frameworks/{1}/kstatusnotifieritem-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "kwindowsystem", "libxkbcommon", "qt6-base", "qt6-tools"]
+host_only = ["cmake", "doxygen"]

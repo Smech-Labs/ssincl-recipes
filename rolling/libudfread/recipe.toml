@@ -1,0 +1,21 @@
+[recipe]
+name = "libudfread"
+version = "1.2.0"
+release = 1
+description = "UDF reader library"
+homepage = "https://code.videolan.org/videolan/libudfread"
+license_hint = "NOASSERTION"
+summary = """
+UDF reader library
+
+"""
+
+[[source]]
+name = "libudfread"
+url = "https://code.videolan.org/videolan/libudfread/libudfread-1.2.0.tar.xz"
+sha256 = "21f4af137e3ef19d7e561ea97729d24f3e11331b111bd7a08b1aeff0b0c07421"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["meson", "ninja-build"]

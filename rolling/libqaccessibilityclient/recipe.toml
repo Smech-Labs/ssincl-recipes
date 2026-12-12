@@ -1,0 +1,21 @@
+[recipe]
+name = "libqaccessibilityclient"
+version = "0.6.0"
+release = 1
+description = "helper to make writing accessibility tools easier"
+homepage = "https://invent.kde.org/libraries/libqaccessibilityclient"
+license_hint = "LGPL-2.1-only AND LGPL-3.0-only"
+summary = """
+helper to make writing accessibility tools easier
+
+"""
+
+[[source]]
+name = "libqaccessibilityclient"
+url = "https://download.kde.org/stable/libqaccessibilityclient/libqaccessibilityclient-0.6.0.tar.xz"
+sha256 = "4c50c448622dc9c5041ed10da7d87b3e4e71ccb49d4831a849211d423c5f5d33"
+unpack_to = "."
+
+[build_deps]
+needed = ["extra-cmake-modules", "qt6-base"]
+host_only = ["cmake"]

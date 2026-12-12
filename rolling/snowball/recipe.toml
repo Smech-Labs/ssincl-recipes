@@ -1,0 +1,21 @@
+[recipe]
+name = "snowball"
+version = "3.2.1"
+release = 1
+description = "Snowball stemming algorithms for use in Information Retrieval"
+homepage = "https://snowballstem.org/"
+license_hint = "BSD-3-Clause"
+summary = """
+Snowball stemming algorithms for use in Information Retrieval
+
+"""
+
+[[source]]
+name = "snowball"
+url = "https://snowballstem.org/dist/snowball-3.2.1.tar.gz"
+sha256 = "5b5b72c845d3af4a2b7ed3c7f14dcb7a9dbe597bbfec60d819205994cad1299e"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["snowball-data"]

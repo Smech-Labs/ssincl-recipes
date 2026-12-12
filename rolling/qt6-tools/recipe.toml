@@ -1,0 +1,27 @@
+[recipe]
+name = "qt6-tools"
+version = "rolling"
+release = 1
+description = "Qt 6 qdoc tool"
+homepage = "https://www.qt.io/developers/"
+license_hint = "NOASSERTION"
+summary = """
+Qt 6 qdoc tool
+
+"""
+
+[[source]]
+name = "qt6-tools"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.qt.io/official_releases/qt/", suffix = "/", starts_with = "6." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/", suffix = "/", starts_with = "{1}." },
+  { index = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/", prefix = "qttools-everywhere-src-", suffix = ".tar.xz" },
+]
+url = "https://download.qt.io/official_releases/qt/{1}/{2}/submodules/qttools-everywhere-src-{3}.tar.xz"
+
+[build_deps]
+needed = ["cups", "curl", "libedit", "libglvnd", "libxcb", "openssl", "qt6-base", "qt6-declarative", "vulkan-loader", "zstd"]
+host_only = ["cmake", "llvm-toolchain-23", "ninja-build", "pkg-kde-tools"]

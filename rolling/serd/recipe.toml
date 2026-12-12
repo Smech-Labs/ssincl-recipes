@@ -1,0 +1,21 @@
+[recipe]
+name = "serd"
+version = "0.32.10"
+release = 1
+description = "lightweight RDF syntax library - serdi tool"
+homepage = "https://drobilla.net/software/serd.html"
+license_hint = "NOASSERTION"
+summary = """
+lightweight RDF syntax library - serdi tool
+
+"""
+
+[[source]]
+name = "serd"
+url = "https://drobilla.net/software/serd.html/serd-0.32.10.tar.xz"
+sha256 = "0fe976912da063aaaf27e6900176b24bd50cf566fb8f4343ca0fc6808e3b923c"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["meson"]

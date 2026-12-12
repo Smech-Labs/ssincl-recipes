@@ -1,0 +1,31 @@
+boost1.92	-	invalid recipe name
+db5.3	-	invalid recipe name
+desktop-base	14.0.0~pre3	snapshot version, needs a manual upstream pin
+editorconfig-core	0.12.10+~0.17.1-3	snapshot version, needs a manual upstream pin
+ghostscript	10.08.1~dfsg-1	snapshot version, needs a manual upstream pin
+glib2.0	-	invalid recipe name
+gpgme1.0	-	invalid recipe name
+gst-plugins-base1.0	-	invalid recipe name
+gst-plugins-good1.0	-	invalid recipe name
+gstreamer1.0	-	invalid recipe name
+gtk+3.0	-	invalid recipe name
+less	710+really668-1	snapshot version, needs a manual upstream pin
+libfakekey	0.3+git20170516-5	snapshot version, needs a manual upstream pin
+libimobiledevice	1.4.0+git20251127-2	snapshot version, needs a manual upstream pin
+libldac	2.0.2.3+git20200429+ed310a0-5	snapshot version, needs a manual upstream pin
+libpgm	5.3.128~dfsg-3	snapshot version, needs a manual upstream pin
+libpng1.6	-	invalid recipe name
+libusb-1.0	-	invalid recipe name
+llhttp	9.4.4+~cs12.11.9-2	snapshot version, needs a manual upstream pin
+lua5.5	-	invalid recipe name
+pango1.0	-	invalid recipe name
+pci.ids	-	invalid recipe name
+python3.14	-	invalid recipe name
+sddm	0.21.0+git20260819.da0b64d-1	snapshot version, needs a manual upstream pin
+signon-plugin-oauth2	0.25+git20231015.fab69886-3	snapshot version, needs a manual upstream pin
+signond	8.61+git20231015.c8ad982-8	snapshot version, needs a manual upstream pin
+systemd	263~rc3-1	snapshot version, needs a manual upstream pin
+underscore	1.13.8~dfsg+~1.13.0-1	snapshot version, needs a manual upstream pin
+usb.ids	-	invalid recipe name
+x264	2:0.165.3223+git20250910.0480cb0-1	snapshot version, needs a manual upstream pin
+xserver-xorg-video-intel	2:2.99.917+git20210115-1	snapshot version, needs a manual upstream pin

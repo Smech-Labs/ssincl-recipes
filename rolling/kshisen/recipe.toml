@@ -1,0 +1,25 @@
+[recipe]
+name = "kshisen"
+version = "rolling"
+release = 1
+description = "kshisen, part of KDE Gear 26.12.0."
+homepage = "https://kde.org/"
+license_hint = "NOASSERTION"
+summary = """
+kshisen is released as part of Gear 26.12.0. The recipe is generated from the upstream release directory.
+"""
+
+[[source]]
+name = "kshisen"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kshisen-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kshisen-{2}.tar.xz"
+
+[build_deps]
+needed = []
+host_only = []

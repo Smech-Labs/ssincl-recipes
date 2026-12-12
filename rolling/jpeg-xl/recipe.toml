@@ -1,0 +1,21 @@
+[recipe]
+name = "jpeg-xl"
+version = "0.13.0"
+release = 1
+description = "JPEG XL Image Coding System - \"JXL\" (development files)"
+homepage = "https://github.com/libjxl/libjxl"
+license_hint = "BSD-3-Clause"
+summary = """
+JPEG XL Image Coding System - "JXL" (development files)
+
+"""
+
+[[source]]
+name = "jpeg-xl"
+url = "https://github.com/libjxl/libjxl/archive/refs/tags/v0.13.0.tar.gz"
+sha256 = "24d18c9af2d1f5a17730b3f8d3f70a5c16e5ac303f5d9d5fe9dc00cf7ca82af2"
+unpack_to = "."
+
+[build_deps]
+needed = ["brotli", "docbook-xml", "gdk-pixbuf", "giflib", "highway", "libavif", "libjpeg-turbo", "libpng1.6", "libwebp", "openexr"]
+host_only = ["asciidoc", "cmake", "gflags", "google-perftools", "googletest", "help2man", "java-common", "libjxl-testdata", "liblcms-dev", "ninja-build"]

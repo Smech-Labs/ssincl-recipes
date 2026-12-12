@@ -1,0 +1,25 @@
+[recipe]
+name = "breeze"
+version = "rolling"
+release = 1
+description = "Default Plasma theme (Metapackage)"
+homepage = "https://invent.kde.org/?p=breeze.git/breeze"
+license_hint = "NOASSERTION"
+summary = """
+Default Plasma theme (Metapackage)
+
+"""
+
+[[source]]
+name = "breeze"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/plasma/", suffix = "/" },
+]
+url = "https://download.kde.org/stable/plasma/{1}/breeze-{1}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "frameworkintegration", "kcmutils", "kcolorscheme", "kconfig", "kcoreaddons", "kdecoration", "kguiaddons", "ki18n", "kiconthemes", "kirigami", "kwindowsystem", "libx11", "libxkbcommon", "qt6-base", "qt6-declarative", "qt6-svg", "xauth", "xorg-server"]
+host_only = ["cmake", "gettext"]

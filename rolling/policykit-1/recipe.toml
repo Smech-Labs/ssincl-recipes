@@ -1,0 +1,21 @@
+[recipe]
+name = "policykit-1"
+version = "128"
+release = 1
+description = "run commands as another user with polkit authorization"
+homepage = "https://github.com/polkit-org/polkit/"
+license_hint = "LGPL-2-only"
+summary = """
+run commands as another user with polkit authorization
+
+"""
+
+[[source]]
+name = "policykit-1"
+url = "https://github.com/polkit-org/polkit/archive/refs/tags/128.tar.gz"
+sha256 = "6edb06bf1448e49e428f9597a97af6a05d62146dd0b58f86eeaebcee3f5ecfaa"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "docbook-xml", "docbook-xsl", "duktape", "expat", "glib2.0", "libselinux", "libxslt", "pam", "systemd", "util-linux", "xml-core"]
+host_only = ["dpkg-build-api", "gir1.2-gio-2.0-dev", "gobject-introspection", "intltool", "meson", "python-dbusmock"]

@@ -1,0 +1,20 @@
+[recipe]
+name = "cdebconf"
+version = "0.284"
+release = 1
+description = "Debian Configuration Management System (C-implementation)"
+license_hint = "NOASSERTION"
+summary = """
+Debian Configuration Management System (C-implementation)
+
+"""
+
+[[source]]
+name = "cdebconf"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["cairo", "glib2.0", "libselinux", "newt", "readline", "slang2"]
+host_only = ["gtk+2.0", "libdebian-installer", "libtextwrap"]

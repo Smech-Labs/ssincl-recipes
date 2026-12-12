@@ -1,0 +1,21 @@
+[recipe]
+name = "json-c"
+version = "0.19"
+release = 1
+description = "JSON manipulation library - shared library"
+homepage = "https://github.com/json-c/json-c/wiki"
+license_hint = "NOASSERTION"
+summary = """
+JSON manipulation library - shared library
+
+"""
+
+[[source]]
+name = "json-c"
+url = "https://github.com/json-c/json-c/wiki/json-c-0.19.tar.xz"
+sha256 = "c1f306c33d98cb2d84778aba312eaa3c7a53cd653cbf14cd5fd81d09c921420c"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake", "doxygen", "vim"]

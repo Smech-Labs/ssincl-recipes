@@ -1,0 +1,21 @@
+[recipe]
+name = "clinfo"
+version = "3.0.25.02.14"
+release = 1
+description = "Query OpenCL system information"
+homepage = "https://github.com/Oblomov/clinfo"
+license_hint = "NOASSERTION"
+summary = """
+Query OpenCL system information
+
+"""
+
+[[source]]
+name = "clinfo"
+url = "https://github.com/Oblomov/clinfo/archive/refs/tags/3.0.25.02.14.tar.gz"
+sha256 = "48b77dc33315e6f760791a2984f98ea4bff28504ff37d460d8291585f49fcd3a"
+unpack_to = "."
+
+[build_deps]
+needed = ["ocl-icd"]
+host_only = []

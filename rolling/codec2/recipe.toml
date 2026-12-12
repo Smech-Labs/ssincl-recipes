@@ -1,0 +1,21 @@
+[recipe]
+name = "codec2"
+version = "1.2.0"
+release = 1
+description = "command line tools for handling Codec2 data"
+homepage = "https://www.rowetel.com/?page_id=452"
+license_hint = "NOASSERTION"
+summary = """
+command line tools for handling Codec2 data
+
+"""
+
+[[source]]
+name = "codec2"
+url = "https://www.rowetel.com/?page_id=452/codec2-1.2.0.tar.xz"
+sha256 = "dc7a6699ae50640570783bcdd7d551bd68de4079303dde532b705da981fce386"
+unpack_to = "."
+
+[build_deps]
+needed = ["libsamplerate", "speexdsp"]
+host_only = ["cmake", "llvm-defaults", "octave", "octave-signal", "sox-ng"]

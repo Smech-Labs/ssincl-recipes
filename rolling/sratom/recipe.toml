@@ -1,0 +1,21 @@
+[recipe]
+name = "sratom"
+version = "0.6.22"
+release = 1
+description = "library for serialising LV2 atoms to/from Turtle"
+homepage = "https://drobilla.net/software/sratom/"
+license_hint = "NOASSERTION"
+summary = """
+library for serialising LV2 atoms to/from Turtle
+
+"""
+
+[[source]]
+name = "sratom"
+url = "https://drobilla.net/software/sratom/sratom-0.6.22.tar.xz"
+sha256 = "8bfc9a2e9a776f046cb497c69eb54d1b65c350cc09fa1c119a2dca5c0f5bdbc4"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults", "serd", "sord"]
+host_only = ["lv2", "meson"]

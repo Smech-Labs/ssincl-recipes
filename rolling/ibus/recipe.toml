@@ -1,0 +1,21 @@
+[recipe]
+name = "ibus"
+version = "1.5.35"
+release = 1
+description = "Intelligent Input Bus - core"
+homepage = "https://github.com/ibus/ibus"
+license_hint = "LGPL-2.1-only"
+summary = """
+Intelligent Input Bus - core
+
+"""
+
+[[source]]
+name = "ibus"
+url = "https://github.com/ibus/ibus/archive/refs/tags/1.5.35.tar.gz"
+sha256 = "d98ec4c004b4e8badeb9a198539eaedffae4b41d538767cc04479bbc560cba77"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "dconf", "glib2.0", "gtk+3.0", "gtk4", "iso-codes", "libtool", "pygobject", "python3-defaults", "systemd", "wayland", "xkeyboard-config"]
+host_only = ["desktop-file-utils", "gettext", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gnome-pkg-tools", "gobject-introspection", "gtk+2.0", "gtk-doc", "libdbusmenu", "libnotify", "meson", "unicode-cldr-core", "unicode-data", "vala", "wayland-protocols"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "libfprint"
+version = "1.94.10"
+release = 1
+description = "async fingerprint library of fprint project, shared libraries"
+homepage = "https://www.freedesktop.org/wiki/Software/fprint/libfprint"
+license_hint = "NOASSERTION"
+summary = """
+async fingerprint library of fprint project, shared libraries
+
+"""
+
+[[source]]
+name = "libfprint"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["glib2.0", "libgudev", "libgusb", "openssl", "pixman", "pygobject", "python3-defaults", "systemd"]
+host_only = ["gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "gtk-doc", "libcairo-dev", "meson", "pycairo", "umockdev"]

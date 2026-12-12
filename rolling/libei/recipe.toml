@@ -1,0 +1,21 @@
+[recipe]
+name = "libei"
+version = "1.6.0"
+release = 1
+description = "Emulated Input client library"
+homepage = "https://gitlab.freedesktop.org/libinput/libei"
+license_hint = "NOASSERTION"
+summary = """
+Emulated Input client library
+
+"""
+
+[[source]]
+name = "libei"
+url = "https://gitlab.freedesktop.org/libinput/libei/-/archive/1.6.0/libei-1.6.0.tar.gz"
+sha256 = "81b4b967f0e5938492434a04f7ea2e6c6d96d3e6c44700bc691821f82281e602"
+unpack_to = "."
+
+[build_deps]
+needed = ["libevdev", "libxkbcommon", "systemd"]
+host_only = ["jinja2", "meson", "pytest", "python-attrs", "python-dbusmock", "python-structlog", "pyyaml"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "colord"
+version = "1.4.8"
+release = 1
+description = "system service to manage device colour profiles -- system daemon"
+homepage = "https://www.freedesktop.org/software/colord/"
+license_hint = "GPL-2.0-only"
+summary = """
+system service to manage device colour profiles -- system daemon
+
+"""
+
+[[source]]
+name = "colord"
+url = "https://www.freedesktop.org/software/colord/releases/colord-1.4.8.tar.xz"
+sha256 = "21500bd68975312a7f0f3ce6019d9f75f42aacaa75ca7115ec720b5445406896"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "docbook-xsl", "glib2.0", "json-glib", "lcms2", "libgudev", "libgusb", "libxslt", "policykit-1", "shared-mime-info", "sqlite3", "systemd"]
+host_only = ["bash-completion", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gir1.2-gusb-1.0-dev", "gtk-doc", "meson", "sane-backends", "vala"]

@@ -1,0 +1,26 @@
+[recipe]
+name = "kdegraphics-mobipocket"
+version = "rolling"
+release = 1
+description = "Qt6 library for reading Mobipocket documents"
+homepage = "https://invent.kde.org/graphics/kdegraphics-mobipocket"
+license_hint = "NOASSERTION"
+summary = """
+Qt6 library for reading Mobipocket documents
+
+"""
+
+[[source]]
+name = "kdegraphics-mobipocket"
+unpack_to = "."
+
+[source.rolling]
+steps = [
+  { index = "https://download.kde.org/stable/release-service/", suffix = "/" },
+  { index = "https://download.kde.org/stable/release-service/{1}/src/", prefix = "kdegraphics-mobipocket-", suffix = ".tar.xz" },
+]
+url = "https://download.kde.org/stable/release-service/{1}/src/kdegraphics-mobipocket-{2}.tar.xz"
+
+[build_deps]
+needed = ["extra-cmake-modules", "libxkbcommon", "qt6-5compat", "qt6-base"]
+host_only = ["cmake"]

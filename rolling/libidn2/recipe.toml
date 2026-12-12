@@ -1,0 +1,21 @@
+[recipe]
+name = "libidn2"
+version = "2.3.8"
+release = 1
+description = "Internationalized domain names (IDNA2008/TR46) command line tool"
+homepage = "https://www.gnu.org/software/libidn/#libidn2"
+license_hint = "GPL-2.0-only"
+summary = """
+Internationalized domain names (IDNA2008/TR46) command line tool
+
+"""
+
+[[source]]
+name = "libidn2"
+url = "https://ftp.gnu.org/gnu/libidn/libidn2-2.3.8.tar.gz"
+sha256 = "f557911bf6171621e1f72ff35f5b1825bb35b52ed45325dcdee931e5d3c0787a"
+unpack_to = "."
+
+[build_deps]
+needed = ["git", "libunistring", "texinfo"]
+host_only = ["gengetopt", "gnulib", "gperf", "help2man"]

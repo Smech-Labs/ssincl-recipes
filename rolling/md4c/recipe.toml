@@ -1,0 +1,21 @@
+[recipe]
+name = "md4c"
+version = "0.5.3"
+release = 1
+description = "Markdown to HTML converter"
+homepage = "https://github.com/mity/md4c"
+license_hint = "MIT"
+summary = """
+Markdown to HTML converter
+
+"""
+
+[[source]]
+name = "md4c"
+url = "https://github.com/mity/md4c/archive/refs/tags/release-0.5.3.tar.gz"
+sha256 = "353c346f376b87c954a13f3415ede2d51264cc61dc5abcd38ff1d2aa0d059b9e"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake"]

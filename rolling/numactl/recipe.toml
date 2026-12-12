@@ -1,0 +1,21 @@
+[recipe]
+name = "numactl"
+version = "2.0.19"
+release = 1
+description = "NUMA scheduling and memory placement tool"
+homepage = "https://github.com/numactl/numactl"
+license_hint = "NOASSERTION"
+summary = """
+NUMA scheduling and memory placement tool
+
+"""
+
+[[source]]
+name = "numactl"
+url = "https://github.com/numactl/numactl/archive/refs/tags/v2.0.19.tar.gz"
+sha256 = "8b84ffdebfa0d730fb2fc71bb7ec96bb2d38bf76fb67246fde416a68e04125e4"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

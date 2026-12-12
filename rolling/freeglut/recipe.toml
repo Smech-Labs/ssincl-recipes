@@ -1,0 +1,21 @@
+[recipe]
+name = "freeglut"
+version = "3.4.0"
+release = 1
+description = "OpenGL Utility Toolkit development files"
+homepage = "https://freeglut.sourceforge.net/"
+license_hint = "NOASSERTION"
+summary = """
+OpenGL Utility Toolkit development files
+
+"""
+
+[[source]]
+name = "freeglut"
+url = ""
+sha256 = ""
+unpack_to = "."
+
+[build_deps]
+needed = ["libglu", "libtool", "libx11", "libxext", "libxi", "libxxf86vm"]
+host_only = ["cmake", "libusbhid-dev"]

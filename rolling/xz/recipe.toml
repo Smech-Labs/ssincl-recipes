@@ -1,0 +1,20 @@
+[recipe]
+name = "xz"
+version = "5.8.5"
+release = 1
+description = "XZ Utils: liblzma and the xz tools."
+homepage = "https://tukaani.org/xz/"
+license_hint = "0BSD AND GPL-2.0-or-later AND LGPL-2.1-or-later"
+summary = """
+XZ Utils provides the liblzma library and the xz command line tools for LZMA2 compression.
+"""
+
+[[source]]
+name = "xz"
+url = "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.xz"
+sha256 = "753b33d20371fc0765e202763ef7771000b255fcb0b73951cf8c2baa86be47d2"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

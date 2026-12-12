@@ -1,0 +1,22 @@
+[recipe]
+name = "readline"
+version = "8.3"
+release = 1
+description = "GNU readline line-editing library."
+homepage = "https://tiswww.case.edu/php/chet/readline/rltop.html"
+license_hint = "GPL-3.0-or-later"
+summary = """
+readline gives programs command-line editing, history and completion with emacs and vi key bindings.
+"""
+
+[[source]]
+name = "readline"
+url = "https://ftp.gnu.org/gnu/readline/readline-8.3.tar.gz"
+sha256 = "fe5383204467828cd495ee8d1d3c037a7eba1389c22bc6a041f627976f9061cc"
+unpack_to = "."
+
+[build_deps]
+needed = [
+    "ncurses",
+]
+host_only = []

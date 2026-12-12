@@ -1,0 +1,20 @@
+[recipe]
+name = "coreutils"
+version = "9.12"
+release = 1
+description = "GNU core utilities."
+homepage = "https://www.gnu.org/software/coreutils/"
+license_hint = "GPL-3.0-or-later"
+summary = """
+The GNU core utilities: the basic file, shell and text manipulation tools (ls, cp, mv, cat, sort and the rest).
+"""
+
+[[source]]
+name = "coreutils"
+url = "https://ftp.gnu.org/gnu/coreutils/coreutils-9.12.tar.xz"
+sha256 = "a480198559733e9b3da999e90543ac6f888a2caa544d8d664c5a1f17e528e210"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

@@ -1,0 +1,20 @@
+[recipe]
+name = "ncurses"
+version = "6.5"
+release = 1
+description = "Terminal handling library and terminfo database."
+homepage = "https://invisible-island.net/ncurses/"
+license_hint = "X11-distribute-modifications-variant"
+summary = """
+ncurses provides character-cell terminal handling (curses, panel, menu, form) and the terminfo database. Cross builds need a native tic.
+"""
+
+[[source]]
+name = "ncurses"
+url = "https://ftp.gnu.org/gnu/ncurses/ncurses-6.5.tar.gz"
+sha256 = "136d91bc269a9a5785e5f9e980bc76ab57428f604ce3e5a5a90cebc767971cc6"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

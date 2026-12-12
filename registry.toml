@@ -18,3 +18,27 @@ path = "rolling/vim"
 
 [[recipe]]
 path = "rolling/spk"
+
+[[recipe]]
+path = "rolling/zlib"
+
+[[recipe]]
+path = "rolling/zstd"
+
+[[recipe]]
+path = "rolling/xz"
+
+[[recipe]]
+path = "rolling/bzip2"
+
+[[recipe]]
+path = "rolling/ncurses"
+
+[[recipe]]
+path = "rolling/readline"
+
+[[recipe]]
+path = "rolling/bash"
+
+[[recipe]]
+path = "rolling/coreutils"

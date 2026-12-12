@@ -1,0 +1,23 @@
+[recipe]
+name = "bash"
+version = "5.3"
+release = 1
+description = "GNU Bourne-Again shell."
+homepage = "https://www.gnu.org/software/bash/"
+license_hint = "GPL-3.0-or-later"
+summary = """
+Bash is the GNU shell: an sh-compatible command language interpreter with job control, history and scripting extensions.
+"""
+
+[[source]]
+name = "bash"
+url = "https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz"
+sha256 = "0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba"
+unpack_to = "."
+
+[build_deps]
+needed = [
+    "ncurses",
+    "readline",
+]
+host_only = []

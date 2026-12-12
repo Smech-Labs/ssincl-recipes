@@ -1,17 +1,17 @@
 [registry]
 name = "ssincl-recipes"
 description = "ssincl-recipes: every SSINCL recipe (Ur recipe.toml format), in one suite"
-# Recipes live in recipes/<name>/. Any directory structure works: the
+# Recipes live in rolling/<name>/. Any directory structure works: the
 # Ur tooling follows the [[recipe]] paths below, then recipes_dir, then a
 # search for <name>/recipe.toml (registry-layout crate).
-recipes_dir = "recipes"
+recipes_dir = "rolling"
 require_pins = false
 
 [[recipe]]
-path = "recipes/evolution-data-server"
+path = "rolling/evolution-data-server"
 
 [[recipe]]
-path = "recipes/gvfs"
+path = "rolling/gvfs"
 
 [[recipe]]
-path = "recipes/vim"
+path = "rolling/vim"

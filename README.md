@@ -7,15 +7,15 @@ not Alpine aports (`APKBUILD`) recipes. The name `SmechPorts` belongs to SmechMo
 
 ## Layout
 
-Everything is in **the Ur `recipes/` layout**: every recipe is a directory
-`recipes/<name>/` holding `recipe.toml` and an optional `patches/`, and
-`registry.toml` lists each one (`[[recipe]] path = "recipes/<name>"`).
+Everything is in **one suite, `rolling`**: every recipe is a directory
+`rolling/<name>/` holding `recipe.toml` and an optional `patches/`, and
+`registry.toml` lists each one (`[[recipe]] path = "rolling/<name>"`).
 
 The tooling does not depend on this exact shape. The Ur fork's
 `registry-layout` crate finds a recipe by its `registry.toml` path first,
 then under `recipes_dir`, then by searching the tree for
 `<name>/recipe.toml`, so recipes can be grouped into subdirectories
-(`recipes/kde/kwin/`) without changing any tool.
+(`rolling/kde/kwin/`) without changing any tool.
 
 New recipes are reviewed through merge requests on this repository.
 Packages built from them reach users through the package channels:
@@ -61,7 +61,7 @@ Every file's license grant and copyright notice is recorded in
 
 ## Credits
 
-The recipe format, the autobuilder and the first recipes in `recipes/`
+The recipe format, the autobuilder and the first recipes in `rolling/`
 come from **The Ur Project** by **Auke Kok**, licensed GPL-3.0-or-later.
 Imported recipes keep their original git history and authorship.
 ssincl-recipes is an independent recipe tree and is not affiliated with The Ur

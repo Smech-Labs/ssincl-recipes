@@ -2,10 +2,10 @@ path	spdx	or_later	grant	copyright
 README.md	GPL-3.0-or-later	yes	LICENSE	Smech Labs
 LICENSE	GPL-3.0-or-later	yes	license text (FSF)	Free Software Foundation, Inc.
 LICENSES.tsv	GPL-3.0-or-later	yes	LICENSE	Smech Labs
-rolling/evolution-data-server/patches/0001-libical-4-api.patch	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
-rolling/evolution-data-server/recipe.toml	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
-rolling/gvfs/recipe.toml	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
-rolling/vim/patches/0001-add-custom-makefile.patch	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
-rolling/vim/patches/0002-tolerate-a-runtime-without-syntax-files.patch	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
-rolling/vim/recipe.toml	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
+recipes/evolution-data-server/patches/0001-libical-4-api.patch	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
+recipes/evolution-data-server/recipe.toml	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
+recipes/gvfs/recipe.toml	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
+recipes/vim/patches/0001-add-custom-makefile.patch	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
+recipes/vim/patches/0002-tolerate-a-runtime-without-syntax-files.patch	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
+recipes/vim/recipe.toml	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
 registry.toml	GPL-3.0-or-later	yes	LICENSE	Smech Labs

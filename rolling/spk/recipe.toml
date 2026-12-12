@@ -1,0 +1,45 @@
+[recipe]
+name = "spk"
+version = "2.6.0"
+release = 1
+description = "Smech Package Keeper: the SmechOS and SSINCL package manager."
+homepage = "https://github.com/Smech-Labs/spk"
+license_hint = "MIT"
+summary = """
+spk is the package manager of SmechOS and SSINCL. It fetches pre-built
+.spkg packages from one or more configured repositories, verifies them and
+extracts them into the target root. It plans installs, removals, upgrades
+and reinstalls with dependency checks, holds packages, tracks which files
+each package owns and never deletes a file another package also owns.
+
+Upstream is Smech-Labs/spk (MIT). This recipe packages release v2.6.0 as
+requested; v2.6.1 is the latest upstream release.
+"""
+
+[[source]]
+name = "spk"
+url = "https://github.com/Smech-Labs/spk/archive/refs/tags/v2.6.0.tar.gz"
+sha256 = "e1ff4e7d3ce85d81c3cb082d504afefa51c35a08c92817650a52e5f6625754f3"
+unpack_to = "."
+
+# Cargo project with one binary (src/main.rs) and no build.rs. Ur's cargo
+# probe builds it; the dependencies come from compiled crate packages
+# (rust-packaging.md), not from a vendored tree. The crate closure below is
+# exactly Cargo.lock (6 entries, spk itself included) and is generated and
+# kept in step by `rust_plan` on the root, not edited by hand: interior
+# rust-* crates are never bumped on their own.
+[build_deps]
+needed = [
+    "rust",
+    "cargo",
+    "rust-yaml-rust2",
+    "rust-hashlink",
+    "rust-hashbrown",
+    "rust-foldhash",
+    "rust-arraydeque",
+]
+host_only = []
+
+# spk is a statically linked Rust binary and links glibc only; the ELF
+# NEEDED autodep pass supplies the glibc requirement, so nothing is
+# declared here.

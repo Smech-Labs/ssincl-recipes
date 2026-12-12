@@ -9,3 +9,4 @@ rolling/vim/patches/0001-add-custom-makefile.patch	GPL-3.0-or-later	yes	The Ur P
 rolling/vim/patches/0002-tolerate-a-runtime-without-syntax-files.patch	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
 rolling/vim/recipe.toml	GPL-3.0-or-later	yes	The Ur Project LICENSE (imported)	Auke Kok
 registry.toml	GPL-3.0-or-later	yes	LICENSE	Smech Labs
+rolling/spk/recipe.toml	GPL-3.0-or-later	yes	LICENSE	Smech Labs

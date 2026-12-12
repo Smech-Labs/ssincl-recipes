@@ -15,3 +15,6 @@ path = "rolling/gvfs"
 
 [[recipe]]
 path = "rolling/vim"
+
+[[recipe]]
+path = "rolling/spk"

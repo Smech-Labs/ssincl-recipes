@@ -1,6 +1,6 @@
 [registry]
 name = "rolling"
-description = "SmechPorts: every SSINCL recipe, in one suite"
+description = "ssincl-recipes: every SSINCL recipe (Ur recipe.toml format), in one suite"
 # Recipes live in rolling/<name>/. Any directory structure works: the
 # Ur tooling follows the [[recipe]] paths below, then recipes_dir, then a
 # search for <name>/recipe.toml (registry-layout crate).

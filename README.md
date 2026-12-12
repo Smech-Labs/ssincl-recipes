@@ -1,8 +1,9 @@
-# SmechPorts
+# ssincl-recipes
 
 The recipe tree of **SSINCL** (SSINCL Is Not Clear Linux), maintained by
 Smech Labs. Every package SSINCL builds has its recipe here, in one
-repository, the way Alpine keeps all of its packages in `aports`.
+repository. These are **Ur recipes** (The Ur Project's `recipe.toml` format),
+not Alpine aports (`APKBUILD`) recipes. The name `SmechPorts` belongs to SmechMobile.
 
 ## Layout
 
@@ -63,5 +64,5 @@ Every file's license grant and copyright notice is recorded in
 The recipe format, the autobuilder and the first recipes in `rolling/`
 come from **The Ur Project** by **Auke Kok**, licensed GPL-3.0-or-later.
 Imported recipes keep their original git history and authorship.
-SmechPorts is an independent recipe tree and is not affiliated with The Ur
+ssincl-recipes is an independent recipe tree and is not affiliated with The Ur
 Project.

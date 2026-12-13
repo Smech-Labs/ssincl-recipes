@@ -1,6 +1,6 @@
 [recipe]
 name = "spk"
-version = "2.6.0"
+version = "2.6.1"
 release = 1
 description = "Smech Package Keeper: the SmechOS and SSINCL package manager."
 homepage = "https://github.com/Smech-Labs/spk"
@@ -12,14 +12,13 @@ extracts them into the target root. It plans installs, removals, upgrades
 and reinstalls with dependency checks, holds packages, tracks which files
 each package owns and never deletes a file another package also owns.
 
-Upstream is Smech-Labs/spk (MIT). This recipe packages release v2.6.0 as
-requested; v2.6.1 is the latest upstream release.
+Upstream is Smech-Labs/spk (MIT). This recipe packages release v2.6.1.
 """
 
 [[source]]
 name = "spk"
-url = "https://github.com/Smech-Labs/spk/archive/refs/tags/v2.6.0.tar.gz"
-sha256 = "e1ff4e7d3ce85d81c3cb082d504afefa51c35a08c92817650a52e5f6625754f3"
+url = "https://github.com/Smech-Labs/spk/archive/refs/tags/v2.6.1.tar.gz"
+sha256 = "c6e2aec2ce4b6c550c9ecb95337117f5e240a636f2ec09e6820d9864b7370b4f"
 unpack_to = "."
 
 # Cargo project with one binary (src/main.rs) and no build.rs. Ur's cargo

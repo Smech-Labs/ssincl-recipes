@@ -1,0 +1,21 @@
+[recipe]
+name = "gpgme"
+version = "2.3.1"
+release = 1
+description = "Use GnuPG with web browser extensions"
+homepage = "https://gnupg.org/software/gpgme/"
+license_hint = "GPL-2.0-only AND LGPL and/or MIT"
+summary = """
+Use GnuPG with web browser extensions
+
+"""
+
+[[source]]
+name = "gpgme"
+url = "https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-2.3.1.tar.bz2"
+sha256 = "2bf94e0e677e5a8fc31f79dd323f91c5416b36fb851058bc1e8bce39f2642434"
+unpack_to = "."
+
+[build_deps]
+needed = ["gnupg2", "libassuan", "libgpg-error", "texinfo"]
+host_only = ["automake"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "xf86-input-wacom"
+version = "1.2.4"
+release = 1
+description = "X.Org X server -- Wacom input driver"
+homepage = "https://linuxwacom.github.io/"
+license_hint = "NOASSERTION"
+summary = """
+X.Org X server -- Wacom input driver
+
+"""
+
+[[source]]
+name = "xf86-input-wacom"
+url = "https://github.com/linuxwacom/xf86-input-wacom/releases/download/xf86-input-wacom-1.2.4/xf86-input-wacom-1.2.4.tar.bz2"
+sha256 = "cbc5fccda8994b9314e60da6933d8e5f901e4c3f208dd9fc09a611fe25b71a0d"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxi", "libxinerama", "libxrandr", "systemd", "xorg-server"]
+host_only = ["xutils-dev"]

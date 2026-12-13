@@ -1,0 +1,21 @@
+[recipe]
+name = "speexdsp"
+version = "1.2.1"
+release = 1
+description = "DSP library derived from speex"
+homepage = "https://www.speex.org/"
+license_hint = "BSD-3-Clause"
+summary = """
+DSP library derived from speex
+
+"""
+
+[[source]]
+name = "speexdsp"
+url = "https://gitlab.xiph.org/xiph/speexdsp/-/archive/SpeexDSP-1.2.1/speexdsp-SpeexDSP-1.2.1.tar.bz2"
+sha256 = "b36d4f16e42b7103b7fc3e4a8f98b6bf889dd1f70f65c2365af07be82844db29"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

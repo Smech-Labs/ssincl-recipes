@@ -1,0 +1,21 @@
+[recipe]
+name = "dnsmasq"
+version = "2.93"
+release = 1
+description = "Small caching DNS proxy and DHCP/TFTP server - system daemon"
+homepage = "https://www.thekelleys.org.uk/dnsmasq/doc.html"
+license_hint = "GPL-2.0-only"
+summary = """
+Small caching DNS proxy and DHCP/TFTP server - system daemon
+
+"""
+
+[[source]]
+name = "dnsmasq"
+url = "https://www.thekelleys.org.uk/dnsmasq/dnsmasq-2.93.tar.xz"
+sha256 = "0c00d4e5c97c8306e5fb932b348b34269c9c29a0e7df0e8e82958b407092bc19"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "gmp", "libidn2", "libnetfilter-conntrack", "nettle", "nftables"]
+host_only = ["gettext", "lua5.4"]

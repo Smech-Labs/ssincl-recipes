@@ -1,0 +1,21 @@
+[recipe]
+name = "libgit2"
+version = "1.9.7"
+release = 1
+description = "low-level Git library"
+homepage = "https://libgit2.github.com/"
+license_hint = "GPL-2.0-only"
+summary = """
+low-level Git library
+
+"""
+
+[[source]]
+name = "libgit2"
+url = "https://github.com/libgit2/libgit2/archive/v1.9.7.tar.gz"
+sha256 = "1a4fbe7589e814777ae76b64734ad80f4ecad22cd33a22682a2aaea4ae5375e7"
+unpack_to = "."
+
+[build_deps]
+needed = ["ca-certificates", "krb5", "libssh2", "llhttp", "openssl", "pcre2", "python3-defaults", "zlib"]
+host_only = ["cmake"]

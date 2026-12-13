@@ -1,0 +1,21 @@
+[recipe]
+name = "libplist"
+version = "2.8.1"
+release = 1
+description = "Library for handling Apple binary and XML property lists - development files"
+homepage = "https://www.libimobiledevice.org/"
+license_hint = "GPL-2.0-only"
+summary = """
+Library for handling Apple binary and XML property lists - development files
+
+"""
+
+[[source]]
+name = "libplist"
+url = "https://github.com/libimobiledevice/libplist/releases/download/2.8.1/libplist-2.8.1.tar.bz2"
+sha256 = "2a1792e5820e1657c173735fde75baeebd6dd967d2ac47be1e3891ddc64ebefa"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["autoconf-archive", "cython", "doxygen", "setuptools"]

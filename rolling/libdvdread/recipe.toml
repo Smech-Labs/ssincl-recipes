@@ -1,0 +1,21 @@
+[recipe]
+name = "libdvdread"
+version = "7.1.1"
+release = 1
+description = "library for reading DVDs (development)"
+homepage = "https://www.videolan.org/developers/libdvdnav.html"
+license_hint = "GPL-2.0-only"
+summary = """
+library for reading DVDs (development)
+
+"""
+
+[[source]]
+name = "libdvdread"
+url = "https://download.videolan.org/pub/videolan/libdvdread/6.1.3/libdvdread-6.1.3.tar.bz2"
+sha256 = "ce35454997a208cbe50e91232f0e73fb1ac3471965813a13b8730a8f18a15369"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["meson", "ninja-build"]

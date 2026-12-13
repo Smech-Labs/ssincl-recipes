@@ -1,0 +1,21 @@
+[recipe]
+name = "libsamplerate"
+version = "0.2.2"
+release = 1
+description = "Audio sample rate conversion library"
+homepage = "https://libsndfile.github.io/libsamplerate/"
+license_hint = "BSD-2-Clause"
+summary = """
+Audio sample rate conversion library
+
+"""
+
+[[source]]
+name = "libsamplerate"
+url = "https://github.com/libsndfile/libsamplerate/releases/download/0.2.2/libsamplerate-0.2.2.tar.xz"
+sha256 = "3258da280511d24b49d6b08615bbe824d0cacc9842b0e4caf11c52cf2b043893"
+unpack_to = "."
+
+[build_deps]
+needed = ["fftw3", "libsndfile"]
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "fprintd"
+version = "1.94.5"
+release = 1
+description = "D-Bus daemon for fingerprint reader access"
+homepage = "https://www.freedesktop.org/wiki/Software/fprint/fprintd"
+license_hint = "GPL-2.0-only"
+summary = """
+D-Bus daemon for fingerprint reader access
+
+"""
+
+[[source]]
+name = "fprintd"
+url = "https://gitlab.freedesktop.org/libfprint/fprintd/-/archive/v1.94.5/fprintd-v1.94.5.tar.gz"
+sha256 = "a026ef34c31b25975275cc29a5e4eba2b54524769672095a5228098a08acd82c"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib", "libfprint", "libxml2", "pam", "policykit-1", "pygobject", "python3-defaults", "systemd"]
+host_only = ["dbus-python", "meson", "pam-wrapper", "pycairo", "python-dbusmock"]

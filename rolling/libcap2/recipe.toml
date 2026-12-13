@@ -1,0 +1,21 @@
+[recipe]
+name = "libcap2"
+version = "2.78"
+release = 1
+description = "POSIX 1003.1e capabilities (library)"
+homepage = "https://sites.google.com/site/fullycapable/"
+license_hint = "NOASSERTION"
+summary = """
+POSIX 1003.1e capabilities (library)
+
+"""
+
+[[source]]
+name = "libcap2"
+url = "https://kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.78.tar.xz"
+sha256 = "0d621e562fd932ccf67b9660fb018e468a683d7b827541df27813228c996bb11"
+unpack_to = "."
+
+[build_deps]
+needed = ["pam"]
+host_only = ["gperf", "indent", "patchelf"]

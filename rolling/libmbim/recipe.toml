@@ -1,0 +1,21 @@
+[recipe]
+name = "libmbim"
+version = "1.34.0"
+release = 1
+description = "Support library to use the MBIM protocol"
+homepage = "https://www.freedesktop.org/wiki/Software/libmbim/"
+license_hint = "GPL-2.0-or-later AND LGPL-2.1-or-later"
+summary = """
+Support library to use the MBIM protocol
+
+"""
+
+[[source]]
+name = "libmbim"
+url = "https://gitlab.freedesktop.org/mobile-broadband/libmbim/-/archive/1.34.0/libmbim-1.34.0.tar.gz"
+sha256 = "55bb88df358f8a36b6e01e63877500d7c6420f5907d2d3101812b4912eabe08f"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib"]
+host_only = ["bash-completion", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "gtk-doc", "help2man", "meson"]

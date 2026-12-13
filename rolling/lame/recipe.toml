@@ -1,0 +1,21 @@
+[recipe]
+name = "lame"
+version = "4.1"
+release = 1
+description = "MP3 encoding library (frontend)"
+homepage = "https://lame.sourceforge.io/"
+license_hint = "LGPL-2-only"
+summary = """
+MP3 encoding library (frontend)
+
+"""
+
+[[source]]
+name = "lame"
+url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
+sha256 = "9e429838b6f7d222c1c8b13aba22adf51a3dbb5e85ef835a1a9dc3d17967bb11"
+unpack_to = "."
+
+[build_deps]
+needed = ["libsndfile", "mpg123", "ncurses"]
+host_only = ["x4d-icons"]

@@ -1,0 +1,20 @@
+[recipe]
+name = "xinit"
+version = "1.4.2"
+release = 1
+description = "X server initialisation tool"
+license_hint = "MIT and/or MIT-Open-Group"
+summary = """
+X server initialisation tool
+
+"""
+
+[[source]]
+name = "xinit"
+url = "https://www.x.org/releases/individual/app/xinit-1.4.2.tar.xz"
+sha256 = "b7d8dc8d22ef9f15985a10b606ee4f2aad6828befa437359934647e88d331f23"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11"]
+host_only = ["automake", "xorgproto", "xutils-dev"]

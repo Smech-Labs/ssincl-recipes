@@ -1,0 +1,21 @@
+[recipe]
+name = "libatasmart"
+version = "0.19"
+release = 1
+description = "ATA S.M.A.R.T. reading and parsing library"
+homepage = "http://0pointer.de/blog/projects/being-smart.html"
+license_hint = "NOASSERTION"
+summary = """
+ATA S.M.A.R.T. reading and parsing library
+
+"""
+
+[[source]]
+name = "libatasmart"
+url = "https://0pointer.de/public/libatasmart-0.19.tar.xz"
+sha256 = "61f0ea345f63d28ab2ff0dc352c22271661b66bf09642db3a4049ac9dbdb0f8d"
+unpack_to = "."
+
+[build_deps]
+needed = ["systemd"]
+host_only = []

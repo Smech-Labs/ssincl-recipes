@@ -1,0 +1,21 @@
+[recipe]
+name = "pciutils"
+version = "3.15.0"
+release = 1
+description = "PCI Utilities - utilities"
+homepage = "https://mj.ucw.cz/sw/pciutils/"
+license_hint = "GPL-2.0-only"
+summary = """
+PCI Utilities - utilities
+
+"""
+
+[[source]]
+name = "pciutils"
+url = "https://github.com/pciutils/pciutils/archive/refs/tags/v3.15.0.tar.gz"
+sha256 = "06f467642057599acf396bc17340452fac3308f1e08be19e0c32587e42d7017b"
+unpack_to = "."
+
+[build_deps]
+needed = ["kmod", "pciids", "systemd", "zlib"]
+host_only = []

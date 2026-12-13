@@ -1,0 +1,21 @@
+[recipe]
+name = "cyrus-sasl2"
+version = "2.1.28"
+release = 1
+description = "Cyrus SASL - administration programs for SASL users database"
+homepage = "https://www.cyrusimap.org/sasl/"
+license_hint = "Apache-1.0 and/or BSD-3-Clause"
+summary = """
+Cyrus SASL - administration programs for SASL users database
+
+"""
+
+[[source]]
+name = "cyrus-sasl2"
+url = "https://github.com/cyrusimap/cyrus-sasl/releases/download/cyrus-sasl-2.1.28/cyrus-sasl-2.1.28.tar.gz"
+sha256 = "7ccfc6abd01ed67c1a0924b353e526f1b766b21f42d4562ee635a8ebfc5bb38c"
+unpack_to = "."
+
+[build_deps]
+needed = ["groff", "krb5", "libxcrypt", "lmdb", "openldap", "openssl", "pam", "sqlite3"]
+host_only = ["chrpath", "db-defaults", "docbook-to-man", "heimdal", "libpod-pom-view-restructured-perl", "mysql-defaults", "postgresql-19", "sphinx"]

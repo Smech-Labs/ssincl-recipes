@@ -1,0 +1,21 @@
+[recipe]
+name = "qrencode"
+version = "4.1.1"
+release = 1
+description = "QR Code encoder into PNG image"
+homepage = "https://fukuchi.org/works/qrencode/index.html.en"
+license_hint = "LGPL-2.1-only"
+summary = """
+QR Code encoder into PNG image
+
+"""
+
+[[source]]
+name = "qrencode"
+url = "https://github.com/fukuchi/libqrencode/archive/refs/tags/v4.1.1.tar.gz"
+sha256 = "5385bc1b8c2f20f3b91d258bf8ccc8cf62023935df2d2676b5b67049f31a049c"
+unpack_to = "."
+
+[build_deps]
+needed = ["libpng", "sdl2-compat"]
+host_only = []

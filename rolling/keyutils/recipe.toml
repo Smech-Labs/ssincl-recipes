@@ -1,0 +1,21 @@
+[recipe]
+name = "keyutils"
+version = "1.6.3"
+release = 1
+description = "Linux Key Management Utilities"
+homepage = "https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git"
+license_hint = "NOASSERTION"
+summary = """
+Linux Key Management Utilities
+
+"""
+
+[[source]]
+name = "keyutils"
+url = "https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git/snapshot/keyutils-1.6.3.tar.gz"
+sha256 = "a61d5706136ae4c05bd48f86186bcfdbd88dd8bd5107e3e195c924cfc1b39bb4"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["lsb-release-minimal"]

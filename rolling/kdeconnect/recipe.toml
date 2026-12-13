@@ -1,0 +1,21 @@
+[recipe]
+name = "kdeconnect"
+version = "26.08.3"
+release = 1
+description = "connect smartphones to your desktop devices"
+homepage = "https://kdeconnect.kde.org"
+license_hint = "Apache-2.0 AND BSD-3-Clause AND CC-BY-SA-4.0 AND CC0-1.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later"
+summary = """
+connect smartphones to your desktop devices
+
+"""
+
+[[source]]
+name = "kdeconnect"
+url = "https://download.kde.org/stable/release-service/26.08.3/src/kdeconnect-kde-26.08.3.tar.xz"
+sha256 = "f554a190cc15039f12af14b1f4ccdb3754a308327623a750bc3f4f59b59239fd"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "extra-cmake-modules", "kcmutils", "kcolorscheme", "kcrash", "kdbusaddons", "kdeclarative", "kguiaddons", "ki18n", "kiconthemes", "kio", "kirigami", "kirigami-addons", "kitemmodels", "knotifications", "kpackage", "kpeople", "kservice", "kstatusnotifieritem", "kwidgetsaddons", "kwindowsystem", "libei", "libfakekey", "libplasma", "libx11", "libxkbcommon", "libxtst", "modemmanager-qt", "openssl", "pulseaudio-qt", "qqc2-desktop-style", "qt6-base", "qt6-connectivity", "qt6-declarative", "qt6-multimedia", "qt6-wayland", "solid", "wayland", "xauth", "xorg-server"]
+host_only = ["cmake", "gettext", "wayland-protocols"]

@@ -1,0 +1,20 @@
+[recipe]
+name = "xft"
+version = "2.3.6"
+release = 1
+description = "FreeType-based font drawing library for X"
+license_hint = "HPND-sell-variant"
+summary = """
+FreeType-based font drawing library for X
+
+"""
+
+[[source]]
+name = "xft"
+url = "https://www.x.org/releases/individual/lib/libXft-2.3.6.tar.xz"
+sha256 = "60a6e7319fc938bbb8d098c9bcc86031cc2327b5d086d3335fc5c76323c03022"
+unpack_to = "."
+
+[build_deps]
+needed = ["fontconfig", "libx11", "libxrender", "zlib"]
+host_only = ["libfreetype6-dev", "xutils-dev"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "smartmontools"
+version = "7.5"
+release = 1
+description = "control and monitor storage systems using S.M.A.R.T."
+homepage = "https://www.smartmontools.org/"
+license_hint = "GPL-2.0-only"
+summary = """
+control and monitor storage systems using S.M.A.R.T.
+
+"""
+
+[[source]]
+name = "smartmontools"
+url = "https://downloads.sourceforge.net/sourceforge/smartmontools/smartmontools-7.5.tar.gz"
+sha256 = "690b83ca331378da9ea0d9d61008c4b22dde391387b9bbad7f29387f2595f76e"
+unpack_to = "."
+
+[build_deps]
+needed = ["libcap-ng", "libselinux", "systemd"]
+host_only = ["autoconf", "automake", "freebsd-glue", "libcam-dev", "libusb2-dev"]

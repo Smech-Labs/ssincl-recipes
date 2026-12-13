@@ -1,0 +1,21 @@
+[recipe]
+name = "wayland"
+version = "1.26.0"
+release = 1
+description = "wayland compositor infrastructure - binary utilities"
+homepage = "https://wayland.freedesktop.org/"
+license_hint = "NOASSERTION"
+summary = """
+wayland compositor infrastructure - binary utilities
+
+"""
+
+[[source]]
+name = "wayland"
+url = "https://gitlab.freedesktop.org/wayland/wayland/-/releases/1.26.0/downloads/wayland-1.26.0.tar.xz"
+sha256 = "64176eaa46e4969903e286f8e5ef8331affc17fdf03ac9b58381d2b23162b7a3"
+unpack_to = "."
+
+[build_deps]
+needed = ["expat", "libffi", "libxml2"]
+host_only = ["meson"]

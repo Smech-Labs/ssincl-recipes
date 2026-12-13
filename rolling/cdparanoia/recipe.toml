@@ -1,0 +1,21 @@
+[recipe]
+name = "cdparanoia"
+version = "3.10.2"
+release = 1
+description = "audio extraction tool for sampling CDs"
+homepage = "https://www.xiph.org/paranoia/"
+license_hint = "GPL-2.0-only AND LGPL-2.1-only"
+summary = """
+audio extraction tool for sampling CDs
+
+"""
+
+[[source]]
+name = "cdparanoia"
+url = "https://downloads.xiph.org/releases/cdparanoia/cdparanoia-III-10.2.src.tgz"
+sha256 = "005db45ef4ee017f5c32ec124f913a0546e77014266c6a1c50df902a55fe64df"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["libcam-dev"]

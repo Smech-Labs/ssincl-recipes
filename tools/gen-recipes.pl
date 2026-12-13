@@ -195,6 +195,68 @@ sub candidates {
     return @c;
 }
 
+# ---- Alpine aports URL hints -------------------------------------------------------------------
+# Only the URL shape is taken from an APKBUILD `source=` line (and the Alpine version as a fallback);
+# the tarball is still downloaded and hashed here. No recipe, patch or checksum is copied.
+my $APORTS = $ENV{APORTS} // '/home/smech/ssincl/upstream/aports';
+my %AP;                                    # dir name => [pkgver, [url templates]]
+sub load_aports {
+    return if %AP;
+    for my $repo (qw(main community testing)) {
+        for my $f (glob("$APORTS/$repo/*/APKBUILD")) {
+            (my $d = $f) =~ s{.*/([^/]+)/APKBUILD$}{$1};
+            open(my $fh, '<', $f) or next; local $/; my $t = <$fh>; close $fh;
+            my %v;
+            while ($t =~ /^(\w+)=(["']?)([^\n"']*)\2\s*$/mg) { $v{$1} //= $3 }
+            next unless defined $v{pkgver};
+            my ($blk) = $t =~ /^source=(?:"([^"]*)"|'([^']*)')/ms; $blk //= ($t =~ /^source='([^']*)'/ms)[0];
+            next unless defined $blk;
+            my @u;
+            for my $tok (split /\s+/, $blk) {
+                $tok =~ s/^[^\s:]+::(?=https?:)//;                 # name::url
+                next unless $tok =~ m{^https?://};
+                next if $tok =~ /\.(patch|diff|asc|sig|sha\d*)$/;
+                push @u, $tok;
+            }
+            next unless @u;
+            $v{pkgname} //= $d;
+            $AP{$d} = [$v{pkgver}, [@u], {%v}];
+        }
+    }
+}
+sub ap_expand {
+    my ($u, $ver, $vars) = @_;
+    my %v = (%$vars, pkgver => $ver);
+    for (1..3) {
+        $u =~ s/\$\{(\w+)%%([^}]*)\}/my $x = $v{$1} \/\/ ''; my $p = $2; $p =~ s{\*}{.*}g; $x =~ s{$p$}{}; $x/ge;
+        $u =~ s/\$\{(\w+)%([^}]*)\}/my $x = $v{$1} \/\/ ''; my $p = $2; $p =~ s{\*}{.*?}g; $x =~ s{$p$}{}; $x/ge;
+        $u =~ s/\$\{(\w+)\}/$v{$1} \/\/ ''/ge;
+        $u =~ s/\$(\w+)/$v{$1} \/\/ ''/ge;
+    }
+    return $u;
+}
+sub aports_candidates {
+    my @names = grep { defined && length } @_[0,1];
+    my $v = $_[2];
+    load_aports();
+    my (%seen, @c);
+    for my $n (@names) {
+        (my $a = $n) =~ s/^lib(?=[a-z])//; (my $b = $n) =~ s/-?\d+(\.\d+)*$//;
+        for my $k ($n, $a, $b, "lib$n") {
+            my $e = $AP{$k} or next;
+            for my $ver ($v, $e->[0]) {
+                for my $t (@{ $e->[1] }) {
+                    my $u = ap_expand($t, $ver, $e->[2]);
+                    next if $u =~ /\$|\{/;
+                    push @c, $u unless $seen{$u}++;
+                }
+            }
+        }
+    }
+    return @c;
+}
+# ------------------------------------------------------------------------------------------------
+
 sub pypi {
     my ($n, $v) = @_;
     my $p;
@@ -449,7 +511,7 @@ TARGET: for my $n (@targets) {
             my ($purl, $psha) = pypi($deb, $v);
             if ($purl) { $url = $purl; $sha = $psha; download_and_hash($purl, $tmp) or ($url = undef) }
             unless ($url) {
-                for my $c (candidates($deb, $v, $home)) {
+                for my $c (candidates($deb, $v, $home), aports_candidates($deb, $n, $v)) {
                     next unless http_ok($c);
                     my $h = download_and_hash($c, $tmp) or next;
                     ($url, $sha) = ($c, $h);

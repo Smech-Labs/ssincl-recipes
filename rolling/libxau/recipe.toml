@@ -1,0 +1,20 @@
+[recipe]
+name = "libxau"
+version = "1.0.11"
+release = 1
+description = "X11 authorisation library"
+license_hint = "MIT-Open-Group"
+summary = """
+X11 authorisation library
+
+"""
+
+[[source]]
+name = "libxau"
+url = "https://www.x.org/releases/individual/lib/libXau-1.0.11.tar.xz"
+sha256 = "f3fa3282f5570c3f6bd620244438dbfbdd580fc80f02f549587a0f8ab329bbeb"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["xorgproto", "xutils-dev"]

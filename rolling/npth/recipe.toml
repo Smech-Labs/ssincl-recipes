@@ -1,0 +1,21 @@
+[recipe]
+name = "npth"
+version = "1.8"
+release = 1
+description = "replacement for GNU Pth using system threads"
+homepage = "https://www.gnupg.org/"
+license_hint = "LGPL-2.1-only"
+summary = """
+replacement for GNU Pth using system threads
+
+"""
+
+[[source]]
+name = "npth"
+url = "https://gnupg.org/ftp/gcrypt/npth/npth-1.8.tar.bz2"
+sha256 = "8bd24b4f23a3065d6e5b26e98aba9ce783ea4fd781069c1b35d149694e90ca3e"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

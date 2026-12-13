@@ -1,0 +1,21 @@
+[recipe]
+name = "klibc"
+version = "2.0.14"
+release = 1
+description = "minimal libc subset for use with initramfs"
+homepage = "https://git.kernel.org/cgit/libs/klibc/klibc.git"
+license_hint = "NOASSERTION"
+summary = """
+minimal libc subset for use with initramfs
+
+"""
+
+[[source]]
+name = "klibc"
+url = "https://git.kernel.org/pub/scm/libs/klibc/klibc.git/snapshot/klibc-2.0.14.tar.gz"
+sha256 = "532a2581cef61f802b2abd11cfd731e3551fed69e25415c7e21c9ece4fe61dca"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["linux", "m4"]

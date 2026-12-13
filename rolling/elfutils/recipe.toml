@@ -1,0 +1,21 @@
+[recipe]
+name = "elfutils"
+version = "0.197"
+release = 1
+description = "collection of utilities to handle ELF objects"
+homepage = "https://sourceware.org/elfutils/"
+license_hint = "GPL-2.0-only AND LGPL-3-only"
+summary = """
+collection of utilities to handle ELF objects
+
+"""
+
+[[source]]
+name = "elfutils"
+url = "https://sourceware.org/elfutils/ftp/0.197/elfutils-0.197.tar.bz2"
+sha256 = "1fdf525f22dcf796d99a99ba3ea00a1f7b1ae5421bc62e8443a708920b99b904"
+unpack_to = "."
+
+[build_deps]
+needed = ["bzip2", "curl", "glibc", "json-c", "libarchive", "sqlite3", "xz", "zlib", "zstd"]
+host_only = ["autoconf", "automake", "bison", "flex", "gawk", "gettext", "libmicrohttpd", "lsb-release-minimal", "m4"]

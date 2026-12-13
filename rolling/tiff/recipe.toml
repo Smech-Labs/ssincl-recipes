@@ -1,0 +1,21 @@
+[recipe]
+name = "tiff"
+version = "4.7.2"
+release = 1
+description = "Tag Image File Format (TIFF) library"
+homepage = "https://libtiff.gitlab.io/libtiff/"
+license_hint = "libtiff"
+summary = """
+Tag Image File Format (TIFF) library
+
+"""
+
+[[source]]
+name = "tiff"
+url = "https://download.osgeo.org/libtiff/tiff-4.7.2.tar.gz"
+sha256 = "672bd7d10aee4606171afb864f3570b83340f6a33e2c186dc0512f7145ffdf6a"
+unpack_to = "."
+
+[build_deps]
+needed = ["freeglut", "jbigkit", "lerc", "libdeflate", "libglu", "libjpeg-turbo", "libwebp", "libxi", "xz", "zlib", "zstd"]
+host_only = ["sphinx"]

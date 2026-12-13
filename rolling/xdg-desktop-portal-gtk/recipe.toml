@@ -1,0 +1,21 @@
+[recipe]
+name = "xdg-desktop-portal-gtk"
+version = "1.15.3"
+release = 1
+description = "GTK+/GNOME portal backend for xdg-desktop-portal"
+homepage = "https://flatpak.org/"
+license_hint = "LGPL-2.1-only"
+summary = """
+GTK+/GNOME portal backend for xdg-desktop-portal
+
+"""
+
+[[source]]
+name = "xdg-desktop-portal-gtk"
+url = "https://github.com/flatpak/xdg-desktop-portal-gtk/releases/download/1.15.3/xdg-desktop-portal-gtk-1.15.3.tar.xz"
+sha256 = "47a3743d2419a8601e691db37e85bb5fac5ae4b26842177065cd5f22ada23b37"
+unpack_to = "."
+
+[build_deps]
+needed = ["fontconfig", "glib", "gsettings-desktop-schemas", "gtk3", "xdg-desktop-portal"]
+host_only = ["meson", "xmlto"]

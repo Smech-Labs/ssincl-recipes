@@ -1,0 +1,21 @@
+[recipe]
+name = "pinentry"
+version = "1.3.3"
+release = 1
+description = "Qt-based PIN or pass-phrase entry dialog for GnuPG"
+homepage = "https://www.gnupg.org/related_software/pinentry/"
+license_hint = "GPL-2.0-only"
+summary = """
+Qt-based PIN or pass-phrase entry dialog for GnuPG
+
+"""
+
+[[source]]
+name = "pinentry"
+url = "https://gnupg.org/ftp/gcrypt/pinentry/pinentry-1.3.3.tar.bz2"
+sha256 = "c2970f16d6afb66ecddfca767d743936c86239bff936eed7fd7597a678414b63"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib", "kguiaddons", "kwindowsystem", "libassuan", "libgpg-error", "libsecret", "ncurses", "qt6-base", "texinfo"]
+host_only = ["fltk1.4", "gcr", "m4"]

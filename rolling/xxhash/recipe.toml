@@ -1,0 +1,21 @@
+[recipe]
+name = "xxhash"
+version = "0.8.3"
+release = 1
+description = "Extremely fast hash algorithm"
+homepage = "https://cyan4973.github.io/xxHash"
+license_hint = "BSD-2-Clause"
+summary = """
+Extremely fast hash algorithm
+
+"""
+
+[[source]]
+name = "xxhash"
+url = "https://github.com/Cyan4973/xxHash/archive/v0.8.3.tar.gz"
+sha256 = "aae608dfe8213dfd05d909a57718ef82f30722c392344583d3f39050c7f29a80"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "libgpg-error"
+version = "1.62"
+release = 1
+description = "GnuPG development runtime library (executable tools)"
+homepage = "https://www.gnupg.org/related_software/libgpg-error/"
+license_hint = "GPL-2.0-only"
+summary = """
+GnuPG development runtime library (executable tools)
+
+"""
+
+[[source]]
+name = "libgpg-error"
+url = "https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2"
+sha256 = "d83366a8b18ed79fcd8225bf5711bf7091edde40728b6a490b8ad0a7c012efd7"
+unpack_to = "."
+
+[build_deps]
+needed = ["texinfo"]
+host_only = ["automake", "gettext"]

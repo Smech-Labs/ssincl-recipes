@@ -1,0 +1,21 @@
+[recipe]
+name = "db"
+version = "5.3.28"
+release = 1
+description = "Berkeley v5.3 Database Documentation [html]"
+homepage = "http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/overview/index.html"
+license_hint = "BSD-3-Clause and/or Sleepycat"
+summary = """
+Berkeley v5.3 Database Documentation [html]
+
+"""
+
+[[source]]
+name = "db"
+url = "https://download.oracle.com/berkeley-db/db-5.3.28.tar.gz"
+sha256 = "e0a992d740709892e81f9d93f06daf305cf73fb81b545afe72478043172c3628"
+unpack_to = "."
+
+[build_deps]
+needed = ["procps"]
+host_only = ["tcltk-defaults"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "plymouth"
+version = "26.134.222"
+release = 1
+description = "boot animation, logger and I/O multiplexer"
+homepage = "https://www.freedesktop.org/wiki/Software/Plymouth"
+license_hint = "GPL-2.0-only"
+summary = """
+boot animation, logger and I/O multiplexer
+
+"""
+
+[[source]]
+name = "plymouth"
+url = "https://www.freedesktop.org/software/plymouth/releases/plymouth-26.134.222.tar.xz"
+sha256 = "6ee1068216c5047923fabf0f6aa583e9d77cab383077358df3fc22f2ee398bb0"
+unpack_to = "."
+
+[build_deps]
+needed = ["cairo", "docbook-xsl", "freetype", "gtk3", "libdrm", "libevdev", "libpng", "libxslt", "pango", "systemd"]
+host_only = ["meson"]

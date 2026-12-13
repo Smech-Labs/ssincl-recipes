@@ -1,0 +1,21 @@
+[recipe]
+name = "aom"
+version = "3.14.1"
+release = 1
+description = "AV1 Video Codec Library"
+homepage = "https://aomedia.googlesource.com/aom/"
+license_hint = "BSD-2-Clause"
+summary = """
+AV1 Video Codec Library
+
+"""
+
+[[source]]
+name = "aom"
+url = "https://storage.googleapis.com/aom-releases/libaom-3.14.1.tar.gz"
+sha256 = "44bf90dbd23e734d50e70a8c41c285193922938bd0d3bc2ee56764d181d55ef5"
+unpack_to = "."
+
+[build_deps]
+needed = ["ffmpeg", "libyuv"]
+host_only = ["bc", "cmake", "libwebm", "nasm"]

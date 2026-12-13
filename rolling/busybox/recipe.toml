@@ -1,0 +1,21 @@
+[recipe]
+name = "busybox"
+version = "1.38.0"
+release = 1
+description = "Tiny utilities for small and embedded systems"
+homepage = "http://www.busybox.net"
+license_hint = "GPL-2.0-only"
+summary = """
+Tiny utilities for small and embedded systems
+
+"""
+
+[[source]]
+name = "busybox"
+url = "https://busybox.net/downloads/busybox-1.38.0.tar.bz2"
+sha256 = "34f9ea6ff8636f2c9241153b9114eefa9e65674a45318ae1ef95bb5f31c53bb2"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["zip"]

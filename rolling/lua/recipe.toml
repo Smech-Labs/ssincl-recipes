@@ -1,0 +1,21 @@
+[recipe]
+name = "lua"
+version = "5.5.1"
+release = 1
+description = "Simple, extensible, embeddable programming language"
+homepage = "http://www.lua.org"
+license_hint = "NOASSERTION"
+summary = """
+Simple, extensible, embeddable programming language
+
+"""
+
+[[source]]
+name = "lua"
+url = "https://www.lua.org/ftp/lua-5.5.1.tar.gz"
+sha256 = "1c4b4068d67061f2a2231ad2b5422e77acea1487ea9890f6320af614f4373dce"
+unpack_to = "."
+
+[build_deps]
+needed = ["readline"]
+host_only = []

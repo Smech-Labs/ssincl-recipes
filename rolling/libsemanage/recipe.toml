@@ -1,0 +1,21 @@
+[recipe]
+name = "libsemanage"
+version = "3.12"
+release = 1
+description = "SELinux policy management library"
+homepage = "https://selinuxproject.github.io/"
+license_hint = "LGPL-2.1-only"
+summary = """
+SELinux policy management library
+
+"""
+
+[[source]]
+name = "libsemanage"
+url = "https://github.com/SELinuxProject/selinux/releases/download/3.11/libsemanage-3.11.tar.gz"
+sha256 = "e76160286bbfb0821602c6c0c3220ebcf366ad3246d3b9d0a0fbefcd35e86043"
+unpack_to = "."
+
+[build_deps]
+needed = ["audit", "bzip2", "libselinux", "libsepol", "python3-defaults"]
+host_only = ["bison", "cunit", "file", "flex", "gem2deb", "secilc", "swig"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "libdvdnav"
+version = "7.0.0"
+release = 1
+description = "DVD navigation library"
+homepage = "https://www.videolan.org/developers/libdvdnav.html"
+license_hint = "GPL-2.0-only"
+summary = """
+DVD navigation library
+
+"""
+
+[[source]]
+name = "libdvdnav"
+url = "https://download.videolan.org/pub/videolan/libdvdnav/6.1.1/libdvdnav-6.1.1.tar.bz2"
+sha256 = "c191a7475947d323ff7680cf92c0fb1be8237701885f37656c64d04e98d18d48"
+unpack_to = "."
+
+[build_deps]
+needed = ["libdvdread"]
+host_only = ["meson", "ninja-build"]

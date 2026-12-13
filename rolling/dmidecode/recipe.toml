@@ -1,0 +1,21 @@
+[recipe]
+name = "dmidecode"
+version = "3.7"
+release = 1
+description = "SMBIOS/DMI table decoder"
+homepage = "https://nongnu.org/dmidecode/"
+license_hint = "GPL-2.0-only"
+summary = """
+SMBIOS/DMI table decoder
+
+"""
+
+[[source]]
+name = "dmidecode"
+url = "https://download.savannah.gnu.org/releases/dmidecode/dmidecode-3.7.tar.xz"
+sha256 = "2c3aed12c85a1e6a9410d406d5e417c455466dc1bc7c89278bb32cf7cad91e8a"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

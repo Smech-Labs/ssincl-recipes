@@ -1,0 +1,21 @@
+[recipe]
+name = "libselinux"
+version = "3.12"
+release = 1
+description = "SELinux runtime shared libraries"
+homepage = "https://selinuxproject.github.io/"
+license_hint = "NOASSERTION"
+summary = """
+SELinux runtime shared libraries
+
+"""
+
+[[source]]
+name = "libselinux"
+url = "https://github.com/SELinuxProject/selinux/releases/download/3.11/libselinux-3.11.tar.gz"
+sha256 = "73d419c6e20e874adaa4019372cbd097eecf4d276e13f27ec5e67d35c0bd203c"
+unpack_to = "."
+
+[build_deps]
+needed = ["libsepol", "pcre2", "python3-defaults"]
+host_only = ["file", "python-build", "python-pip", "setuptools", "swig"]

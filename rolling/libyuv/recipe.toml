@@ -1,0 +1,21 @@
+[recipe]
+name = "libyuv"
+version = "0.0.1991.20261209"
+release = 1
+description = "Library for YUV scaling (shared library)"
+homepage = "https://chromium.googlesource.com/libyuv/libyuv/"
+license_hint = "NOASSERTION"
+summary = """
+Library for YUV scaling (shared library)
+
+"""
+
+[[source]]
+name = "libyuv"
+url = "https://chromium.googlesource.com/libyuv/libyuv/+archive/0ec9f68d82634f6f3414aaaf780e03f9edf002b3.tar.gz"
+sha256 = "7fd909aaa2024a076fd862ab900d590f69758db14b312c9643152cec813b70a8"
+unpack_to = "."
+
+[build_deps]
+needed = ["libjpeg-turbo"]
+host_only = ["cmake", "googletest"]

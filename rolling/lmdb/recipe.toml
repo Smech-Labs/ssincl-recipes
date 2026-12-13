@@ -1,0 +1,21 @@
+[recipe]
+name = "lmdb"
+version = "0.9.35"
+release = 1
+description = "Lightning Memory-Mapped Database shared library"
+homepage = "https://symas.com/mdb/"
+license_hint = "NOASSERTION"
+summary = """
+Lightning Memory-Mapped Database shared library
+
+"""
+
+[[source]]
+name = "lmdb"
+url = "https://git.openldap.org/openldap/openldap/-/archive/LMDB_0.9.35/openldap-LMDB_0.9.35.tar.gz"
+sha256 = "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["doxygen"]

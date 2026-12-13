@@ -1,0 +1,20 @@
+[recipe]
+name = "libwacom"
+version = "2.20.0"
+release = 1
+description = "Wacom model feature query library"
+license_hint = "HPND-sell-variant"
+summary = """
+Wacom model feature query library
+
+"""
+
+[[source]]
+name = "libwacom"
+url = "https://github.com/linuxwacom/libwacom/archive/libwacom-2.20.0/libwacom-2.20.0.tar.gz"
+sha256 = "aad76712118a522133e90ad701b92a7c30b0334c459b8174777e4b31aab00ba7"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib", "libevdev", "libgudev", "libxml2", "systemd"]
+host_only = ["meson", "pytest", "python-libevdev", "pyudev"]

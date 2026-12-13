@@ -1,0 +1,21 @@
+[recipe]
+name = "libedit"
+version = "3.1-20260512"
+release = 1
+description = "BSD editline and history libraries"
+homepage = "https://www.thrysoee.dk/editline/"
+license_hint = "MIT"
+summary = """
+BSD editline and history libraries
+
+"""
+
+[[source]]
+name = "libedit"
+url = "https://github.com/microsoft/edit/archive/refs/tags/v2.0.0.tar.gz"
+sha256 = "f35da309c5f3d92b10e5c4b2267e4d5e29d809b2aa460e80326b11f7feba72a5"
+unpack_to = "."
+
+[build_deps]
+needed = ["groff", "libbsd", "ncurses"]
+host_only = []

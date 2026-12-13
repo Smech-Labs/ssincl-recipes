@@ -1,0 +1,21 @@
+[recipe]
+name = "vulkan-loader"
+version = "1.4.363.0"
+release = 1
+description = "Vulkan loader library"
+homepage = "https://github.com/KhronosGroup/Vulkan-Loader"
+license_hint = "Apache-2.0 AND CC-BY-4.0 AND HPND-Kevlin-Henney AND MIT AND MIT-Khronos-old"
+summary = """
+Vulkan loader library
+
+"""
+
+[[source]]
+name = "vulkan-loader"
+url = "https://github.com/khronosgroup/vulkan-loader/archive/refs/tags/v1.4.360.tar.gz"
+sha256 = "be04a1332e19a1497ccf36073957c3edc220fa141c3fd3d202594218225398b1"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxcb", "libxrandr", "python3-defaults", "wayland"]
+host_only = ["cmake", "googletest", "llvm-defaults", "pyparsing"]

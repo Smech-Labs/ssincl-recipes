@@ -1,0 +1,20 @@
+[recipe]
+name = "xauth"
+version = "1.1.2"
+release = 1
+description = "X authentication utility"
+license_hint = "MIT-Open-Group"
+summary = """
+X authentication utility
+
+"""
+
+[[source]]
+name = "xauth"
+url = "https://www.x.org/releases/individual/app/xauth-1.1.2.tar.xz"
+sha256 = "78ba6afd19536ced1dddb3276cba6e9555a211b468a06f95f6a97c62ff8ee200"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxext", "libxmu"]
+host_only = ["xutils-dev"]

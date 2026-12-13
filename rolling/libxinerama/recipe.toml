@@ -1,0 +1,20 @@
+[recipe]
+name = "libxinerama"
+version = "1.1.4"
+release = 1
+description = "X11 Xinerama extension library"
+license_hint = "MIT-Open-Group"
+summary = """
+X11 Xinerama extension library
+
+"""
+
+[[source]]
+name = "libxinerama"
+url = "https://www.x.org/releases/individual/lib/libXinerama-1.1.6.tar.xz"
+sha256 = "d00fc1599c303dc5cbc122b8068bdc7405d6fcb19060f4597fc51bd3a8be51d7"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxext"]
+host_only = ["xorgproto", "xutils-dev"]

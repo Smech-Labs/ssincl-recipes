@@ -1,0 +1,21 @@
+[recipe]
+name = "dracut"
+version = "113"
+release = 1
+description = "Initramfs generator using udev"
+homepage = "https://dracut-ng.github.io/"
+license_hint = "GPL-2.0-only"
+summary = """
+Initramfs generator using udev
+
+"""
+
+[[source]]
+name = "dracut"
+url = "https://github.com/dracut-ng/dracut/archive/refs/tags/113.tar.gz"
+sha256 = "a476ed20c8675ab6fd760a8210b2393afca0321d411747f3976f54fbb4b436b3"
+unpack_to = "."
+
+[build_deps]
+needed = ["kmod", "rust-threecpio", "systemd"]
+host_only = ["asciidoctor", "bash-completion", "cpio", "golang-mvdan-sh", "shellcheck"]

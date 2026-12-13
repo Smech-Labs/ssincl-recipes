@@ -1,0 +1,21 @@
+[recipe]
+name = "xkeyboard-config"
+version = "2.48"
+release = 1
+description = "X Keyboard Extension (XKB) configuration data"
+homepage = "https://www.freedesktop.org/Software/XKeyboardConfig"
+license_hint = "HPND-sell-variant and/or MIT-Open-Group"
+summary = """
+X Keyboard Extension (XKB) configuration data
+
+"""
+
+[[source]]
+name = "xkeyboard-config"
+url = "https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/archive/xkeyboard-config-2.48/xkeyboard-config-xkeyboard-config-2.48.tar.gz"
+sha256 = "1e304d3c7a74bfbad0bae16b25d4c2b2eda06714b988953607a06cc013bf3077"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["meson"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "openexr"
+version = "3.4.16"
+release = 1
+description = "command-line tools for the OpenEXR image format"
+homepage = "https://www.openexr.com"
+license_hint = "BSD-3-Clause"
+summary = """
+command-line tools for the OpenEXR image format
+
+"""
+
+[[source]]
+name = "openexr"
+url = "https://github.com/AcademySoftwareFoundation/openexr/archive/v3.4.16.tar.gz"
+sha256 = "ce9e77b8d5ab5a7329c8bba784144b5e3e733c22affb943c7af69f24fdb9634f"
+unpack_to = "."
+
+[build_deps]
+needed = ["imath", "libdeflate", "openjph", "zlib"]
+host_only = ["cmake"]

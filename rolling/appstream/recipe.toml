@@ -1,0 +1,21 @@
+[recipe]
+name = "appstream"
+version = "1.2.3"
+release = 1
+description = "Software component metadata management"
+homepage = "https://www.freedesktop.org/wiki/Distributions/AppStream/"
+license_hint = "NOASSERTION"
+summary = """
+Software component metadata management
+
+"""
+
+[[source]]
+name = "appstream"
+url = "https://www.freedesktop.org/software/appstream/releases/AppStream-1.2.3.tar.xz"
+sha256 = "8daa01a4d66c73f036aa92af9bf76abfe8408eaa76fcda6ca54fa8ef5b93ed17"
+unpack_to = "."
+
+[build_deps]
+needed = ["cairo", "curl", "docbook-xsl", "fontconfig", "glib", "libfyaml", "libxml2", "libxmlb", "libxslt", "pango", "qt6-base", "snowball", "systemd", "wayland"]
+host_only = ["bash-completion", "gettext", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "gperf", "highlight.js", "itstool", "meson", "rust-blake3", "vala", "vips"]

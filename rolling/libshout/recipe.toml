@@ -1,0 +1,21 @@
+[recipe]
+name = "libshout"
+version = "2.4.6"
+release = 1
+description = "MP3/Ogg Vorbis broadcast streaming library"
+homepage = "https://www.icecast.org/"
+license_hint = "LGPL-2-only"
+summary = """
+MP3/Ogg Vorbis broadcast streaming library
+
+"""
+
+[[source]]
+name = "libshout"
+url = "https://downloads.xiph.org/releases/libshout/libshout-2.4.6.tar.gz"
+sha256 = "39cbd4f0efdfddc9755d88217e47f8f2d7108fa767f9d58a2ba26a16d8f7c910"
+unpack_to = "."
+
+[build_deps]
+needed = ["libogg", "libtheora", "libvorbis", "openssl", "speex"]
+host_only = []

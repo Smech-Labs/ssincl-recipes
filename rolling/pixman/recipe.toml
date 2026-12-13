@@ -1,0 +1,21 @@
+[recipe]
+name = "pixman"
+version = "0.46.4"
+release = 1
+description = "pixel-manipulation library for X and cairo"
+homepage = "http://pixman.org/"
+license_hint = "NOASSERTION"
+summary = """
+pixel-manipulation library for X and cairo
+
+"""
+
+[[source]]
+name = "pixman"
+url = "https://xorg.freedesktop.org/releases/individual/lib/pixman-0.46.4.tar.xz"
+sha256 = "a098c33924754ad43f981b740f6d576c70f9ed1006e12221b1845431ebce1239"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["meson"]

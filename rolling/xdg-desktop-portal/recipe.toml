@@ -1,0 +1,21 @@
+[recipe]
+name = "xdg-desktop-portal"
+version = "1.22.1"
+release = 1
+description = "desktop integration portal for Flatpak and Snap"
+homepage = "https://flatpak.github.io/xdg-desktop-portal/"
+license_hint = "LGPL-2.1-only"
+summary = """
+desktop integration portal for Flatpak and Snap
+
+"""
+
+[[source]]
+name = "xdg-desktop-portal"
+url = "https://github.com/flatpak/xdg-desktop-portal/releases/download/1.22.1/xdg-desktop-portal-1.22.1.tar.xz"
+sha256 = "d4879ddb3d65ff1a8f19187497e6f13dc5d267bcac404a5d501218be355753d3"
+unpack_to = "."
+
+[build_deps]
+needed = ["bubblewrap", "dbus", "fuse3", "gdk-pixbuf", "glib", "gst-plugins-base", "gst-plugins-good", "gstreamer", "json-glib", "libcap2", "libgudev", "librsvg", "pipewire", "procps", "pygobject", "python3-defaults", "systemd"]
+host_only = ["dbus-python", "flatpak", "geoclue-2.0", "meson", "pytest", "python-dbusmock", "python-docutils", "umockdev"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "xapian-core"
+version = "1.4.33"
+release = 1
+description = "Core Xapian documentation"
+homepage = "https://xapian.org/"
+license_hint = "GPL-2.0-only"
+summary = """
+Core Xapian documentation
+
+"""
+
+[[source]]
+name = "xapian-core"
+url = "https://oligarchy.co.uk/xapian/1.4.33/xapian-core-1.4.33.tar.xz"
+sha256 = "615d97f14a598e415047b1337eae9cacaeed4a7601a8d20663b514e01a0ae119"
+unpack_to = "."
+
+[build_deps]
+needed = ["dpkg", "util-linux", "zlib"]
+host_only = []

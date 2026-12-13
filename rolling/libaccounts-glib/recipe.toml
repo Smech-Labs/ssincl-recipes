@@ -1,0 +1,21 @@
+[recipe]
+name = "libaccounts-glib"
+version = "1.27"
+release = 1
+description = "Accounts database access - shared library"
+homepage = "https://gitlab.com/accounts-sso/libaccounts-glib"
+license_hint = "LGPL-2.1-only"
+summary = """
+Accounts database access - shared library
+
+"""
+
+[[source]]
+name = "libaccounts-glib"
+url = "https://gitlab.com/accounts-sso/libaccounts-glib/-/archive/VERSION_1.27/libaccounts-glib-VERSION_1.27.tar.gz"
+sha256 = "a8407a5897a2e425ea1aa955ecf88485dd2fd417919de275b27c781a5d0637a5"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "glib", "libxml2", "pygobject", "sqlite3", "xauth", "xorg-server"]
+host_only = ["check", "dbus-test-runner", "gir1.2-gio-2.0-dev", "gir1.2-giounix-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "gtk-doc", "meson", "vala"]

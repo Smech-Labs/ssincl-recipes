@@ -1,0 +1,21 @@
+[recipe]
+name = "libvdpau"
+version = "1.5"
+release = 1
+description = "Video Decode and Presentation API for Unix (libraries)"
+homepage = "https://www.freedesktop.org/wiki/Software/VDPAU/"
+license_hint = "NOASSERTION"
+summary = """
+Video Decode and Presentation API for Unix (libraries)
+
+"""
+
+[[source]]
+name = "libvdpau"
+url = "https://gitlab.freedesktop.org/vdpau/libvdpau/-/archive/1.5/libvdpau-1.5.tar.gz"
+sha256 = "66490802f30426d30ff9e8af35263bbbbaa23b52d0a2d797d06959c3d19638fd"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxext"]
+host_only = ["meson", "xorgproto"]

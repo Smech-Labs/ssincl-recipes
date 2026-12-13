@@ -1,0 +1,21 @@
+[recipe]
+name = "qca2"
+version = "2.3.12"
+release = 1
+description = "API documentation for the Qt Cryptographic Architecture"
+homepage = "https://userbase.kde.org/QCA"
+license_hint = "LGPL-2.1-only"
+summary = """
+API documentation for the Qt Cryptographic Architecture
+
+"""
+
+[[source]]
+name = "qca2"
+url = "https://download.kde.org/stable/qca/2.3.12/qca-2.3.12.tar.xz"
+sha256 = "d4a2b3aa0272d73ea0c4cd2140960177fa34ddc2030e59a48ecfb80c757572c3"
+unpack_to = "."
+
+[build_deps]
+needed = ["ca-certificates", "cyrus-sasl2", "gnupg2", "openssl", "qt6-5compat", "qt6-base", "qtbase-opensource-src"]
+host_only = ["cmake", "pkg-kde-tools"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "xdg-user-dirs"
+version = "0.20"
+release = 1
+description = "tool to manage well known user directories"
+homepage = "https://www.freedesktop.org/wiki/Software/xdg-user-dirs"
+license_hint = "GPL-2.0-only"
+summary = """
+tool to manage well known user directories
+
+"""
+
+[[source]]
+name = "xdg-user-dirs"
+url = "https://user-dirs.freedesktop.org/releases/xdg-user-dirs-0.20.tar.xz"
+sha256 = "b8e34286278f4fef3e1bfe9685c395ccc0eb50c14d3a2fb4953dd00fbfd3af39"
+unpack_to = "."
+
+[build_deps]
+needed = ["docbook-xml", "docbook-xsl", "libxslt", "systemd"]
+host_only = ["meson"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "upower"
+version = "1.91.5"
+release = 1
+description = "abstraction for power management"
+homepage = "https://upower.freedesktop.org/"
+license_hint = "GPL-2.0-only"
+summary = """
+abstraction for power management
+
+"""
+
+[[source]]
+name = "upower"
+url = "https://gitlab.freedesktop.org/upower/upower/-/archive/v1.91.5/upower-v1.91.5.tar.bz2"
+sha256 = "c465a1c7fc05d00ac2bc7321c19b9b7e479410d8392bd7eb3e714275729629fd"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib", "libgudev", "libimobiledevice", "libxslt", "policykit-1", "systemd"]
+host_only = ["gettext", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "gtk-doc", "meson"]

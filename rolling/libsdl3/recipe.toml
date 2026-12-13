@@ -1,0 +1,21 @@
+[recipe]
+name = "libsdl3"
+version = "3.4.22"
+release = 1
+description = "Simple DirectMedia Layer, version 3"
+homepage = "https://www.libsdl.org/"
+license_hint = "Zlib"
+summary = """
+Simple DirectMedia Layer, version 3
+
+"""
+
+[[source]]
+name = "libsdl3"
+url = "https://github.com/libsdl-org/SDL/releases/download/release-3.4.22/SDL3-3.4.22.tar.gz"
+sha256 = "60311d7eb782ba4db8dcf29c01c25e04071973a464a31dd96016dcdbe3ec9427"
+unpack_to = "."
+
+[build_deps]
+needed = ["alsa-lib", "dbus", "fribidi", "ibus", "libdecor-0", "libdrm", "libglvnd", "libthai", "liburing", "libx11", "libxcursor", "libxext", "libxfixes", "libxi", "libxinerama", "libxkbcommon", "libxrandr", "libxss", "libxt", "libxtst", "libxv", "libxxf86vm", "mesa", "pipewire", "pulseaudio", "systemd", "vulkan-loader", "wayland"]
+host_only = ["cmake", "dpkg-build-api", "glslang", "ninja-build", "sndio", "vim", "wayland-protocols"]

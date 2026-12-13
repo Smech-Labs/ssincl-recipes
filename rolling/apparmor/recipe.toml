@@ -1,0 +1,21 @@
+[recipe]
+name = "apparmor"
+version = "5.0.2"
+release = 1
+description = "user-space parser utility for AppArmor"
+homepage = "https://apparmor.net/"
+license_hint = "GPL-2.0-only"
+summary = """
+user-space parser utility for AppArmor
+
+"""
+
+[[source]]
+name = "apparmor"
+url = "https://gitlab.com/apparmor/apparmor/-/archive/v5.0.2/apparmor-v5.0.2.tar.gz"
+sha256 = "bef45f228c0bde2f80d9630084e56bd8020b3fc4dfa7ee48a6aca585bb5ea0ed"
+unpack_to = "."
+
+[build_deps]
+needed = ["bzip2", "liblocale-gettext-perl", "libtool", "perl", "pygobject", "python-psutil", "python3-defaults", "zstd"]
+host_only = ["apache2", "autoconf", "autoconf-archive", "automake", "bison", "chrpath", "dejagnu", "flex", "libpam-dev", "net-tools", "python-notify2", "setuptools", "swig"]

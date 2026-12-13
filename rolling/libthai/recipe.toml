@@ -1,0 +1,21 @@
+[recipe]
+name = "libthai"
+version = "0.1.30"
+release = 1
+description = "Thai language support library"
+homepage = "https://linux.thai.net/projects/libthai"
+license_hint = "LGPL-2.1-only"
+summary = """
+Thai language support library
+
+"""
+
+[[source]]
+name = "libthai"
+url = "https://github.com/tlwg/libthai/releases/download/v0.1.30/libthai-0.1.30.tar.xz"
+sha256 = "ddba8b53dfe584c3253766030218a88825488a51a7deef041d096e715af64bdd"
+unpack_to = "."
+
+[build_deps]
+needed = ["libdatrie"]
+host_only = []

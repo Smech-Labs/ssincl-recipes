@@ -1,0 +1,21 @@
+[recipe]
+name = "acl"
+version = "2.4.0"
+release = 1
+description = "access control list - utilities"
+homepage = "https://savannah.nongnu.org/projects/acl/"
+license_hint = "NOASSERTION"
+summary = """
+access control list - utilities
+
+"""
+
+[[source]]
+name = "acl"
+url = "https://download.savannah.nongnu.org/releases/acl/acl-2.4.0.tar.gz"
+sha256 = "73c853c3d44e1f693e5a96a986f1bd19d3d0dac2c7d453e796177774bc4e5f6a"
+unpack_to = "."
+
+[build_deps]
+needed = ["attr"]
+host_only = ["gettext"]

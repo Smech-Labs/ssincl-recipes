@@ -1,0 +1,21 @@
+[recipe]
+name = "dbus"
+version = "1.16.6"
+release = 1
+description = "simple interprocess messaging system (system message bus)"
+homepage = "https://dbus.freedesktop.org/"
+license_hint = "AFL-2.0 AND AFL-2.1 AND Apache-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT AND TCL"
+summary = """
+simple interprocess messaging system (system message bus)
+
+"""
+
+[[source]]
+name = "dbus"
+url = "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.6.tar.xz"
+sha256 = "b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a"
+unpack_to = "."
+
+[build_deps]
+needed = ["apparmor", "audit", "glib", "libcap-ng", "libselinux", "libx11", "systemd", "xml-core"]
+host_only = ["dpkg-build-api", "libexpat-dev", "meson", "nss-wrapper", "valgrind-if-available", "xmlto"]

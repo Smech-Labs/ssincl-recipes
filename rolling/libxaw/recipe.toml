@@ -1,0 +1,20 @@
+[recipe]
+name = "libxaw"
+version = "1.0.16"
+release = 1
+description = "X11 Athena Widget library"
+license_hint = "HPND-sell-variant and/or MIT and/or MIT-Open-Group"
+summary = """
+X11 Athena Widget library
+
+"""
+
+[[source]]
+name = "libxaw"
+url = "https://www.x.org/releases/individual/lib/libXaw-1.0.16.tar.xz"
+sha256 = "731d572b54c708f81e197a6afa8016918e2e06dfd3025e066ca642a5b8c39c8f"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxmu", "libxpm", "libxt"]
+host_only = ["xorgproto", "xutils-dev"]

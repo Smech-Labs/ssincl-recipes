@@ -1,0 +1,21 @@
+[recipe]
+name = "gpm"
+version = "1.20.7"
+release = 1
+description = "General Purpose Mouse interface"
+homepage = "https://nico.schottelius.org/software/gpm/"
+license_hint = "GPL-2.0-only"
+summary = """
+General Purpose Mouse interface
+
+"""
+
+[[source]]
+name = "gpm"
+url = "http://www.nico.schottelius.org/software/gpm/archives/gpm-1.20.7.tar.bz2"
+sha256 = "f011b7dc7afb824e0a017b89b7300514e772853ece7fc4ee640310889411a48d"
+unpack_to = "."
+
+[build_deps]
+needed = ["texinfo"]
+host_only = ["bison", "mawk"]

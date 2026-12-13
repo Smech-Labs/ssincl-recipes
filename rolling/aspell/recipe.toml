@@ -1,0 +1,21 @@
+[recipe]
+name = "aspell"
+version = "0.60.8.3"
+release = 1
+description = "GNU Aspell spell-checker"
+homepage = "http://aspell.net/"
+license_hint = "LGPL-2.1-only"
+summary = """
+GNU Aspell spell-checker
+
+"""
+
+[[source]]
+name = "aspell"
+url = "https://ftp.gnu.org/gnu/aspell/aspell-0.60.8.3.tar.gz"
+sha256 = "0534eae11132405120d11e46bf595bd5dd189bc124ba77a5dd6aae861b48a162"
+unpack_to = "."
+
+[build_deps]
+needed = ["ncurses", "texinfo"]
+host_only = ["gettext", "w3m"]

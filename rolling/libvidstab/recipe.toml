@@ -1,0 +1,21 @@
+[recipe]
+name = "libvidstab"
+version = "1.1.1"
+release = 1
+description = "video stabilization library (shared library)"
+homepage = "http://public.hronopik.de/vid.stab/"
+license_hint = "GPL-2.0-or-later"
+summary = """
+video stabilization library (shared library)
+
+"""
+
+[[source]]
+name = "libvidstab"
+url = "https://github.com/georgmartius/vid.stab/archive/v1.1.1/vid.stab-v1.1.1.tar.gz"
+sha256 = "9001b6df73933555e56deac19a0f225aae152abbc0e97dc70034814a1943f3d4"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["cmake"]

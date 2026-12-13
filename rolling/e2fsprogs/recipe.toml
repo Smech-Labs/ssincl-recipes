@@ -1,0 +1,21 @@
+[recipe]
+name = "e2fsprogs"
+version = "1.47.4"
+release = 1
+description = "ext2/ext3/ext4 file system utilities"
+homepage = "http://e2fsprogs.sourceforge.net"
+license_hint = "NOASSERTION"
+summary = """
+ext2/ext3/ext4 file system utilities
+
+"""
+
+[[source]]
+name = "e2fsprogs"
+url = "https://github.com/tytso/e2fsprogs/archive/v1.47.4.tar.gz"
+sha256 = "9f82eaa7002673291629077b80ee005cadfcd49854907a22007fed70b0ef596e"
+unpack_to = "."
+
+[build_deps]
+needed = ["fuse3", "libarchive", "systemd", "texinfo", "util-linux"]
+host_only = ["cron", "gettext", "m4"]

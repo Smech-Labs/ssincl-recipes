@@ -1,0 +1,21 @@
+[recipe]
+name = "mesa-demos"
+version = "9.0.0"
+release = 1
+description = "Miscellaneous Mesa utilities -- symlinks"
+homepage = "https://mesa3d.org/"
+license_hint = "NOASSERTION"
+summary = """
+Miscellaneous Mesa utilities -- symlinks
+
+"""
+
+[[source]]
+name = "mesa-demos"
+url = "https://archive.mesa3d.org/demos/mesa-demos-9.0.0.tar.xz"
+sha256 = "3046a3d26a7b051af7ebdd257a5f23bfeb160cad6ed952329cdff1e9f1ed496b"
+unpack_to = "."
+
+[build_deps]
+needed = ["libdecor-0", "libglu", "libx11", "libxcb", "libxext", "libxkbcommon", "mesa", "vulkan-loader", "wayland"]
+host_only = ["glew", "glslang", "meson", "wayland-protocols"]

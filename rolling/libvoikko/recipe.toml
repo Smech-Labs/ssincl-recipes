@@ -1,0 +1,21 @@
+[recipe]
+name = "libvoikko"
+version = "4.3.3"
+release = 1
+description = "Library of free natural language processing tools"
+homepage = "https://voikko.puimula.org/"
+license_hint = "GPL-2.0-only"
+summary = """
+Library of free natural language processing tools
+
+"""
+
+[[source]]
+name = "libvoikko"
+url = "https://www.puimula.org/voikko-sources/libvoikko/libvoikko-4.3.3.tar.gz"
+sha256 = "d1162965c61de44f72162fd87ec1394bd4f90f87bc8152d13fe4ae692fdc73fa"
+unpack_to = "."
+
+[build_deps]
+needed = ["hfst-ospell", "python3-defaults"]
+host_only = []

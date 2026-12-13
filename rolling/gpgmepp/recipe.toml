@@ -1,0 +1,21 @@
+[recipe]
+name = "gpgmepp"
+version = "2.2.0"
+release = 1
+description = "C++ wrapper library for GPGME"
+homepage = "https://gnupg.org/software/gpgme/"
+license_hint = "GPL-2.0-only"
+summary = """
+C++ wrapper library for GPGME
+
+"""
+
+[[source]]
+name = "gpgmepp"
+url = "https://www.gnupg.org/ftp/gcrypt/gpgmepp/gpgmepp-2.2.0.tar.xz"
+sha256 = "6651c5f7f801543d5b676719df9fec8053b0a6f5aba40b98ca0d2bee11136f30"
+unpack_to = "."
+
+[build_deps]
+needed = ["gnupg2", "gpgme", "libgpg-error"]
+host_only = ["cmake"]

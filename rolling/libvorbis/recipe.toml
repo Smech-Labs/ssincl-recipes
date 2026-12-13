@@ -1,0 +1,21 @@
+[recipe]
+name = "libvorbis"
+version = "1.3.7"
+release = 1
+description = "decoder library for Vorbis General Audio Compression Codec"
+homepage = "https://www.xiph.org/vorbis/"
+license_hint = "BSD-3-Clause"
+summary = """
+decoder library for Vorbis General Audio Compression Codec
+
+"""
+
+[[source]]
+name = "libvorbis"
+url = "https://downloads.xiph.org/releases/vorbis/libvorbis-1.3.7.tar.xz"
+sha256 = "b33cc4934322bcbf6efcbacf49e3ca01aadbea4114ec9589d1b1e9d20f72954b"
+unpack_to = "."
+
+[build_deps]
+needed = ["libogg"]
+host_only = []

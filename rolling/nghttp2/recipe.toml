@@ -1,0 +1,21 @@
+[recipe]
+name = "nghttp2"
+version = "1.71.0"
+release = 1
+description = "server, proxy and client implementing HTTP/2"
+homepage = "https://nghttp2.org/"
+license_hint = "MIT"
+summary = """
+server, proxy and client implementing HTTP/2
+
+"""
+
+[[source]]
+name = "nghttp2"
+url = "https://github.com/nghttp2/nghttp2/releases/download/v1.71.0/nghttp2-1.71.0.tar.xz"
+sha256 = "c0f55121d88650e4b9227aec28cebaf664d2417ca60fe70be0f8d38829f52116"
+unpack_to = "."
+
+[build_deps]
+needed = ["jansson", "libxml2", "openssl", "systemd", "zlib"]
+host_only = ["c-ares", "cunit", "jemalloc", "libev"]

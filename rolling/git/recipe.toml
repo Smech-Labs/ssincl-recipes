@@ -1,0 +1,21 @@
+[recipe]
+name = "git"
+version = "2.55.0"
+release = 1
+description = "fast, scalable, distributed revision control system"
+homepage = "https://git-scm.com/"
+license_hint = "GPL-2.0-only"
+summary = """
+fast, scalable, distributed revision control system
+
+"""
+
+[[source]]
+name = "git"
+url = "https://www.kernel.org/pub/software/scm/git/git-2.55.0.tar.xz"
+sha256 = "457fdb04dc8728e007d4688695e6912e6f680727920f2a40bf11eacc17505357"
+unpack_to = "."
+
+[build_deps]
+needed = ["curl", "expat", "liberror-perl", "pcre2", "python3-defaults"]
+host_only = ["cvs", "cvsps", "gettext", "libcgi-pm-perl", "libdbd-sqlite3-perl", "libhttp-date-perl", "libio-pty-perl", "libmailtools-perl", "libyaml-perl", "libz-dev", "subversion", "tcltk-defaults", "unzip"]

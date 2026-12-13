@@ -1,0 +1,21 @@
+[recipe]
+name = "zeromq3"
+version = "4.3.5"
+release = 1
+description = "lightweight messaging kernel (shared library)"
+homepage = "https://www.zeromq.org/"
+license_hint = "MPL-2.0"
+summary = """
+lightweight messaging kernel (shared library)
+
+"""
+
+[[source]]
+name = "zeromq3"
+url = "https://github.com/zeromq/libzmq/releases/download/v4.3.5/zeromq-4.3.5.tar.gz"
+sha256 = "6653ef5910f17954861fe72332e68b03ca6e4d9c7160eb3a8de5a5a913bfab43"
+unpack_to = "."
+
+[build_deps]
+needed = ["krb5", "libbsd", "libpgm", "libsodium", "norm"]
+host_only = ["asciidoc", "xmlto"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "tzdata"
+version = "2026f"
+release = 1
+description = "time zone and daylight-saving time data"
+homepage = "https://www.iana.org/time-zones"
+license_hint = "NOASSERTION"
+summary = """
+time zone and daylight-saving time data
+
+"""
+
+[[source]]
+name = "tzdata"
+url = "https://www.iana.org/time-zones/repository/releases/tzcode2026f.tar.gz"
+sha256 = "5a18da01393679ef2559214dc687563f7f3d05691f6f58b7fbc0166f3e796cd6"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

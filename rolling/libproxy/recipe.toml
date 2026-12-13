@@ -1,0 +1,21 @@
+[recipe]
+name = "libproxy"
+version = "0.5.12"
+release = 1
+description = "automatic proxy configuration management library (shared)"
+homepage = "https://libproxy.github.io/libproxy/"
+license_hint = "LGPL-2.1-only"
+summary = """
+automatic proxy configuration management library (shared)
+
+"""
+
+[[source]]
+name = "libproxy"
+url = "https://github.com/libproxy/libproxy/archive/refs/tags/0.5.12.tar.gz"
+sha256 = "a1fa55991998b80a567450a9e84382421a7176a84446c95caaa8b72cf09fa86f"
+unpack_to = "."
+
+[build_deps]
+needed = ["curl", "duktape", "gsettings-desktop-schemas"]
+host_only = ["gir1.2-gio-2.0-dev", "meson", "vala"]

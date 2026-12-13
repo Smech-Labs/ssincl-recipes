@@ -1,0 +1,20 @@
+[recipe]
+name = "libice"
+version = "1.1.1"
+release = 1
+description = "X11 Inter-Client Exchange library"
+license_hint = "MIT-Open-Group"
+summary = """
+X11 Inter-Client Exchange library
+
+"""
+
+[[source]]
+name = "libice"
+url = "https://www.x.org/releases/individual/lib/libICE-1.1.1.tar.xz"
+sha256 = "03e77afaf72942c7ac02ccebb19034e6e20f456dcf8dddadfeb572aa5ad3e451"
+unpack_to = "."
+
+[build_deps]
+needed = ["libbsd"]
+host_only = ["xorgproto", "xtrans", "xutils-dev"]

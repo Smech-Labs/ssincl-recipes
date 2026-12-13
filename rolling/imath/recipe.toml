@@ -1,0 +1,21 @@
+[recipe]
+name = "imath"
+version = "3.2.3"
+release = 1
+description = "Utility libraries from ASF used by OpenEXR - development"
+homepage = "https://www.openexr.com"
+license_hint = "BSD-3-Clause"
+summary = """
+Utility libraries from ASF used by OpenEXR - development
+
+"""
+
+[[source]]
+name = "imath"
+url = "https://github.com/AcademySoftwareFoundation/Imath/archive/refs/tags/v3.2.3.tar.gz"
+sha256 = "e10c12b3f21f45bf08e09d4215d9c7691368d747beebd840de0b6fefed2df9f8"
+unpack_to = "."
+
+[build_deps]
+needed = ["python3-defaults"]
+host_only = ["boost-defaults", "cmake", "doxygen", "numpy"]

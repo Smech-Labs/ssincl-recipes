@@ -1,0 +1,21 @@
+[recipe]
+name = "openh264"
+version = "2.6.0"
+release = 1
+description = "OpenH264 Video Codec"
+homepage = "https://www.openh264.org"
+license_hint = "BSD-2-Clause"
+summary = """
+OpenH264 Video Codec
+
+"""
+
+[[source]]
+name = "openh264"
+url = "https://github.com/cisco/openh264/archive/v2.6.0.tar.gz"
+sha256 = "558544ad358283a7ab2930d69a9ceddf913f4a51ee9bf1bfb9e377322af81a69"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["nasm"]

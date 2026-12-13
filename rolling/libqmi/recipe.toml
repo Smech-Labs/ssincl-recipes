@@ -1,0 +1,21 @@
+[recipe]
+name = "libqmi"
+version = "1.38.0"
+release = 1
+description = "Support library to use the Qualcomm MSM Interface (QMI) protocol"
+homepage = "https://www.freedesktop.org/wiki/Software/libqmi"
+license_hint = "GPL-2.0-only"
+summary = """
+Support library to use the Qualcomm MSM Interface (QMI) protocol
+
+"""
+
+[[source]]
+name = "libqmi"
+url = "https://gitlab.freedesktop.org/mobile-broadband/libqmi/-/archive/1cad48593c8335b9b18992f97bf5320b110a112a/libqmi-1cad48593c8335b9b18992f97bf5320b110a112a.tar.gz"
+sha256 = "ba4e7f208f9cce14408bc186c2d9b6d9d6354bc1e47b77f8a477432826b98052"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib", "libgudev", "libmbim", "libqrtr-glib"]
+host_only = ["bash-completion", "gi-docgen", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "help2man", "meson"]

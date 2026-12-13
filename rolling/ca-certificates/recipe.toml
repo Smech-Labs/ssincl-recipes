@@ -1,0 +1,20 @@
+[recipe]
+name = "ca-certificates"
+version = "20261130"
+release = 1
+description = "Common CA certificates"
+license_hint = "NOASSERTION"
+summary = """
+Common CA certificates
+
+"""
+
+[[source]]
+name = "ca-certificates"
+url = "https://gitlab.alpinelinux.org/alpine/ca-certificates/-/archive/20261020/ca-certificates-20261020.tar.bz2"
+sha256 = "1048bc7f50fa42a6621bc2f8816173f89a0c0098f26dff072bc8fe40af714400"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

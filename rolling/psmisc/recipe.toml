@@ -1,0 +1,21 @@
+[recipe]
+name = "psmisc"
+version = "23.7"
+release = 1
+description = "utilities that use the proc file system"
+homepage = "http://psmisc.sf.net/"
+license_hint = "GPL-2.0-only"
+summary = """
+utilities that use the proc file system
+
+"""
+
+[[source]]
+name = "psmisc"
+url = "https://downloads.sourceforge.net/psmisc/psmisc-23.7.tar.xz"
+sha256 = "58c55d9c1402474065adae669511c191de374b0871eec781239ab400b907c327"
+unpack_to = "."
+
+[build_deps]
+needed = ["libselinux", "ncurses"]
+host_only = ["dejagnu", "gettext"]

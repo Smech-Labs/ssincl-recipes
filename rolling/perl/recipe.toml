@@ -1,0 +1,21 @@
+[recipe]
+name = "perl"
+version = "5.44.0"
+release = 1
+description = "Larry Wall's Practical Extraction and Report Language"
+homepage = "https://dev.perl.org/perl5/"
+license_hint = "NOASSERTION"
+summary = """
+Larry Wall's Practical Extraction and Report Language
+
+"""
+
+[[source]]
+name = "perl"
+url = "https://github.com/arsv/perl-cross/releases/download/1.6.4/perl-cross-1.6.4.tar.gz"
+sha256 = "b6202173b0a8a43fb312867d85a8cd33527f3f234b1b6e591cdaa9895c9920c7"
+unpack_to = "."
+
+[build_deps]
+needed = ["bzip2", "gdbm", "glibc", "libxcrypt", "netbase", "procps", "zlib"]
+host_only = ["cpio", "db-defaults", "dist", "file"]

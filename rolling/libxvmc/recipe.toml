@@ -1,0 +1,20 @@
+[recipe]
+name = "libxvmc"
+version = "1.0.12"
+release = 1
+description = "X11 Video extension library"
+license_hint = "MIT"
+summary = """
+X11 Video extension library
+
+"""
+
+[[source]]
+name = "libxvmc"
+url = "https://www.x.org/releases/individual/lib/libXvMC-1.0.15.tar.xz"
+sha256 = "4f518afde3d7fd435346af7b368d2f73517f3d5f82647c962caf3f7bb8ff7078"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11", "libxext", "libxv"]
+host_only = ["xorgproto", "xutils-dev"]

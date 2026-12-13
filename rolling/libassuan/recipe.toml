@@ -1,0 +1,21 @@
+[recipe]
+name = "libassuan"
+version = "3.0.2"
+release = 1
+description = "IPC library for the GnuPG components"
+homepage = "https://www.gnupg.org/related_software/libassuan/index.html"
+license_hint = "NOASSERTION"
+summary = """
+IPC library for the GnuPG components
+
+"""
+
+[[source]]
+name = "libassuan"
+url = "https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2"
+sha256 = "d2931cdad266e633510f9970e1a2f346055e351bb19f9b78912475b8074c36f6"
+unpack_to = "."
+
+[build_deps]
+needed = ["libgpg-error"]
+host_only = []

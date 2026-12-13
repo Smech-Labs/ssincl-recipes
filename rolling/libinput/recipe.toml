@@ -1,0 +1,21 @@
+[recipe]
+name = "libinput"
+version = "1.32.0"
+release = 1
+description = "input device management and event handling library - shared library"
+homepage = "https://www.freedesktop.org/wiki/Software/libinput/"
+license_hint = "NOASSERTION"
+summary = """
+input device management and event handling library - shared library
+
+"""
+
+[[source]]
+name = "libinput"
+url = "https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.32.0/libinput-1.32.0.tar.gz"
+sha256 = "7dd6c1ca964c86eb6810ccd6639cda634e68bdca43bf3afec39e94e942fac8d4"
+unpack_to = "."
+
+[build_deps]
+needed = ["gtk3", "libevdev", "libwacom", "mtdev", "systemd"]
+host_only = ["check", "meson"]

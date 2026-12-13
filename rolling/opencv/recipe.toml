@@ -1,0 +1,21 @@
+[recipe]
+name = "opencv"
+version = "4.10.0"
+release = 1
+description = "OpenCV documentation and examples"
+homepage = "https://opencv.org"
+license_hint = "Apache-2.0"
+summary = """
+OpenCV documentation and examples
+
+"""
+
+[[source]]
+name = "opencv"
+url = "https://github.com/opencv/opencv/archive/4.10.0/opencv-4.10.0.tar.gz"
+sha256 = "b2171af5be6b26f7a06b1229948bbb2bdaa74fcf5cd097e0af6378fce50a6eb9"
+unpack_to = "."
+
+[build_deps]
+needed = ["ffmpeg", "gst-plugins-base", "gstreamer", "harfbuzz", "imath", "lapack", "leptonlib", "libglu", "libglvnd", "libjpeg-turbo", "libpng", "libva", "ocl-icd", "onetbb", "openexr", "openjpeg2", "protobuf", "python3-defaults", "qtbase-opensource-src", "tesseract", "tiff", "v4l-utils", "zlib"]
+host_only = ["ant", "beautifulsoup4", "cmake", "doxygen", "eigen3", "gdal", "gdcm", "google-glog", "java-common", "libdc1394", "libgphoto2", "libraw1394", "ninja-build", "numpy", "setuptools", "vtk9"]

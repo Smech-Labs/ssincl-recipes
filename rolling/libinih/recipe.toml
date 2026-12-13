@@ -1,0 +1,21 @@
+[recipe]
+name = "libinih"
+version = "63"
+release = 1
+description = "simple .INI file parser"
+homepage = "https://github.com/benhoyt/inih"
+license_hint = "BSD-3-Clause"
+summary = """
+simple .INI file parser
+
+"""
+
+[[source]]
+name = "libinih"
+url = "https://github.com/benhoyt/inih/archive/r63.tar.gz"
+sha256 = "5d7967de62c5bfdc4f9f5ab06ce44c9e498bae021c7dac5792c0696e76aa9963"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["meson"]

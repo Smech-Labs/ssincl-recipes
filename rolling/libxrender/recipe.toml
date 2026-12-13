@@ -1,0 +1,20 @@
+[recipe]
+name = "libxrender"
+version = "0.9.13"
+release = 1
+description = "X Rendering Extension client library"
+license_hint = "HPND-sell-variant"
+summary = """
+X Rendering Extension client library
+
+"""
+
+[[source]]
+name = "libxrender"
+url = "https://www.x.org/releases/individual/lib/libXrender-0.9.13.tar.xz"
+sha256 = "3fe88c609df6782e1e7af2e4de36b2563d70cd70ff7dcb1cda561ad64912bb64"
+unpack_to = "."
+
+[build_deps]
+needed = ["libx11"]
+host_only = ["xorgproto", "xutils-dev"]

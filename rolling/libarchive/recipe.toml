@@ -1,0 +1,21 @@
+[recipe]
+name = "libarchive"
+version = "3.8.11"
+release = 1
+description = "Multi-format archive and compression library (development files)"
+homepage = "https://www.libarchive.org/"
+license_hint = "NOASSERTION"
+summary = """
+Multi-format archive and compression library (development files)
+
+"""
+
+[[source]]
+name = "libarchive"
+url = "https://libarchive.org/downloads/libarchive-3.8.11.tar.xz"
+sha256 = "a3dc0872b1b39da34dc18ef1b944f0f11ffd37425d70ae04be679279f1cf43d2"
+unpack_to = "."
+
+[build_deps]
+needed = ["acl", "bzip2", "e2fsprogs", "glibc", "libxml2", "lz4", "nettle", "xz", "zlib", "zstd"]
+host_only = ["dpkg-build-api", "sharutils"]

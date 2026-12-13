@@ -1,0 +1,21 @@
+[recipe]
+name = "audit"
+version = "4.2.1"
+release = 1
+description = "User space tools for security auditing"
+homepage = "https://people.redhat.com/sgrubb/audit/"
+license_hint = "GPL-2.0-only"
+summary = """
+User space tools for security auditing
+
+"""
+
+[[source]]
+name = "audit"
+url = "https://github.com/linux-audit/audit-userspace/archive/v4.2.1/audit-4.2.1.tar.gz"
+sha256 = "42876d195ee2ded19e5f72d7664096eee314928aa36ad346719ba5b25818fc84"
+unpack_to = "."
+
+[build_deps]
+needed = ["krb5", "libcap-ng", "openldap", "openssl", "python3-defaults", "tcp-wrappers"]
+host_only = ["linux", "swig"]

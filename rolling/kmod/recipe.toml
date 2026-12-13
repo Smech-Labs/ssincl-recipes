@@ -1,0 +1,20 @@
+[recipe]
+name = "kmod"
+version = "34.4"
+release = 1
+description = "tools for managing Linux kernel modules"
+license_hint = "LGPL-2.1-only"
+summary = """
+tools for managing Linux kernel modules
+
+"""
+
+[[source]]
+name = "kmod"
+url = "https://kernel.org/pub/linux/utils/kernel/kmod/kmod-34.4.tar.xz"
+sha256 = "4c7942dda4793d08f975270322db582c9701438afd4d76ed9e6e7cf4094cb967"
+unpack_to = "."
+
+[build_deps]
+needed = ["openssl", "xz", "zstd"]
+host_only = ["dwarves", "gtk-doc", "linux-headers-alpha-generic", "linux-headers-generic", "linux-headers-mips64r6el", "linux-headers-powerpc", "linux-headers-rpi", "linux-headers-sh7751r", "linux-headers-sparc64", "meson", "scdoc"]

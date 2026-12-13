@@ -1,0 +1,21 @@
+[recipe]
+name = "libcap-ng"
+version = "0.9.6"
+release = 1
+description = "alternate POSIX capabilities library"
+homepage = "https://people.redhat.com/sgrubb/libcap-ng"
+license_hint = "GPL-2.0-only"
+summary = """
+alternate POSIX capabilities library
+
+"""
+
+[[source]]
+name = "libcap-ng"
+url = "https://github.com/stevegrubb/libcap-ng/archive/v0.9.6/libcap-ng-0.9.6.tar.gz"
+sha256 = "399040138e0ca62fa2bcabd63da9af4431a246ef7a654561a0ca3cb00010a539"
+unpack_to = "."
+
+[build_deps]
+needed = ["bluez", "python3-defaults"]
+host_only = ["linux", "swig"]

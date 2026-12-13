@@ -1,0 +1,21 @@
+[recipe]
+name = "gstreamer"
+version = "1.28.10"
+release = 1
+description = "Core GStreamer libraries and elements"
+homepage = "https://gstreamer.freedesktop.org"
+license_hint = "LGPL-2.1-only"
+summary = """
+Core GStreamer libraries and elements
+
+"""
+
+[[source]]
+name = "gstreamer"
+url = "https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.28.10.tar.xz"
+sha256 = "041320e1889a998af84084546dbc4028d977727c4b9e247e67b6716dc0e597f8"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib", "gmp", "libcap2", "perl", "zlib"]
+host_only = ["bash-completion", "bison", "flex", "gir1.2-gio-2.0-dev", "gir1.2-gmodule-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "gsl", "meson", "rustc"]

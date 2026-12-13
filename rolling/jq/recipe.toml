@@ -1,0 +1,21 @@
+[recipe]
+name = "jq"
+version = "1.8.2"
+release = 1
+description = "lightweight and flexible command-line JSON processor"
+homepage = "https://jqlang.github.io/jq"
+license_hint = "MIT"
+summary = """
+lightweight and flexible command-line JSON processor
+
+"""
+
+[[source]]
+name = "jq"
+url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-1.8.2.tar.gz"
+sha256 = "71b8d6e8f5fe81f6c6d0d110e3892251f6ce76ed095abd315e26e6e1193af3af"
+unpack_to = "."
+
+[build_deps]
+needed = ["libonig", "libtool"]
+host_only = ["bison", "flex", "jinja2", "lxml", "python-jsonschema", "python-markdown", "pyyaml", "valgrind"]

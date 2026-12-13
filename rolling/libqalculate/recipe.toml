@@ -1,0 +1,21 @@
+[recipe]
+name = "libqalculate"
+version = "5.13.2"
+release = 1
+description = "Powerful and easy to use command line calculator"
+homepage = "https://qalculate.github.io/"
+license_hint = "GPL-2.0-only"
+summary = """
+Powerful and easy to use command line calculator
+
+"""
+
+[[source]]
+name = "libqalculate"
+url = "https://github.com/Qalculate/libqalculate/releases/download/v5.13.2/libqalculate-5.13.2.tar.gz"
+sha256 = "81af6c54018d5cbc9ce4df5a82c3ffb7b195193d72dcabb904f522b69936f3e6"
+unpack_to = "."
+
+[build_deps]
+needed = ["curl", "glib", "gmp", "icu", "libxml2", "mpfr4", "ncurses", "readline"]
+host_only = ["cln", "doxygen", "gettext", "gnuplot"]

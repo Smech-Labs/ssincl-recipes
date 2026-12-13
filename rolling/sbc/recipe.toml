@@ -1,0 +1,21 @@
+[recipe]
+name = "sbc"
+version = "2.1"
+release = 1
+description = "Sub Band CODEC library - runtime"
+homepage = "https://www.bluez.org/"
+license_hint = "GPL-2.0-only"
+summary = """
+Sub Band CODEC library - runtime
+
+"""
+
+[[source]]
+name = "sbc"
+url = "https://www.kernel.org/pub/linux/bluetooth/sbc-2.1.tar.xz"
+sha256 = "426633cabd7c798236443516dfa8335b47e004b0ef37ff107e0c7ead3299fcc2"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

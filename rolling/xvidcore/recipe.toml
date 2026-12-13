@@ -1,0 +1,21 @@
+[recipe]
+name = "xvidcore"
+version = "1.3.7"
+release = 1
+description = "Open source MPEG-4 video codec (library)"
+homepage = "https://labs.xvid.com/source/"
+license_hint = "GPL-2.0-only"
+summary = """
+Open source MPEG-4 video codec (library)
+
+"""
+
+[[source]]
+name = "xvidcore"
+url = "https://downloads.xvid.com/downloads/xvidcore-1.3.7.tar.bz2"
+sha256 = "aeeaae952d4db395249839a3bd03841d6844843f5a4f84c271ff88f7aa1acff7"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["nasm"]

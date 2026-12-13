@@ -1,0 +1,21 @@
+[recipe]
+name = "modemmanager"
+version = "1.24.2"
+release = 1
+description = "D-Bus service for managing modems"
+homepage = "https://www.freedesktop.org/wiki/Software/ModemManager/"
+license_hint = "GPL-2.0-only"
+summary = """
+D-Bus service for managing modems
+
+"""
+
+[[source]]
+name = "modemmanager"
+url = "https://gitlab.freedesktop.org/mobile-broadband/ModemManager/-/archive/2c0ecd73fc024f3f906a38b4490f31bee65b437e/ModemManager-2c0ecd73fc024f3f906a38b4490f31bee65b437e.tar.gz"
+sha256 = "86360987e26886f8454f0cc6b5d4b38d275c35ca7297b735b5fb816e8d4ee172"
+unpack_to = "."
+
+[build_deps]
+needed = ["dbus", "glib", "libgudev", "libmbim", "libqmi", "libxslt", "policykit-1", "pygobject", "systemd"]
+host_only = ["bash-completion", "dbus-python", "gettext", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gobject-introspection", "meson", "vala"]

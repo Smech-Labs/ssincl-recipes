@@ -1,0 +1,21 @@
+[recipe]
+name = "libffi"
+version = "3.8.3"
+release = 1
+description = "Foreign Function Interface library runtime"
+homepage = "https://sourceware.org/libffi/"
+license_hint = "GPL-2.0-only AND MIT"
+summary = """
+Foreign Function Interface library runtime
+
+"""
+
+[[source]]
+name = "libffi"
+url = "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz"
+sha256 = "ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2"
+unpack_to = "."
+
+[build_deps]
+needed = ["libtool", "texinfo"]
+host_only = ["dejagnu"]

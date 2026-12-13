@@ -1,0 +1,21 @@
+[recipe]
+name = "patch"
+version = "2.8.1"
+release = 1
+description = "Apply a diff file to an original"
+homepage = "https://savannah.gnu.org/projects/patch/"
+license_hint = "NOASSERTION"
+summary = """
+Apply a diff file to an original
+
+"""
+
+[[source]]
+name = "patch"
+url = "https://ftp.gnu.org/gnu/patch/patch-2.8.1.tar.xz"
+sha256 = "3240c7959c5347c8ed347e3c4201c0337bf4240d5cf09d68889e58eeaba30e17"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["ed"]

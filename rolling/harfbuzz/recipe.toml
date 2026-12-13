@@ -1,0 +1,21 @@
+[recipe]
+name = "harfbuzz"
+version = "14.4.0"
+release = 1
+description = "OpenType text shaping engine (shared library)"
+homepage = "https://harfbuzz.github.io/"
+license_hint = "mit_old"
+summary = """
+OpenType text shaping engine (shared library)
+
+"""
+
+[[source]]
+name = "harfbuzz"
+url = "https://github.com/harfbuzz/harfbuzz/releases/download/14.4.0/harfbuzz-14.4.0.tar.xz"
+sha256 = "2357ed966c6ced7bfa720b0640c0231065af01158fbea215093ffa15aed44371"
+unpack_to = "."
+
+[build_deps]
+needed = ["cairo", "freetype", "glib", "graphite2", "icu", "libpng", "zlib"]
+host_only = ["chafa", "gir1.2-freetype2-2.0-dev", "gir1.2-gobject-2.0-dev", "glew", "glfw3", "gobject-introspection", "gtk-doc", "help2man", "meson"]

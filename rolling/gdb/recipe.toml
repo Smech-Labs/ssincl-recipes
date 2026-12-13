@@ -1,0 +1,21 @@
+[recipe]
+name = "gdb"
+version = "18.1"
+release = 1
+description = "GNU Debugger (remote server)"
+homepage = "https://www.gnu.org/s/gdb/"
+license_hint = "GPL-2.0-only"
+summary = """
+GNU Debugger (remote server)
+
+"""
+
+[[source]]
+name = "gdb"
+url = "https://ftp.gnu.org/gnu/gdb/gdb-18.1.tar.xz"
+sha256 = "cd9fc3fe2b47743840e42c1592d3d87f8302eb18639c0b8b4ba0898002e2348f"
+unpack_to = "."
+
+[build_deps]
+needed = ["elfutils", "expat", "gcc-defaults", "intel-processor-trace", "libtool", "libunwind", "mpfr4", "ncurses", "procps", "python3-defaults", "readline", "source-highlight", "texinfo", "xxhash", "xz", "zlib", "zstd"]
+host_only = ["autoconf", "bison", "dejagnu", "faketime", "flex", "gettext", "mig", "texlive-base"]

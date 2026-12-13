@@ -1,0 +1,21 @@
+[recipe]
+name = "libusbmuxd"
+version = "2.1.1"
+release = 1
+description = "Client library to handle usbmux connections with iOS devices (devel)"
+homepage = "https://libimobiledevice.org"
+license_hint = "LGPL-2.1-only"
+summary = """
+Client library to handle usbmux connections with iOS devices (devel)
+
+"""
+
+[[source]]
+name = "libusbmuxd"
+url = "https://github.com/libimobiledevice/libusbmuxd/archive/refs/tags/2.1.1.tar.gz"
+sha256 = "bcc185615a0f4ba80b617696235a084c64b68a1bf546a1dedd85da6b62b8cfbe"
+unpack_to = "."
+
+[build_deps]
+needed = ["libimobiledevice-glue", "libplist"]
+host_only = []

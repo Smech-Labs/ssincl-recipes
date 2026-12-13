@@ -1,0 +1,21 @@
+[recipe]
+name = "catdoc"
+version = "0.95"
+release = 1
+description = "text extractor for MS-Office files"
+homepage = "http://www.wagner.pp.ru/~vitus/software/catdoc/"
+license_hint = "GPL-2.0-only"
+summary = """
+text extractor for MS-Office files
+
+"""
+
+[[source]]
+name = "catdoc"
+url = "http://ftp.wagner.pp.ru/pub/catdoc/catdoc-0.95.tar.gz"
+sha256 = "514a84180352b6bf367c1d2499819dfa82b60d8c45777432fa643a5ed7d80796"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = ["tcltk-defaults"]

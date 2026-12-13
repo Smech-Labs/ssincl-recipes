@@ -1,0 +1,21 @@
+[recipe]
+name = "roc-toolkit"
+version = "0.4.0"
+release = 1
+description = "real-time audio streaming over the network (shared library)"
+homepage = "https://roc-streaming.org/"
+license_hint = "MPL-2.0"
+summary = """
+real-time audio streaming over the network (shared library)
+
+"""
+
+[[source]]
+name = "roc-toolkit"
+url = "https://github.com/roc-streaming/roc-toolkit/archive/v0.4.0/roc-toolkit-0.4.0.tar.gz"
+sha256 = "60501dfdc8c0de385898dbd1eb8239d93ef962667ddb064ad796b887a41a1a46"
+unpack_to = "."
+
+[build_deps]
+needed = ["libsndfile", "libuv1", "openfec", "openssl", "pulseaudio", "speexdsp"]
+host_only = ["cpputest", "gengetopt", "ragel", "scons", "sox-ng"]

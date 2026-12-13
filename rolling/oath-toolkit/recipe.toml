@@ -1,0 +1,21 @@
+[recipe]
+name = "oath-toolkit"
+version = "2.6.15"
+release = 1
+description = "OATH Toolkit oathtool command line tool"
+homepage = "https://www.nongnu.org/oath-toolkit/"
+license_hint = "NOASSERTION"
+summary = """
+OATH Toolkit oathtool command line tool
+
+"""
+
+[[source]]
+name = "oath-toolkit"
+url = "https://download.savannah.gnu.org/releases/oath-toolkit/oath-toolkit-2.6.15.tar.gz"
+sha256 = "8ad24aa9ff13c0edf3efc2573d90e85cf8b5ce7e82c08042574c1591f9d91eaa"
+unpack_to = "."
+
+[build_deps]
+needed = ["libxml2", "pam", "xmlsec1"]
+host_only = ["faketime", "gengetopt", "help2man"]

@@ -1,0 +1,21 @@
+[recipe]
+name = "libndp"
+version = "1.9"
+release = 1
+description = "Library for Neighbor Discovery Protocol"
+homepage = "http://libndp.org"
+license_hint = "LGPL-2.1-only"
+summary = """
+Library for Neighbor Discovery Protocol
+
+"""
+
+[[source]]
+name = "libndp"
+url = "https://github.com/jpirko/libndp/archive/v1.9.tar.gz"
+sha256 = "e564f5914a6b1b799c3afa64c258824a801c1b79a29e2fe6525b682249c65261"
+unpack_to = "."
+
+[build_deps]
+needed = []
+host_only = []

@@ -1,0 +1,21 @@
+[recipe]
+name = "openjpeg2"
+version = "2.5.4"
+release = 1
+description = "JPEG 2000 image compression/decompression library"
+homepage = "https://www.openjpeg.org"
+license_hint = "BSD-2-Clause"
+summary = """
+JPEG 2000 image compression/decompression library
+
+"""
+
+[[source]]
+name = "openjpeg2"
+url = "https://github.com/uclouvain/openjpeg/archive/v2.5.4/openjpeg-v2.5.4.tar.gz"
+sha256 = "a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a"
+unpack_to = "."
+
+[build_deps]
+needed = ["lcms2", "libpng", "tiff", "zlib"]
+host_only = ["cmake", "help2man"]

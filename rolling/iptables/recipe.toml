@@ -1,0 +1,21 @@
+[recipe]
+name = "iptables"
+version = "1.8.13"
+release = 1
+description = "administration tools for packet filtering and NAT"
+homepage = "https://www.netfilter.org/"
+license_hint = "GPL-2.0-only"
+summary = """
+administration tools for packet filtering and NAT
+
+"""
+
+[[source]]
+name = "iptables"
+url = "https://www.netfilter.org/projects/iptables/files/iptables-1.8.13.tar.xz"
+sha256 = "1afcd33da9e8f913ace6a2126788162e207e26f5d5e29c6573c0e581ffc58b99"
+unpack_to = "."
+
+[build_deps]
+needed = ["libmnl", "libnetfilter-conntrack", "libnfnetlink", "libnftnl", "netbase", "python3-defaults"]
+host_only = []

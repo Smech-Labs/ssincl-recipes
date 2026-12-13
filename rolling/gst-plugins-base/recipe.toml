@@ -1,0 +1,21 @@
+[recipe]
+name = "gst-plugins-base"
+version = "1.28.10"
+release = 1
+description = "GStreamer plugins for X11 and Pango"
+homepage = "https://gstreamer.freedesktop.org"
+license_hint = "LGPL-2.1-only"
+summary = """
+GStreamer plugins for X11 and Pango
+
+"""
+
+[[source]]
+name = "gst-plugins-base"
+url = "https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.28.10.tar.xz"
+sha256 = "b8794b37bf24ab961444a32e4584d80718ef46f6172b5894a1cff472703520ab"
+unpack_to = "."
+
+[build_deps]
+needed = ["alsa-lib", "brotli", "cdparanoia", "glib", "gstreamer", "iso-codes", "libdrm", "libglvnd", "libgudev", "libjpeg-turbo", "libogg", "libpng", "libtheora", "libvisual", "libvorbis", "libx11", "libxi", "libxt", "libxv", "mesa", "opus", "orc", "pango", "wayland", "xauth", "xorg-server", "zlib"]
+host_only = ["gir1.2-gio-2.0-dev", "gir1.2-gmodule-2.0-dev", "gir1.2-gobject-2.0-dev", "gir1.2-gst-1.0-dev", "gir1.2-gstbase-1.0-dev", "gobject-introspection", "graphene", "meson", "wayland-protocols"]

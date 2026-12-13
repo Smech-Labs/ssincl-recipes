@@ -1,0 +1,21 @@
+[recipe]
+name = "libdv"
+version = "1.0.0"
+release = 1
+description = "software library for DV format digital video (sample apps)"
+homepage = "http://libdv.sourceforge.net/"
+license_hint = "LGPL-2.1-only"
+summary = """
+software library for DV format digital video (sample apps)
+
+"""
+
+[[source]]
+name = "libdv"
+url = "https://downloads.sourceforge.net/libdv/libdv-1.0.0.tar.gz"
+sha256 = "a305734033a9c25541a59e8dd1c254409953269ea7c710c39e540bd8853389ba"
+unpack_to = "."
+
+[build_deps]
+needed = ["glib", "libx11", "libxext", "libxt", "libxv", "popt"]
+host_only = ["file", "xorgproto"]

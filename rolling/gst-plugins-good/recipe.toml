@@ -1,0 +1,21 @@
+[recipe]
+name = "gst-plugins-good"
+version = "1.28.10"
+release = 1
+description = "GStreamer plugin for Qt5"
+homepage = "https://gstreamer.freedesktop.org"
+license_hint = "LGPL-2.1-only"
+summary = """
+GStreamer plugin for Qt5
+
+"""
+
+[[source]]
+name = "gst-plugins-good"
+url = "https://gstreamer.freedesktop.org/src/gst-plugins-good/gst-plugins-good-1.28.10.tar.xz"
+sha256 = "1d5b4eadb355abebc73007431040802697331f50800b301369dcdbe1435ecd80"
+unpack_to = "."
+
+[build_deps]
+needed = ["aalib", "bzip2", "cairo", "flac", "glib", "gst-plugins-base", "gstreamer", "gtk3", "lame", "libcaca", "libdv", "libgudev", "libjpeg-turbo", "libpng", "libshout", "libvpx", "libx11", "libxdamage", "libxext", "libxfixes", "libxml2", "libxv", "mpg123", "opencore-amr", "orc", "pulseaudio", "qt6-base", "qt6-declarative", "qt6-shadertools", "qt6-tools", "qt6-wayland", "qtbase-opensource-src", "qtdeclarative-opensource-src", "speex", "taglib", "twolame", "v4l-utils", "wavpack", "xauth", "xorg-server"]
+host_only = ["jackd2", "libavc1394", "meson", "nasm", "qttools-opensource-src", "qtwayland-opensource-src", "qtx11extras-opensource-src"]

@@ -39,7 +39,14 @@ make_path($CACHE, "$REC/tools");
 $| = 1;
 
 # Debian source name -> the name our recipe already has (hand-written recipes).
-my %ALIAS = ('xz-utils' => 'xz', 'libzstd' => 'zstd');
+my %ALIAS = (
+    'xz-utils' => 'xz', 'libzstd' => 'zstd',
+    # Debian names with a version or dot in them; Ur recipe names allow only [A-Za-z0-9_+-].
+    'boost1.92' => 'boost', 'db5.3' => 'db', 'glib2.0' => 'glib', 'gpgme1.0' => 'gpgme',
+    'gst-plugins-base1.0' => 'gst-plugins-base', 'gst-plugins-good1.0' => 'gst-plugins-good',
+    'gstreamer1.0' => 'gstreamer', 'gtk+3.0' => 'gtk3', 'libpng1.6' => 'libpng', 'libusb-1.0' => 'libusb',
+    'lua5.5' => 'lua', 'pango1.0' => 'pango', 'pci.ids' => 'pciids', 'python3.14' => 'python', 'usb.ids' => 'usbids',
+);
 # Debian packaging-only build dependencies: never a recipe.
 my $PACKAGING = qr/^(debhelper|debhelper-compat|dh-|dpkg-dev|devscripts|quilt|lintian|dh-exec|po-debconf|gettext-base$|autotools-dev|pkgconf$|pkg-config$|dwz|fakeroot)/;
 
@@ -410,7 +417,7 @@ sub emit {
 }
 
 my ($made, $skipped, $failed) = (0, 0, 0);
-for my $n (@targets) {
+TARGET: for my $n (@targets) {
     last if $limit && ($made + $failed) >= $limit;
     my $deb = $DEB{$n};
     next if $only && !$only->{$n} && !($deb && $only->{$deb});
@@ -449,7 +456,7 @@ for my $n (@targets) {
                     last;
                 }
             }
-            unless ($url) { print $un "$n\t$v\tno candidate URL answered (homepage: $home)\n"; $failed++; unlink $tmp; next }
+            unless ($url) { print $un "$n\t$v\tno candidate URL answered (homepage: $home)\n"; $failed++; unlink $tmp; next TARGET }   # (a plain `next` here only leaves the inner block)
         }
         $lic = license_of($tmp);
         unlink $tmp;
@@ -477,6 +484,10 @@ for my $n (@targets) {
         $home  = $train =~ /^Qt/ ? 'https://www.qt.io/' : 'https://kde.org/';
     }
     $home ||= ($train && $train =~ /^Qt/) ? 'https://www.qt.io/' : '';
+    # Never write a pinned recipe without a real url and sha256 (a broken recipe is worse than none).
+    unless ($roll || (defined $url && length $url && defined $sha && $sha =~ /^[0-9a-f]{64}$/)) {
+        print $un "$n\t$v\tinternal: no url/sha256 to write\n"; $failed++; next TARGET;
+    }
     emit($n, $v, $url, $sha, $lic, $home, $short, $long, $need, $host, $roll);
     $made++;
     print "ok  $n $v  $lic\n";

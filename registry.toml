@@ -71,55 +71,7 @@ path = "rolling/kio"
 path = "rolling/kwin"
 
 [[recipe]]
-path = "rolling/aalib"
-
-[[recipe]]
-path = "rolling/abseil"
-
-[[recipe]]
-path = "rolling/accountsservice"
-
-[[recipe]]
-path = "rolling/acl"
-
-[[recipe]]
-path = "rolling/adduser"
-
-[[recipe]]
-path = "rolling/alsa-lib"
-
-[[recipe]]
-path = "rolling/alsa-topology-conf"
-
-[[recipe]]
-path = "rolling/alsa-ucm-conf"
-
-[[recipe]]
-path = "rolling/aom"
-
-[[recipe]]
-path = "rolling/apparmor"
-
-[[recipe]]
-path = "rolling/appstream"
-
-[[recipe]]
-path = "rolling/apt"
-
-[[recipe]]
-path = "rolling/aspell"
-
-[[recipe]]
-path = "rolling/aspell-en"
-
-[[recipe]]
 path = "rolling/at-spi2-core"
-
-[[recipe]]
-path = "rolling/attr"
-
-[[recipe]]
-path = "rolling/audit"
 
 [[recipe]]
 path = "rolling/aurorae"
@@ -131,13 +83,7 @@ path = "rolling/avahi"
 path = "rolling/baloo-widgets"
 
 [[recipe]]
-path = "rolling/base-passwd"
-
-[[recipe]]
 path = "rolling/bluedevil"
-
-[[recipe]]
-path = "rolling/bluez"
 
 [[recipe]]
 path = "rolling/bolt"
@@ -158,25 +104,7 @@ path = "rolling/bubblewrap"
 path = "rolling/bup"
 
 [[recipe]]
-path = "rolling/busybox"
-
-[[recipe]]
-path = "rolling/ca-certificates"
-
-[[recipe]]
 path = "rolling/cairo"
-
-[[recipe]]
-path = "rolling/catdoc"
-
-[[recipe]]
-path = "rolling/cdebconf"
-
-[[recipe]]
-path = "rolling/cdparanoia"
-
-[[recipe]]
-path = "rolling/chromaprint"
 
 [[recipe]]
 path = "rolling/cjson"
@@ -191,12 +119,6 @@ path = "rolling/codec2"
 path = "rolling/colord"
 
 [[recipe]]
-path = "rolling/console-setup"
-
-[[recipe]]
-path = "rolling/cryfs"
-
-[[recipe]]
 path = "rolling/cryptsetup"
 
 [[recipe]]
@@ -206,46 +128,10 @@ path = "rolling/cups"
 path = "rolling/curl"
 
 [[recipe]]
-path = "rolling/cyrus-sasl2"
-
-[[recipe]]
-path = "rolling/dav1d"
-
-[[recipe]]
-path = "rolling/dbus"
-
-[[recipe]]
 path = "rolling/dconf"
 
 [[recipe]]
-path = "rolling/ddcutil"
-
-[[recipe]]
-path = "rolling/debconf"
-
-[[recipe]]
-path = "rolling/debian-archive-keyring"
-
-[[recipe]]
-path = "rolling/debianutils"
-
-[[recipe]]
-path = "rolling/dictionaries-common"
-
-[[recipe]]
 path = "rolling/discount"
-
-[[recipe]]
-path = "rolling/dmidecode"
-
-[[recipe]]
-path = "rolling/dnsmasq"
-
-[[recipe]]
-path = "rolling/dns-root-data"
-
-[[recipe]]
-path = "rolling/docbook-xml"
 
 [[recipe]]
 path = "rolling/docbook-xsl"
@@ -260,34 +146,13 @@ path = "rolling/dosfstools"
 path = "rolling/double-conversion"
 
 [[recipe]]
-path = "rolling/dpkg"
-
-[[recipe]]
-path = "rolling/dracut"
-
-[[recipe]]
 path = "rolling/drkonqi"
 
 [[recipe]]
 path = "rolling/duktape"
 
 [[recipe]]
-path = "rolling/e2fsprogs"
-
-[[recipe]]
-path = "rolling/elfutils"
-
-[[recipe]]
-path = "rolling/emacsen-common"
-
-[[recipe]]
 path = "rolling/exfatprogs"
-
-[[recipe]]
-path = "rolling/exiv2"
-
-[[recipe]]
-path = "rolling/expat"
 
 [[recipe]]
 path = "rolling/ffmpeg"
@@ -296,55 +161,13 @@ path = "rolling/ffmpeg"
 path = "rolling/ffmpegthumbs"
 
 [[recipe]]
-path = "rolling/fftw3"
-
-[[recipe]]
-path = "rolling/firefox-esr"
-
-[[recipe]]
 path = "rolling/flac"
-
-[[recipe]]
-path = "rolling/flite"
-
-[[recipe]]
-path = "rolling/fmtlib"
-
-[[recipe]]
-path = "rolling/fontconfig"
-
-[[recipe]]
-path = "rolling/fonts-android"
-
-[[recipe]]
-path = "rolling/fonts-dejavu"
-
-[[recipe]]
-path = "rolling/fonts-hack"
 
 [[recipe]]
 path = "rolling/fonts-noto"
 
 [[recipe]]
-path = "rolling/fonts-noto-cjk"
-
-[[recipe]]
-path = "rolling/fonts-noto-color-emoji"
-
-[[recipe]]
-path = "rolling/fonts-quicksand"
-
-[[recipe]]
 path = "rolling/fonts-urw-base35"
-
-[[recipe]]
-path = "rolling/fprintd"
-
-[[recipe]]
-path = "rolling/freeglut"
-
-[[recipe]]
-path = "rolling/freetype"
 
 [[recipe]]
 path = "rolling/fribidi"
@@ -356,31 +179,13 @@ path = "rolling/fuse3"
 path = "rolling/fwupd"
 
 [[recipe]]
-path = "rolling/fwupd-amd64-signed"
-
-[[recipe]]
 path = "rolling/game-music-emu"
-
-[[recipe]]
-path = "rolling/gcc-16"
-
-[[recipe]]
-path = "rolling/gcc-defaults"
-
-[[recipe]]
-path = "rolling/gdb"
 
 [[recipe]]
 path = "rolling/gdbm"
 
 [[recipe]]
 path = "rolling/gdk-pixbuf"
-
-[[recipe]]
-path = "rolling/giflib"
-
-[[recipe]]
-path = "rolling/git"
 
 [[recipe]]
 path = "rolling/glibc"
@@ -390,27 +195,6 @@ path = "rolling/glib-networking"
 
 [[recipe]]
 path = "rolling/glycin"
-
-[[recipe]]
-path = "rolling/gmp"
-
-[[recipe]]
-path = "rolling/gnome-themes-extra"
-
-[[recipe]]
-path = "rolling/gnupg2"
-
-[[recipe]]
-path = "rolling/gnutls28"
-
-[[recipe]]
-path = "rolling/gpgmepp"
-
-[[recipe]]
-path = "rolling/gpm"
-
-[[recipe]]
-path = "rolling/graphite2"
 
 [[recipe]]
 path = "rolling/groff"
@@ -425,67 +209,19 @@ path = "rolling/gsettings-qt"
 path = "rolling/gtk4"
 
 [[recipe]]
-path = "rolling/harfbuzz"
-
-[[recipe]]
 path = "rolling/hfst-ospell"
-
-[[recipe]]
-path = "rolling/hicolor-icon-theme"
 
 [[recipe]]
 path = "rolling/highway"
 
 [[recipe]]
-path = "rolling/hunspell"
-
-[[recipe]]
 path = "rolling/hwdata"
-
-[[recipe]]
-path = "rolling/hwloc"
 
 [[recipe]]
 path = "rolling/ibus"
 
 [[recipe]]
-path = "rolling/icu"
-
-[[recipe]]
-path = "rolling/ijs"
-
-[[recipe]]
-path = "rolling/imath"
-
-[[recipe]]
-path = "rolling/initramfs-tools"
-
-[[recipe]]
-path = "rolling/init-system-helpers"
-
-[[recipe]]
 path = "rolling/intel-processor-trace"
-
-[[recipe]]
-path = "rolling/iproute2"
-
-[[recipe]]
-path = "rolling/iptables"
-
-[[recipe]]
-path = "rolling/isa-support"
-
-[[recipe]]
-path = "rolling/isl"
-
-[[recipe]]
-path = "rolling/iso-codes"
-
-[[recipe]]
-path = "rolling/jansson"
-
-[[recipe]]
-path = "rolling/javascript-common"
 
 [[recipe]]
 path = "rolling/jbig2dec"
@@ -498,9 +234,6 @@ path = "rolling/jimtcl"
 
 [[recipe]]
 path = "rolling/jpeg-xl"
-
-[[recipe]]
-path = "rolling/jq"
 
 [[recipe]]
 path = "rolling/json-c"
@@ -524,9 +257,6 @@ path = "rolling/kate"
 path = "rolling/kde-cli-tools"
 
 [[recipe]]
-path = "rolling/kdeconnect"
-
-[[recipe]]
 path = "rolling/kdecoration"
 
 [[recipe]]
@@ -545,22 +275,13 @@ path = "rolling/kde-inotify-survey"
 path = "rolling/kdenetwork-filesharing"
 
 [[recipe]]
-path = "rolling/kde-spectacle"
-
-[[recipe]]
 path = "rolling/kdialog"
-
-[[recipe]]
-path = "rolling/kdsoap"
 
 [[recipe]]
 path = "rolling/kdsoap-ws-discovery-client"
 
 [[recipe]]
 path = "rolling/keditbookmarks"
-
-[[recipe]]
-path = "rolling/keyutils"
 
 [[recipe]]
 path = "rolling/attica"
@@ -782,13 +503,7 @@ path = "rolling/kio-fuse"
 path = "rolling/kirigami-addons"
 
 [[recipe]]
-path = "rolling/klibc"
-
-[[recipe]]
 path = "rolling/kmenuedit"
-
-[[recipe]]
-path = "rolling/kmod"
 
 [[recipe]]
 path = "rolling/knighttime"
@@ -809,9 +524,6 @@ path = "rolling/kpmcore"
 path = "rolling/kquickimageeditor"
 
 [[recipe]]
-path = "rolling/krb5"
-
-[[recipe]]
 path = "rolling/kscreen"
 
 [[recipe]]
@@ -822,9 +534,6 @@ path = "rolling/ksshaskpass"
 
 [[recipe]]
 path = "rolling/ksystemstats"
-
-[[recipe]]
-path = "rolling/kup-backup"
 
 [[recipe]]
 path = "rolling/kwalletmanager"
@@ -842,9 +551,6 @@ path = "rolling/kwin-x11"
 path = "rolling/kwrited"
 
 [[recipe]]
-path = "rolling/lame"
-
-[[recipe]]
 path = "rolling/lapack"
 
 [[recipe]]
@@ -854,55 +560,25 @@ path = "rolling/layer-shell-qt"
 path = "rolling/lcms2"
 
 [[recipe]]
-path = "rolling/leptonlib"
-
-[[recipe]]
 path = "rolling/lerc"
 
 [[recipe]]
 path = "rolling/level-zero"
 
 [[recipe]]
-path = "rolling/libaacs"
-
-[[recipe]]
-path = "rolling/libaccounts-glib"
-
-[[recipe]]
-path = "rolling/libaccounts-qt"
-
-[[recipe]]
 path = "rolling/libappimage"
-
-[[recipe]]
-path = "rolling/libarchive"
 
 [[recipe]]
 path = "rolling/libass"
 
 [[recipe]]
-path = "rolling/libassuan"
-
-[[recipe]]
 path = "rolling/libasyncns"
-
-[[recipe]]
-path = "rolling/libatasmart"
 
 [[recipe]]
 path = "rolling/libavif"
 
 [[recipe]]
-path = "rolling/libb2"
-
-[[recipe]]
-path = "rolling/libbdplus"
-
-[[recipe]]
 path = "rolling/libblockdev"
-
-[[recipe]]
-path = "rolling/libbluray"
 
 [[recipe]]
 path = "rolling/libbpf"
@@ -917,28 +593,13 @@ path = "rolling/libbsd"
 path = "rolling/libbytesize"
 
 [[recipe]]
-path = "rolling/libcaca"
-
-[[recipe]]
 path = "rolling/libcanberra"
-
-[[recipe]]
-path = "rolling/libcap2"
-
-[[recipe]]
-path = "rolling/libcap-ng"
 
 [[recipe]]
 path = "rolling/libcbor"
 
 [[recipe]]
 path = "rolling/libcloudproviders"
-
-[[recipe]]
-path = "rolling/libcrypto++"
-
-[[recipe]]
-path = "rolling/libdatrie"
 
 [[recipe]]
 path = "rolling/libde265"
@@ -953,22 +614,7 @@ path = "rolling/libdeflate"
 path = "rolling/libdisplay-info"
 
 [[recipe]]
-path = "rolling/libdmtx"
-
-[[recipe]]
 path = "rolling/libdrm"
-
-[[recipe]]
-path = "rolling/libdv"
-
-[[recipe]]
-path = "rolling/libdvdnav"
-
-[[recipe]]
-path = "rolling/libdvdread"
-
-[[recipe]]
-path = "rolling/libedit"
 
 [[recipe]]
 path = "rolling/libei"
@@ -983,19 +629,7 @@ path = "rolling/liberror-perl"
 path = "rolling/libevdev"
 
 [[recipe]]
-path = "rolling/libevent"
-
-[[recipe]]
-path = "rolling/libffi"
-
-[[recipe]]
 path = "rolling/libfido2"
-
-[[recipe]]
-path = "rolling/libfontenc"
-
-[[recipe]]
-path = "rolling/libfprint"
 
 [[recipe]]
 path = "rolling/libfreeaptx"
@@ -1004,25 +638,7 @@ path = "rolling/libfreeaptx"
 path = "rolling/libfyaml"
 
 [[recipe]]
-path = "rolling/libgav1"
-
-[[recipe]]
-path = "rolling/libgcrypt20"
-
-[[recipe]]
-path = "rolling/libgit2"
-
-[[recipe]]
-path = "rolling/libglu"
-
-[[recipe]]
 path = "rolling/libglvnd"
-
-[[recipe]]
-path = "rolling/libgpg-error"
-
-[[recipe]]
-path = "rolling/libgsm"
 
 [[recipe]]
 path = "rolling/libgudev"
@@ -1034,9 +650,6 @@ path = "rolling/libgusb"
 path = "rolling/libheif"
 
 [[recipe]]
-path = "rolling/libice"
-
-[[recipe]]
 path = "rolling/libidn"
 
 [[recipe]]
@@ -1046,22 +659,10 @@ path = "rolling/libidn2"
 path = "rolling/libimobiledevice-glue"
 
 [[recipe]]
-path = "rolling/libinih"
-
-[[recipe]]
-path = "rolling/libinput"
-
-[[recipe]]
-path = "rolling/libjpeg-turbo"
-
-[[recipe]]
 path = "rolling/libkdcraw"
 
 [[recipe]]
 path = "rolling/libkexiv2"
-
-[[recipe]]
-path = "rolling/libksba"
 
 [[recipe]]
 path = "rolling/libkscreen"
@@ -1076,28 +677,10 @@ path = "rolling/liblc3"
 path = "rolling/liblocale-gettext-perl"
 
 [[recipe]]
-path = "rolling/libmbim"
-
-[[recipe]]
-path = "rolling/libmd"
-
-[[recipe]]
 path = "rolling/libmng"
 
 [[recipe]]
-path = "rolling/libmnl"
-
-[[recipe]]
-path = "rolling/libmtp"
-
-[[recipe]]
 path = "rolling/libmysofa"
-
-[[recipe]]
-path = "rolling/libndp"
-
-[[recipe]]
-path = "rolling/libnetfilter-conntrack"
 
 [[recipe]]
 path = "rolling/libnfnetlink"
@@ -1106,34 +689,16 @@ path = "rolling/libnfnetlink"
 path = "rolling/libnftnl"
 
 [[recipe]]
-path = "rolling/libnl3"
-
-[[recipe]]
 path = "rolling/libnvme"
-
-[[recipe]]
-path = "rolling/libogg"
 
 [[recipe]]
 path = "rolling/libonig"
 
 [[recipe]]
-path = "rolling/libopenmpt"
-
-[[recipe]]
 path = "rolling/libpaper"
 
 [[recipe]]
-path = "rolling/libpcap"
-
-[[recipe]]
-path = "rolling/libpciaccess"
-
-[[recipe]]
 path = "rolling/libphonenumber"
-
-[[recipe]]
-path = "rolling/libpipeline"
 
 [[recipe]]
 path = "rolling/libplacebo"
@@ -1142,22 +707,10 @@ path = "rolling/libplacebo"
 path = "rolling/libplasma"
 
 [[recipe]]
-path = "rolling/libplist"
-
-[[recipe]]
-path = "rolling/libproxy"
-
-[[recipe]]
 path = "rolling/libpsl"
 
 [[recipe]]
 path = "rolling/libqaccessibilityclient"
-
-[[recipe]]
-path = "rolling/libqalculate"
-
-[[recipe]]
-path = "rolling/libqmi"
 
 [[recipe]]
 path = "rolling/libqrtr-glib"
@@ -1166,43 +719,16 @@ path = "rolling/libqrtr-glib"
 path = "rolling/librabbitmq"
 
 [[recipe]]
-path = "rolling/libraw"
-
-[[recipe]]
 path = "rolling/librist"
 
 [[recipe]]
 path = "rolling/librsvg"
 
 [[recipe]]
-path = "rolling/libsamplerate"
-
-[[recipe]]
-path = "rolling/libsdl3"
-
-[[recipe]]
 path = "rolling/libseccomp"
 
 [[recipe]]
 path = "rolling/libsecret"
-
-[[recipe]]
-path = "rolling/libselinux"
-
-[[recipe]]
-path = "rolling/libsemanage"
-
-[[recipe]]
-path = "rolling/libsepol"
-
-[[recipe]]
-path = "rolling/libshout"
-
-[[recipe]]
-path = "rolling/libsm"
-
-[[recipe]]
-path = "rolling/libsndfile"
 
 [[recipe]]
 path = "rolling/libsodium"
@@ -1212,9 +738,6 @@ path = "rolling/libsoup"
 
 [[recipe]]
 path = "rolling/libsoxr"
-
-[[recipe]]
-path = "rolling/libssh"
 
 [[recipe]]
 path = "rolling/libssh2"
@@ -1232,28 +755,13 @@ path = "rolling/libtext-iconv-perl"
 path = "rolling/libtext-wrapi18n-perl"
 
 [[recipe]]
-path = "rolling/libthai"
-
-[[recipe]]
-path = "rolling/libtheora"
-
-[[recipe]]
 path = "rolling/libtirpc"
-
-[[recipe]]
-path = "rolling/libtomcrypt"
-
-[[recipe]]
-path = "rolling/libtommath"
 
 [[recipe]]
 path = "rolling/libtool"
 
 [[recipe]]
 path = "rolling/libudfread"
-
-[[recipe]]
-path = "rolling/libunibreak"
 
 [[recipe]]
 path = "rolling/libunistring"
@@ -1265,112 +773,22 @@ path = "rolling/libunwind"
 path = "rolling/liburing"
 
 [[recipe]]
-path = "rolling/libusbmuxd"
-
-[[recipe]]
 path = "rolling/libuv1"
 
 [[recipe]]
 path = "rolling/libva"
 
 [[recipe]]
-path = "rolling/libvdpau"
-
-[[recipe]]
-path = "rolling/libvidstab"
-
-[[recipe]]
-path = "rolling/libvisual"
-
-[[recipe]]
-path = "rolling/libvoikko"
-
-[[recipe]]
-path = "rolling/libvorbis"
-
-[[recipe]]
 path = "rolling/libvpl"
-
-[[recipe]]
-path = "rolling/libvpx"
-
-[[recipe]]
-path = "rolling/libwacom"
-
-[[recipe]]
-path = "rolling/libwebp"
-
-[[recipe]]
-path = "rolling/libx11"
-
-[[recipe]]
-path = "rolling/libxau"
-
-[[recipe]]
-path = "rolling/libxaw"
-
-[[recipe]]
-path = "rolling/libxcomposite"
-
-[[recipe]]
-path = "rolling/libxcrypt"
-
-[[recipe]]
-path = "rolling/libxcursor"
 
 [[recipe]]
 path = "rolling/libxcvt"
 
 [[recipe]]
-path = "rolling/libxdamage"
-
-[[recipe]]
-path = "rolling/libxdmcp"
-
-[[recipe]]
-path = "rolling/libxext"
-
-[[recipe]]
-path = "rolling/libxfixes"
-
-[[recipe]]
-path = "rolling/libxfont"
-
-[[recipe]]
-path = "rolling/libxi"
-
-[[recipe]]
-path = "rolling/libxinerama"
-
-[[recipe]]
-path = "rolling/libxkbcommon"
-
-[[recipe]]
 path = "rolling/libxkbfile"
 
 [[recipe]]
-path = "rolling/libxml2"
-
-[[recipe]]
 path = "rolling/libxmlb"
-
-[[recipe]]
-path = "rolling/libxmu"
-
-[[recipe]]
-path = "rolling/libxnvctrl"
-
-[[recipe]]
-path = "rolling/libxpm"
-
-[[recipe]]
-path = "rolling/libxrandr"
-
-[[recipe]]
-path = "rolling/libxrender"
-
-[[recipe]]
-path = "rolling/libxres"
 
 [[recipe]]
 path = "rolling/libxshmfence"
@@ -1379,61 +797,10 @@ path = "rolling/libxshmfence"
 path = "rolling/libxslt"
 
 [[recipe]]
-path = "rolling/libxss"
-
-[[recipe]]
-path = "rolling/libxt"
-
-[[recipe]]
-path = "rolling/libxtst"
-
-[[recipe]]
-path = "rolling/libxv"
-
-[[recipe]]
-path = "rolling/libxvmc"
-
-[[recipe]]
-path = "rolling/libxxf86dga"
-
-[[recipe]]
-path = "rolling/libxxf86vm"
-
-[[recipe]]
-path = "rolling/libyuv"
-
-[[recipe]]
 path = "rolling/lilv"
 
 [[recipe]]
-path = "rolling/linux-base"
-
-[[recipe]]
-path = "rolling/llvm-toolchain-22"
-
-[[recipe]]
-path = "rolling/lmdb"
-
-[[recipe]]
-path = "rolling/lm-sensors"
-
-[[recipe]]
-path = "rolling/lsb"
-
-[[recipe]]
-path = "rolling/luit"
-
-[[recipe]]
-path = "rolling/lvm2"
-
-[[recipe]]
 path = "rolling/lz4"
-
-[[recipe]]
-path = "rolling/lzo2"
-
-[[recipe]]
-path = "rolling/man-db"
 
 [[recipe]]
 path = "rolling/md4c"
@@ -1442,31 +809,7 @@ path = "rolling/md4c"
 path = "rolling/media-player-info"
 
 [[recipe]]
-path = "rolling/media-types"
-
-[[recipe]]
-path = "rolling/mesa"
-
-[[recipe]]
-path = "rolling/mesa-demos"
-
-[[recipe]]
-path = "rolling/meta-kde"
-
-[[recipe]]
 path = "rolling/milou"
-
-[[recipe]]
-path = "rolling/mobile-broadband-provider-info"
-
-[[recipe]]
-path = "rolling/modemmanager"
-
-[[recipe]]
-path = "rolling/mpclib3"
-
-[[recipe]]
-path = "rolling/mpfr4"
 
 [[recipe]]
 path = "rolling/mpg123"
@@ -1475,40 +818,13 @@ path = "rolling/mpg123"
 path = "rolling/mtdev"
 
 [[recipe]]
-path = "rolling/netbase"
-
-[[recipe]]
-path = "rolling/nettle"
-
-[[recipe]]
-path = "rolling/network-manager"
-
-[[recipe]]
-path = "rolling/newt"
-
-[[recipe]]
-path = "rolling/nftables"
-
-[[recipe]]
-path = "rolling/nghttp2"
-
-[[recipe]]
 path = "rolling/nghttp3"
 
 [[recipe]]
 path = "rolling/ngtcp2"
 
 [[recipe]]
-path = "rolling/norm"
-
-[[recipe]]
-path = "rolling/npth"
-
-[[recipe]]
 path = "rolling/nspr"
-
-[[recipe]]
-path = "rolling/nss"
 
 [[recipe]]
 path = "rolling/ntfs-3g"
@@ -1517,16 +833,10 @@ path = "rolling/ntfs-3g"
 path = "rolling/numactl"
 
 [[recipe]]
-path = "rolling/oath-toolkit"
-
-[[recipe]]
 path = "rolling/ocean-sound-theme"
 
 [[recipe]]
 path = "rolling/ocl-icd"
-
-[[recipe]]
-path = "rolling/onetbb"
 
 [[recipe]]
 path = "rolling/openconnect"
@@ -1535,52 +845,16 @@ path = "rolling/openconnect"
 path = "rolling/opencore-amr"
 
 [[recipe]]
-path = "rolling/opencv"
-
-[[recipe]]
-path = "rolling/openexr"
-
-[[recipe]]
 path = "rolling/openfec"
-
-[[recipe]]
-path = "rolling/openh264"
-
-[[recipe]]
-path = "rolling/openjpeg2"
 
 [[recipe]]
 path = "rolling/openjph"
 
 [[recipe]]
-path = "rolling/openldap"
-
-[[recipe]]
-path = "rolling/openssh"
-
-[[recipe]]
 path = "rolling/openssl"
 
 [[recipe]]
-path = "rolling/opus"
-
-[[recipe]]
-path = "rolling/orc"
-
-[[recipe]]
 path = "rolling/oxygen-sounds"
-
-[[recipe]]
-path = "rolling/p11-kit"
-
-[[recipe]]
-path = "rolling/packagekit"
-
-[[recipe]]
-path = "rolling/packagekit-qt"
-
-[[recipe]]
-path = "rolling/pam"
 
 [[recipe]]
 path = "rolling/par2cmdline"
@@ -1592,28 +866,7 @@ path = "rolling/parted"
 path = "rolling/partitionmanager"
 
 [[recipe]]
-path = "rolling/patch"
-
-[[recipe]]
-path = "rolling/pciutils"
-
-[[recipe]]
 path = "rolling/pcre2"
-
-[[recipe]]
-path = "rolling/pcsc-lite"
-
-[[recipe]]
-path = "rolling/perl"
-
-[[recipe]]
-path = "rolling/pinentry"
-
-[[recipe]]
-path = "rolling/pipewire"
-
-[[recipe]]
-path = "rolling/pixman"
 
 [[recipe]]
 path = "rolling/plasma5support"
@@ -1655,16 +908,10 @@ path = "rolling/plasma-thunderbolt"
 path = "rolling/plasma-vault"
 
 [[recipe]]
-path = "rolling/plasma-version"
-
-[[recipe]]
 path = "rolling/plasma-welcome"
 
 [[recipe]]
 path = "rolling/plasma-workspace"
-
-[[recipe]]
-path = "rolling/plymouth"
 
 [[recipe]]
 path = "rolling/policykit-1"
@@ -1682,16 +929,10 @@ path = "rolling/poppler"
 path = "rolling/poppler-data"
 
 [[recipe]]
-path = "rolling/popt"
-
-[[recipe]]
 path = "rolling/powerdevil"
 
 [[recipe]]
 path = "rolling/power-profiles-daemon"
-
-[[recipe]]
-path = "rolling/ppp"
 
 [[recipe]]
 path = "rolling/procps"
@@ -1700,22 +941,10 @@ path = "rolling/procps"
 path = "rolling/protobuf"
 
 [[recipe]]
-path = "rolling/psmisc"
-
-[[recipe]]
-path = "rolling/publicsuffix"
-
-[[recipe]]
 path = "rolling/pulseaudio"
 
 [[recipe]]
 path = "rolling/pulseaudio-qt"
-
-[[recipe]]
-path = "rolling/pygobject"
-
-[[recipe]]
-path = "rolling/python3-defaults"
 
 [[recipe]]
 path = "rolling/python-bcrypt"
@@ -1745,16 +974,7 @@ path = "rolling/python-tornado"
 path = "rolling/python-urllib3"
 
 [[recipe]]
-path = "rolling/qca2"
-
-[[recipe]]
-path = "rolling/qcoro"
-
-[[recipe]]
 path = "rolling/qqc2-breeze-style"
-
-[[recipe]]
-path = "rolling/qrencode"
 
 [[recipe]]
 path = "rolling/qt6-5compat"
@@ -1808,58 +1028,19 @@ path = "rolling/qt6-wayland"
 path = "rolling/qt6-webchannel"
 
 [[recipe]]
-path = "rolling/qt6-webengine"
-
-[[recipe]]
 path = "rolling/qt6-webview"
-
-[[recipe]]
-path = "rolling/qtbase-opensource-src"
-
-[[recipe]]
-path = "rolling/qtdeclarative-opensource-src"
 
 [[recipe]]
 path = "rolling/qtkeychain"
 
 [[recipe]]
-path = "rolling/qttranslations-opensource-src"
-
-[[recipe]]
-path = "rolling/re2"
-
-[[recipe]]
-path = "rolling/roc-toolkit"
-
-[[recipe]]
-path = "rolling/rsync"
-
-[[recipe]]
 path = "rolling/rtkit"
-
-[[recipe]]
-path = "rolling/rubberband"
-
-[[recipe]]
-path = "rolling/rust-dolby-vision"
 
 [[recipe]]
 path = "rolling/rust-rav1e"
 
 [[recipe]]
-path = "rolling/rust-sequoia-sqv"
-
-[[recipe]]
 path = "rolling/rust-threecpio"
-
-[[recipe]]
-path = "rolling/samba"
-
-[[recipe]]
-path = "rolling/sbc"
-
-[[recipe]]
-path = "rolling/scowl"
 
 [[recipe]]
 path = "rolling/sddm-kcm"
@@ -1868,37 +1049,16 @@ path = "rolling/sddm-kcm"
 path = "rolling/sdl2-compat"
 
 [[recipe]]
-path = "rolling/sensible-utils"
-
-[[recipe]]
 path = "rolling/sentry-python"
 
 [[recipe]]
 path = "rolling/serd"
 
 [[recipe]]
-path = "rolling/sgml-base"
-
-[[recipe]]
-path = "rolling/sgml-data"
-
-[[recipe]]
 path = "rolling/shadow"
 
 [[recipe]]
-path = "rolling/shared-mime-info"
-
-[[recipe]]
 path = "rolling/shine"
-
-[[recipe]]
-path = "rolling/slang2"
-
-[[recipe]]
-path = "rolling/smartmontools"
-
-[[recipe]]
-path = "rolling/snappy"
 
 [[recipe]]
 path = "rolling/snowball"
@@ -1910,25 +1070,10 @@ path = "rolling/socat"
 path = "rolling/sord"
 
 [[recipe]]
-path = "rolling/sound-theme-freedesktop"
-
-[[recipe]]
 path = "rolling/source-highlight"
 
 [[recipe]]
-path = "rolling/spandsp"
-
-[[recipe]]
 path = "rolling/spdlog"
-
-[[recipe]]
-path = "rolling/speex"
-
-[[recipe]]
-path = "rolling/speexdsp"
-
-[[recipe]]
-path = "rolling/sqlite3"
 
 [[recipe]]
 path = "rolling/squashfuse"
@@ -1958,19 +1103,7 @@ path = "rolling/switcheroo-control"
 path = "rolling/systemsettings"
 
 [[recipe]]
-path = "rolling/sysvinit"
-
-[[recipe]]
-path = "rolling/tcp-wrappers"
-
-[[recipe]]
-path = "rolling/tesseract"
-
-[[recipe]]
 path = "rolling/texinfo"
-
-[[recipe]]
-path = "rolling/tiff"
 
 [[recipe]]
 path = "rolling/tpm2-tss"
@@ -1979,22 +1112,7 @@ path = "rolling/tpm2-tss"
 path = "rolling/tslib"
 
 [[recipe]]
-path = "rolling/twolame"
-
-[[recipe]]
-path = "rolling/tzdata"
-
-[[recipe]]
-path = "rolling/ucf"
-
-[[recipe]]
 path = "rolling/uchardet"
-
-[[recipe]]
-path = "rolling/udisks2"
-
-[[recipe]]
-path = "rolling/upower"
 
 [[recipe]]
 path = "rolling/usb-modeswitch"
@@ -2009,28 +1127,7 @@ path = "rolling/usbmuxd"
 path = "rolling/usbutils"
 
 [[recipe]]
-path = "rolling/user-session-migration"
-
-[[recipe]]
 path = "rolling/util-linux"
-
-[[recipe]]
-path = "rolling/v4l-utils"
-
-[[recipe]]
-path = "rolling/volume-key"
-
-[[recipe]]
-path = "rolling/vulkan-loader"
-
-[[recipe]]
-path = "rolling/vulkan-tools"
-
-[[recipe]]
-path = "rolling/wavpack"
-
-[[recipe]]
-path = "rolling/wayland"
 
 [[recipe]]
 path = "rolling/wayland-utils"
@@ -2039,31 +1136,10 @@ path = "rolling/wayland-utils"
 path = "rolling/webrtc-audio-processing"
 
 [[recipe]]
-path = "rolling/wireless-regdb"
-
-[[recipe]]
 path = "rolling/wireplumber"
 
 [[recipe]]
-path = "rolling/wpa"
-
-[[recipe]]
-path = "rolling/x11-utils"
-
-[[recipe]]
-path = "rolling/x11-xkb-utils"
-
-[[recipe]]
-path = "rolling/x11-xserver-utils"
-
-[[recipe]]
 path = "rolling/x265"
-
-[[recipe]]
-path = "rolling/xapian-core"
-
-[[recipe]]
-path = "rolling/xauth"
 
 [[recipe]]
 path = "rolling/xcb-util"
@@ -2084,91 +1160,22 @@ path = "rolling/xcb-util-renderutil"
 path = "rolling/xcb-util-wm"
 
 [[recipe]]
-path = "rolling/xdg-desktop-portal"
-
-[[recipe]]
-path = "rolling/xdg-desktop-portal-gtk"
-
-[[recipe]]
 path = "rolling/xdg-desktop-portal-kde"
-
-[[recipe]]
-path = "rolling/xdg-user-dirs"
 
 [[recipe]]
 path = "rolling/xdg-utils-cxx"
 
 [[recipe]]
-path = "rolling/xf86-input-wacom"
-
-[[recipe]]
-path = "rolling/xfonts-base"
-
-[[recipe]]
-path = "rolling/xfonts-encodings"
-
-[[recipe]]
-path = "rolling/xfonts-utils"
-
-[[recipe]]
-path = "rolling/xft"
-
-[[recipe]]
-path = "rolling/xinit"
-
-[[recipe]]
-path = "rolling/xkeyboard-config"
-
-[[recipe]]
-path = "rolling/xml-core"
-
-[[recipe]]
-path = "rolling/xmlsec1"
-
-[[recipe]]
-path = "rolling/xorg"
-
-[[recipe]]
 path = "rolling/xorg-server"
-
-[[recipe]]
-path = "rolling/xserver-xorg-input-libinput"
-
-[[recipe]]
-path = "rolling/xserver-xorg-video-amdgpu"
-
-[[recipe]]
-path = "rolling/xserver-xorg-video-ati"
-
-[[recipe]]
-path = "rolling/xserver-xorg-video-fbdev"
-
-[[recipe]]
-path = "rolling/xserver-xorg-video-nouveau"
-
-[[recipe]]
-path = "rolling/xserver-xorg-video-qxl"
-
-[[recipe]]
-path = "rolling/xserver-xorg-video-vesa"
 
 [[recipe]]
 path = "rolling/xsettingsd"
 
 [[recipe]]
-path = "rolling/xvidcore"
-
-[[recipe]]
 path = "rolling/xwayland"
 
 [[recipe]]
-path = "rolling/xxhash"
-
-[[recipe]]
 path = "rolling/z3"
-
-[[recipe]]
-path = "rolling/zeromq3"
 
 [[recipe]]
 path = "rolling/zimg"
@@ -3024,3 +2031,9 @@ path = "rolling/yakuake"
 
 [[recipe]]
 path = "rolling/zanshin"
+
+[[recipe]]
+path = "rolling/glib"
+
+[[recipe]]
+path = "rolling/pango"

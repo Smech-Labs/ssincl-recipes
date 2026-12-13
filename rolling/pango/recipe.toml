@@ -1,0 +1,21 @@
+[recipe]
+name = "pango"
+version = "1.58.2"
+release = 1
+description = "Layout and rendering of internationalized text"
+homepage = "https://www.pango.org/"
+license_hint = "LGPL-2-only"
+summary = """
+Layout and rendering of internationalized text
+
+"""
+
+[[source]]
+name = "pango"
+url = "https://download.gnome.org/sources/pango/1.58/pango-1.58.2.tar.xz"
+sha256 = "342385b6ca3b7c73455d7c80a13b7dbe4489e00bc3bd4c5bd6ed4dce421e374a"
+unpack_to = "."
+
+[build_deps]
+needed = ["cairo", "fontconfig", "fonts-dejavu", "fonts-noto", "fonts-noto-color-emoji", "freetype", "fribidi", "glib", "glibc", "harfbuzz", "libthai", "libx11", "libxrender", "libxt", "perl", "xft"]
+host_only = ["fonts-cantarell", "gir1.2-cairo-1.0-dev", "gir1.2-fontconfig-2.0-dev", "gir1.2-freetype2-2.0-dev", "gir1.2-gio-2.0-dev", "gir1.2-gobject-2.0-dev", "gir1.2-harfbuzz-0.0-dev", "gir1.2-xft-2.0-dev", "gir1.2-xlib-2.0-dev", "gobject-introspection", "meson", "python-docutils", "sysprof"]
